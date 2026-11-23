@@ -1,14 +1,14 @@
 # Nutrición y movimiento dentro del método Lunes
 
-Estado: `borrador` · `pendiente de revisión profesional` (nutrición: **nutrióloga con cédula**; movimiento y precauciones: **médico**) · Fecha: 2026-11-23
+Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional` (nutrición: **nutrióloga con cédula**; movimiento y precauciones: **médico**) · Fecha: 2026-11-23
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula).** Todo lo de este archivo es **PROPUESTA**. Ningún plan, porción, menú ni receta se entrega a una persona hasta que lo valide la nutrióloga con cédula; ninguna rutina ni meta de movimiento, hasta que la valide el médico. Si la persona ya tiene nutrióloga o médico, **su indicación manda** y Lunes se adapta.
 
 ## Resumen para Carlo (1 minuto)
 
-- Diseñé un sistema de comida propio, **"Plato de 4"**, para enseñarse por WhatsApp. Clasifica cada alimento en una de cuatro piezas: **Fuerza** (proteína), **Fresco** (verduras y frutas), **Rendidor** (tortilla, frijol, arroz, avena, papa) y **Concentrado** (mucha energía en poco bocado), más una regla aparte para **bebidas con calorías**. No usa colores ni nombres de Noom o Macklin.
-- La regla central con GLP-1: **la Fuerza va primero**. El riesgo es comer de menos y perder músculo, no comer de más.
-- Propongo un **plan base** con 4 tiempos de comida al estilo mexicano, metas de proteína, fibra y líquidos tomadas tal cual de la evidencia, y **tres tamaños de plan** que asigna la nutrióloga (opción recomendada para la decisión abierta 1).
+- Diseñé un sistema de comida propio, **"Plato de 4"**, para enseñarse por WhatsApp. Clasifica cada alimento en una de cuatro piezas: **Proteína**, **Fresco** (verduras y frutas), **Rendidor** (tortilla, frijol, arroz, avena, papa) y **Concentrado** (mucha energía en poco bocado), más una regla aparte para **bebidas con calorías**. No usa colores ni nombres de Noom o Macklin.
+- La regla central con GLP-1: **la proteína va primero**. El riesgo es comer de menos y perder músculo, no comer de más.
+- Propongo un **plan base** con 4 tiempos de comida al estilo mexicano, metas de proteína, fibra y líquidos que salen de consensos de expertos (todas marcadas como valor a validar por nutrióloga), y **tres tamaños de plan** que asigna la nutrióloga (opción recomendada para la decisión abierta 1).
 - Incluye 7 días de menús mexicanos (casa, fonda, tacos, mercado, domingo familiar), cada uno con versión para "día de poca hambre o náusea", y 10 recetas propias.
 - Movimiento: tamizaje primero, pasos que suben +300 al cumplir 5 de 7 días, caminata que **llega** a 40 min (no arranca ahí), y una rutina de fuerza en casa en 3 niveles con garrafones, botellas y silla.
 - Necesito que decidas 9 cosas (sección I). Las más urgentes: nombre del sistema, qué tan personal es el plan y los minutos de caminata.
@@ -39,14 +39,14 @@ Estos principios gobiernan todo lo demás. Cada uno sale de la evidencia o de un
 | # | Principio | Qué significa en la práctica | Fuente |
 |---|---|---|---|
 | A1 | **Con GLP-1 el riesgo principal es comer de menos y perder músculo**, no comer de más. | Se come 16–39 % menos. El programa vigila que la persona coma **suficiente** y de calidad. "Menos" no es "mejor". | [NU08 · opinión (revisión)], [NU09 · ensayo], [NU10 · ensayo], [NU01 · opinión (consenso)] |
-| A2 | **Proteína primero.** | Fuerza en cada comida y se come al principio del plato. Más proteína conserva masa magra y es la única estrategia que ayudó a no recuperar peso. | [NU01 · opinión (consenso)], [NU41 · ensayo (metaanálisis)], [NU47 · ensayo (metaanálisis)] |
-| A3 | **Fuerza (ejercicio) + proteína van juntas.** | La proteína sola no basta para cuidar el músculo; hace falta entrenamiento de fuerza. | [NU01 · opinión (consenso)], [EJ23 · ensayo (metaanálisis)] |
+| A2 | **Proteína primero.** | Proteína en cada comida, y se come al principio del plato. Más proteína conserva masa magra y es la única estrategia que ayudó a no recuperar peso. | [NU01 · opinión (consenso)], [NU41 · ensayo (metaanálisis)], [NU47 · ensayo (metaanálisis)] |
+| A3 | **Ejercicio de fuerza + proteína van juntos.** | La proteína sola no basta para cuidar el músculo; hace falta entrenamiento de fuerza. | [NU01 · opinión (consenso)], [EJ23 · ensayo (metaanálisis)] |
 | A4 | **Ninguna dieta con nombre gana.** | Baja en carbohidratos, baja en grasa, mediterránea, ayuno con horario: diferencias pequeñas. La guía mexicana acepta la dieta de la milpa o una dieta equilibrada con menos energía. | [NU45 · ensayo (metaanálisis)], [NU46 · ensayo (metaanálisis)], [NU49 · ensayo (metaanálisis)], [NU04 · ensayo (guía GRADE; recomendación condicional, certeza muy baja)] |
 | A5 | **La mejor alimentación es la que la persona sostiene.** | El plan se arma con lo que ya come, lo que le gusta, lo que puede pagar y lo que tolera. | [NU02 · opinión (consenso)], [NU04 · opinión (buena práctica de guía GRADE)], [H14 · opinión] |
 | A6 | **Sin comida buena ni mala.** | Las categorías describen **qué aporta** un alimento (proteína, agua, fibra, energía), no si es "permitido". Ningún alimento está prohibido. Lo que cambia es cuánto, cuándo y con qué. | `06-reglas-y-limites/limites.md` §4 |
 | A7 | **Nunca contradecir al nutriólogo o médico que la persona ya tenga.** | Si ya tiene plan, Lunes le ayuda a cumplirlo. Si hay diferencia, se habla con su profesional, no se le corrige a la persona. | `limites.md` §2 |
 | A8 | **El plan lo firma una nutrióloga con cédula.** | Lunes enseña y da un plan base revisado por ella. La guía mexicana sugiere que el plan lo prescriba un profesional de nutrición. | `limites.md` §2; [NU04 · ensayo (guía GRADE; condicional, certeza muy baja)] |
-| A9 | **Los síntomas mandan sobre el plan.** | En días de náusea o poca hambre, el plato se encoge pero la Fuerza no desaparece. Las molestias se registran para aprender qué le cae bien a cada cuerpo. | [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)] |
+| A9 | **Los síntomas mandan sobre el plan.** | En días de náusea o poca hambre, el plato se encoge, pero la proteína no. Las molestias se registran para aprender qué le cae bien a cada cuerpo. | [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)] |
 | A10 | **Todo malestar abre una ruta a una persona.** | Síntomas fuertes → médico; comer casi nada por miedo, atracones, vomitar a propósito → psicóloga y médico. | `06-seguridad-clinica.md`; tabla 4.10 de la investigación PubMed |
 | A11 | **Nunca dosis, marcas ni promesas de kilos.** | Se habla de "los días en que tu médico te indicó un cambio", nunca de dosis. Nada de marcas de alimentos, suplementos ni proteína en polvo. | `limites.md` §1 y §4 |
 
@@ -69,50 +69,52 @@ Se basa en dos preguntas que cualquier persona puede hacerse frente a la comida:
 
 **Respaldo:** enseñar densidad calórica se asocia con mejores resultados en usuarios de un programa digital, pero es asociación, no causa [N07 · asociación]. El "método del plato" es fácil de aplicar y mejora la constancia [NU02 · opinión (consenso)]. El sistema "Plato de 4" en sí **no está probado**: es diseño propio (opinión).
 
-**Si el diseño gráfico necesita señales visuales:** usar íconos o formas (por ejemplo, una mano para Fuerza, una hoja para Fresco, una mazorca para Rendidor, una gota para Concentrado), **no** verde/amarillo/naranja ni ningún semáforo.
+**Si el diseño gráfico necesita señales visuales:** usar íconos o formas (por ejemplo, una palma abierta para Proteína, una hoja para Fresco, una mazorca para Rendidor, una gota para Concentrado), **no** verde/amarillo/naranja ni ningún semáforo.
 
 ### B.2 Las cuatro piezas (y las bebidas)
 
 | Pieza | Qué es | Ejemplos mexicanos | Para qué sirve | Cómo se dice a la persona |
 |---|---|---|---|---|
-| **Fuerza** | Alimentos donde lo principal es la **proteína**, con densidad baja o media. | Huevo, pollo, pescado, atún, sardina, panela, queso fresco, requesón, yogur natural, leche, res magra. | Cuida tu músculo mientras bajas de peso. Llena por más tiempo. | "La Fuerza va primero." |
+| **Proteína** | Alimentos donde lo principal es la proteína, con densidad baja o media. | Huevo, pollo, pescado, atún, sardina, panela, queso fresco, requesón, yogur natural, leche, res magra. | Cuida tu músculo mientras bajas de peso. Llena por más tiempo. | "La proteína va primero." |
 | **Fresco** | Verduras y frutas: mucha agua y fibra, **poca energía por bocado**. | Nopales, jícama, pepino, calabacita, chayote, jitomate, lechuga, espinaca, papaya, guayaba, naranja. | Da volumen, fibra, vitaminas y ayuda a ir al baño. | "Fresco: el que llena el plato." |
 | **Rendidor** | Cereales, tubérculos y leguminosas: **energía media**, dan saciedad y son la base de la mesa mexicana. | Tortilla de maíz, frijoles de olla, lentejas, arroz, avena, papa, elote, pasta, bolillo. | Energía para el día. Los frijoles y lentejas traen además algo de proteína y mucha fibra. | "La tortilla sí va: es Rendidor." |
-| **Concentrado** | Mucha energía en poco bocado, por la grasa, el azúcar o porque es seco. | Aguacate, cacahuates, pepitas, aceite, crema, queso Oaxaca, chicharrón, pan dulce, tamal, galletas. | Algunos traen grasas que el cuerpo necesita (aguacate, cacahuate, pepitas). En días de poquita hambre, un poco de Concentrado nutritivo ayuda a llegar a lo que necesitas. | "Concentrado: poquito rinde mucho." |
+| **Concentrado** | Mucha energía en poco bocado, por la grasa, el azúcar o porque es seco. | Aguacate, cacahuates, pepitas, aceite, crema, queso Oaxaca, chicharrón, pan dulce, galletas, tortilla de harina. | Algunos traen grasas que el cuerpo necesita (aguacate, cacahuate, pepitas). En días de poquita hambre, un poco de Concentrado nutritivo ayuda a llegar a lo que necesitas. | "Concentrado: un toque basta." |
 | **Bebidas con calorías** (regla aparte) | Lo que se toma y trae energía. La energía en líquido **casi no llena**. | Refresco, agua de sabor con azúcar, jugo (aun natural), atole, café con azúcar, cerveza. | Se pueden tomar, sabiendo que no cuentan como comida. | "Lo que se toma no llena: decide cuándo y cuánto." |
 
-**Etiqueta extra "+proteína":** algunos alimentos de Rendidor y de Concentrado también traen proteína (frijol, lentejas, cacahuates, pepitas, queso Oaxaca, chicharrón). Se marcan con **+proteína**. No reemplazan la Fuerza, pero suman.
+**Etiqueta extra "también trae proteína":** algunos alimentos de Rendidor y de Concentrado también traen proteína (frijol, lentejas, cacahuates, pepitas, queso Oaxaca). Se marcan con **(también trae proteína)**. No reemplazan a la pieza Proteína, pero suman.
 
 **Platillos combinados** (tacos, enchiladas, pozole…) no son una pieza: se **desarman** para ver qué pieza aporta cada parte (B.5).
 
 ### B.3 Cómo decide la persona la pieza (árbol de 3 preguntas)
 
-1. ¿Es bebida? → **Bebidas con calorías** (si trae azúcar, alcohol o leche con azúcar) o **sin calorías** (agua, té, café sin azúcar). La leche sola va en Fuerza.
-2. ¿Lo principal es proteína y no está frito ni lleva mucha grasa? → **Fuerza**.
-3. ¿Es verdura o fruta? → **Fresco**. ¿Es tortilla, cereal, tubérculo o leguminosa sin mucha grasa? → **Rendidor**. ¿Lleva mucha grasa o azúcar, está frito o es muy seco? → **Concentrado**.
+1. ¿Es bebida? → **Bebidas con calorías** (si trae azúcar, alcohol o leche con azúcar) o **sin calorías** (agua, té, café sin azúcar). La leche sola va en Proteína.
+2. ¿Lo principal es proteína y no está frito ni lleva mucha grasa? → **Proteína**.
+3. ¿Es verdura o fruta? → **Fresco**. ¿Es tortilla de maíz, cereal cocido (arroz, avena, pasta), pan sin grasa añadida (bolillo, pan de caja), tubérculo o leguminosa sin mucha grasa? → **Rendidor**. ¿Lleva mucha grasa o azúcar, está frito o es seco y procesado (galletas, cereal de caja, totopos, tortilla de harina, que lleva grasa en la masa)? → **Concentrado**.
 
-Cuando dude, la regla es: **"Si está frito o capeado, sube a Concentrado."** Ejemplo: tortilla de comal = Rendidor; tostada frita o totopos fritos = Concentrado; pollo asado = Fuerza; pollo empanizado frito = Concentrado (+proteína).
+**Regla explícita para panes y masas:** tortilla de maíz, bolillo y pan de caja = Rendidor; si la masa lleva grasa o azúcar (tortilla de harina, pan dulce, galletas, cereal de caja) = Concentrado. **Platillos de masa con manteca** (tamal) se desarman: la masa es Rendidor y la manteca suma Concentrado (B.5).
+
+Cuando dude, la regla es: **"Si está frito o capeado, sube a Concentrado."** Ejemplo: tortilla de comal = Rendidor; tostada frita o totopos fritos = Concentrado; pollo asado = Proteína; pollo empanizado frito = Concentrado (también trae proteína).
 
 **Umbrales numéricos de densidad (kcal por gramo) para cada pieza:** s/d en el repo. Existen umbrales usados en la literatura, pero no están en las fuentes revisadas. **Valor a validar por nutrióloga** si se quieren usar en la app. Para enseñar no hacen falta: basta con las preguntas de arriba.
 
 ### B.4 Tabla de alimentos mexicanos clasificados
 
-> Pendiente de revisión de nutrióloga con cédula. "Proteína" y "densidad" son cualitativas (mucha / algo / poca; ligera / media / alta). Las cifras exactas (gramos de proteína, fibra o kcal por porción) son **valor a validar por nutrióloga** con el Sistema Mexicano de Alimentos Equivalentes (SMAE) u otra tabla de composición; no se inventan aquí. La columna "Con GLP-1" recoge lo que dice la evidencia sobre tolerancia [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
+> Pendiente de revisión de nutrióloga con cédula. "¿Trae proteína?" y "densidad" son cualitativas (mucha / algo / poca; ligera / media / alta). Las cifras exactas (gramos de proteína, fibra o kcal por porción) son **valor a validar por nutrióloga** con el Sistema Mexicano de Alimentos Equivalentes (SMAE) u otra tabla de composición; no se inventan aquí. La columna "Con GLP-1" recoge lo que dice la evidencia sobre tolerancia [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
 
-**Fuerza**
+**Pieza: Proteína**
 
-| Alimento | Proteína | Densidad | Con GLP-1 | Nota |
+| Alimento | ¿Trae proteína? | Densidad | Con GLP-1 | Nota |
 |---|---|---|---|---|
 | Huevo (cocido, a la mexicana, revuelto con poca grasa) | mucha | media | Suele tolerarse bien; cocido o tibio si hay náusea | Barato y rápido. Frito con mucho aceite sube a Concentrado. |
-| Claras de huevo | mucha | ligera | Bien tolerado | Útil para sumar Fuerza sin volumen. |
-| Pollo sin piel (deshebrado, asado, cocido) | mucha | media | Deshebrado y en caldo cae más ligero | Con piel o frito → Concentrado (+proteína). |
+| Claras de huevo | mucha | ligera | Bien tolerado | Útil para sumar proteína sin volumen. |
+| Pollo sin piel (deshebrado, asado, cocido) | mucha | media | Deshebrado y en caldo cae más ligero | Con piel o frito → Concentrado (también trae proteína). |
 | Pechuga de pavo o pollo molido | mucha | media | Bien en picadillo suave | — |
-| Pescado blanco (tilapia, huachinango, mojarra al vapor o empapelado) | mucha | ligera | Muy buena opción para cena ligera [NU16 · opinión (revisión, débil)] | Frito o empanizado → Concentrado (+proteína). |
+| Pescado blanco (tilapia, huachinango, mojarra al vapor o empapelado) | mucha | ligera | Muy buena opción para cena ligera [NU16 · opinión (revisión, débil)] | Frito o empanizado → Concentrado (también trae proteína). |
 | Sardina en jitomate (lata) | mucha | media | Puede caer pesada por el olor si hay náusea | Revisa sellos por el sodio. |
 | Atún en agua (lata) | mucha | ligera | Frío suele tolerarse mejor con náusea (s/d) | Atún en aceite → más Concentrado. |
 | Camarón, pulpo (cocidos, en coctel o ceviche) | mucha | ligera | El limón y el picante pueden dar agruras | — |
 | Res magra (bistec, cuete, falda, maciza) | mucha | media | La carne roja es más pesada; mejor al mediodía | Carne roja y procesada: con moderación [NU01 · opinión (consenso)]. |
-| Cerdo magro (lomo, pierna sin grasa) | mucha | media | Igual que res | Carnitas → Concentrado (+proteína). |
+| Cerdo magro (lomo, pierna sin grasa) | mucha | media | Igual que res | Carnitas → Concentrado (también trae proteína). |
 | Barbacoa o birria (maciza, escurrida) | mucha | media–alta | Grasosa; poca cantidad si hay náusea | Varía mucho según el puesto. |
 | Queso panela | mucha | media | Bien tolerado, fresco | Uno de los aliados más prácticos. |
 | Queso fresco | algo–mucha | media | Bien | Más sal que la panela (a validar). |
@@ -120,12 +122,12 @@ Cuando dude, la regla es: **"Si está frito o capeado, sube a Concentrado."** Ej
 | Yogur natural sin azúcar (incluido el tipo griego natural) | mucha (griego) / algo (regular) | ligera | Frío y suave: buen aliado con náusea [NU01 · opinión (consenso)] | Los de sabor con azúcar: revisa sellos. |
 | Leche (descremada, semidescremada o entera) | algo | ligera | Bien en licuado si no hay intolerancia | Con azúcar o chocolate → Bebida con calorías. |
 | Jocoque o leche fermentada natural | algo | ligera | Suele caer bien | — |
-| Jamón de pavo o de pierna | algo | media | Bien tolerado | Es procesado: no a diario; revisa sellos (sodio). |
+| Jamón de pavo o de pierna | algo | media | Bien tolerado | Es procesado: la frecuencia la define la nutrióloga; revisa sellos (sodio). |
 | Soya texturizada, tofu | mucha | ligera–media | Bien | Opción sin carne. |
 
-**Fresco**
+**Pieza: Fresco**
 
-| Alimento | Proteína | Densidad | Con GLP-1 | Nota |
+| Alimento | ¿Trae proteína? | Densidad | Con GLP-1 | Nota |
 |---|---|---|---|---|
 | Nopales (asados, cocidos, en ensalada) | poca | ligera | Fibra: mejor en desayuno y comida | Muy barato todo el año. |
 | Jícama | poca | ligera | Fresca, crujiente; puede dar gases a algunos | Con limón; el chile en polvo puede irritar si hay agruras. |
@@ -142,16 +144,16 @@ Cuando dude, la regla es: **"Si está frito o capeado, sube a Concentrado."** Ej
 | Manzana, pera, fresas, piña, mango, uvas | poca | ligera | Bien en porción de un puño | Mango y uvas, más dulces. |
 | Plátano | poca | media | Suave; útil en licuado | El más "rendidor" de las frutas. |
 
-**Rendidor**
+**Pieza: Rendidor**
 
-| Alimento | Proteína | Densidad | Con GLP-1 | Nota |
+| Alimento | ¿Trae proteína? | Densidad | Con GLP-1 | Nota |
 |---|---|---|---|---|
 | Tortilla de maíz (comal) | poca | media | Bien tolerada; caliente y sencilla | Se cuenta por pieza. Base de la milpa. |
 | Tostada horneada | poca | media | Bien | Frita → Concentrado. |
-| Tortilla de harina | poca | media–alta | Bien | Más densa que la de maíz (a validar). |
-| Frijoles de olla | algo (+proteína) | media | Fibra: mejor en desayuno o comida, no en la cena [NU16 · opinión (revisión, débil)]; pueden dar gases | Aliado barato de fibra y proteína. |
-| Frijoles refritos caseros con poca grasa | algo (+proteína) | media | Más pesados que los de olla | Refritos con manteca, chorizo o de lata con mucha grasa → Concentrado (+proteína). |
-| Lentejas, garbanzos, habas, alverjón | algo (+proteína) | media | Igual que frijol; en sopa espesa caen bien al mediodía | — |
+| Tamal: la masa | poca | media–alta | Pesado; medio tamal en días de poca hambre | Platillo combinado: la masa es Rendidor y la manteca suma Concentrado (B.5). La "guajolota" (tamal en bolillo) junta dos Rendidores. |
+| Frijoles de olla | algo (también trae proteína) | media | Fibra: mejor en desayuno o comida, no en la cena [NU16 · opinión (revisión, débil)]; pueden dar gases | Aliado barato de fibra y proteína. |
+| Frijoles refritos caseros con poca grasa | algo (también trae proteína) | media | Más pesados que los de olla | Refritos con manteca, chorizo o de lata con mucha grasa → Concentrado (también trae proteína). |
+| Lentejas, garbanzos, habas, alverjón | algo (también trae proteína) | media | Igual que frijol; en sopa espesa caen bien al mediodía | — |
 | Arroz (blanco o rojo) | poca | media | Suave; útil con diarrea o náusea | Arroz frito con mucho aceite → más Concentrado. |
 | Pasta y sopa de fideo | poca | media | Suave | La sopa aguada al mediodía; de noche mejor seca y chica [NU16 · opinión (revisión, débil)]. |
 | Avena | poca–algo | media | Cocida con leche: suave y con fibra | Fibra soluble (a validar cantidad). |
@@ -160,25 +162,25 @@ Cuando dude, la regla es: **"Si está frito o capeado, sube a Concentrado."** Ej
 | Maíz pozolero | poca | media | Bien en caldo | — |
 | Bolillo, telera | poca | media–alta | Seco; medio bolillo sin migajón cae más ligero | — |
 | Pan de caja integral | poca | media | La fibra de integrales mejor de día | — |
-| Galletas saladas | poca | alta | Útiles con náusea (secas, simples) | Por ser secas son densas: unas cuantas. |
-| Cereal de caja | poca | alta | — | Los que llevan sellos de azúcar → Concentrado. |
 
-**Concentrado**
+**Pieza: Concentrado**
 
-| Alimento | Proteína | Densidad | Con GLP-1 | Nota |
+| Alimento | ¿Trae proteína? | Densidad | Con GLP-1 | Nota |
 |---|---|---|---|---|
-| Aguacate, guacamole | poca | alta | La grasa en exceso puede dar náusea; poquito cae bien | Grasa que el cuerpo necesita; ayuda a la vesícula y a absorber vitaminas [NU02 · opinión (consenso)]. |
-| Cacahuates naturales, nueces, almendras | algo (+proteína) | alta | Útiles en licuado o como colación chica | Un puñito rinde mucho. |
-| Pepitas de calabaza, ajonjolí, chía | algo (+proteína) | alta | Bien en poca cantidad | — |
-| Crema de cacahuate sin azúcar | algo (+proteína) | alta | Útil en licuado con poca hambre | Se mide con el pulgar o una cucharadita. |
+| Aguacate, guacamole | poca | alta | La grasa en exceso puede dar náusea; poquito cae bien | Grasa saludable. Las guías piden no quitar la grasa por completo: la grasa en general ayuda a absorber vitaminas y a vaciar la vesícula [NU02 · opinión (consenso)]. |
+| Cacahuates naturales, nueces, almendras | algo (también trae proteína) | alta | Útiles en licuado o como colación chica | Un puñito basta. |
+| Pepitas de calabaza, ajonjolí, chía | algo (también trae proteína) | alta | Bien en poca cantidad | — |
+| Crema de cacahuate sin azúcar | algo (también trae proteína) | alta | Útil en licuado con poca hambre | Se mide con el pulgar o una cucharadita. |
 | Aceite, manteca, mantequilla | — | alta | En exceso empeora náusea | Un poco para cocinar sí va. |
 | Crema, mayonesa | — | alta | Pesadas con náusea | — |
-| Queso Oaxaca, Chihuahua, manchego, añejo, cotija | mucha (+proteína) | alta | Grasos; los quesos maduros caen más pesados [NU16 · opinión (revisión, débil)] | Aporta proteína, pero en poco bocado mucha energía. |
-| Chicharrón de cerdo | algo (+proteína) | alta | Muy grasoso | En salsa verde, poquito, como guisado. |
-| Carnitas, chorizo, longaniza, tocino | algo (+proteína) | alta | Muy grasosos; evitar en días de náusea | — |
-| Tamal (de masa con manteca) | poca | alta | Pesado; medio tamal en días de poca hambre | La "guajolota" (tamal en bolillo) suma dos Rendidores densos. |
+| Queso Oaxaca, Chihuahua, manchego, añejo, cotija | mucha (también trae proteína) | alta | Grasos; los quesos maduros caen más pesados [NU16 · opinión (revisión, débil)] | Aporta proteína, pero en poco bocado mucha energía. |
+| Chicharrón de cerdo | a validar por nutrióloga | alta | Muy grasoso | En salsa verde, poquito, como guisado. |
+| Carnitas, chorizo, longaniza, tocino | algo (también trae proteína) | alta | Muy grasosos; evitar en días de náusea | — |
 | Pan dulce (concha, cuerno, oreja, dona) | poca | alta | Puede caer bien o pesado según la persona | Se disfruta, se decide cuándo y cuánto. |
 | Galletas dulces, pastel, chocolate, dulces | poca | alta | — | — |
+| Galletas saladas | poca | alta | Útiles con náusea (secas, simples) | Secas y procesadas: por eso Concentrado. Unas cuantas bastan. |
+| Cereal de caja | poca | alta | — | Procesado y seco; revisa sellos de azúcar. |
+| Tortilla de harina | poca | alta | Bien tolerada | La masa lleva grasa; más densa que la de maíz (a validar). |
 | Papas, frituras y totopos de bolsa; chicharrón de harina | poca | alta | Salados y grasos | Revisa sellos. |
 | Gorditas, sopes, flautas, chiles capeados (fritos) | algo | alta | Lo frito empeora náusea [NU02 · opinión (consenso)] | La misma masa en comal es Rendidor. |
 | Alegría (amaranto con miel), granola | poca | alta | — | — |
@@ -192,11 +194,11 @@ Cuando dude, la regla es: **"Si está frito o capeado, sube a Concentrado."** Ej
 | Té o infusión sin azúcar (manzanilla, hierbabuena, jengibre) | sin calorías | El té de jengibre o menta puede ayudar con la náusea [NU01 · opinión (consenso)] | Cuenta como líquido. |
 | Café sin azúcar | sin calorías | Puede dar agruras a algunos | Cuenta como líquido. |
 | Agua de jamaica, limón o pepino sin azúcar | sin calorías | Bien | Con azúcar → Bebida con calorías. |
-| Leche sola | Fuerza | Bien en licuado | Ver Fuerza. |
+| Leche sola | Proteína | Bien en licuado | Ver Proteína. |
 | Refresco | Bebida con calorías | Gas y azúcar: náusea y dispepsia [NU02 · opinión (consenso)] | Cambiar el refresco por agua o bebida sin calorías bajó el IMC en ensayos [NU54 · ensayo (metaanálisis)]. |
 | Agua de sabor con azúcar | Bebida con calorías | — | Pedirla "con poquita azúcar" es un paso. |
 | Jugo (aunque sea natural) | Bebida con calorías | Ácido para algunos | Mejor la fruta entera (Fresco). |
-| Atole, champurrado | Bebida con calorías | Suave y caliente; puede ayudar en días de poca hambre si lleva leche | Con leche suma algo de Fuerza. |
+| Atole, champurrado | Bebida con calorías | Suave y caliente; puede ayudar en días de poca hambre si lleva leche | Con leche suma algo de proteína. |
 | Café de olla con azúcar, frappé | Bebida con calorías | — | — |
 | Cerveza, michelada, pulque, destilados con refresco | Bebida con calorías | Ver F.4 (alcohol) | Minimizar [NU02 · opinión (consenso)], [NU07 · ensayo (guía)]. |
 
@@ -204,22 +206,22 @@ Cuando dude, la regla es: **"Si está frito o capeado, sube a Concentrado."** Ej
 
 La habilidad que se enseña es **"desarmar"** el platillo: ver dónde está cada pieza y armarlo a tu modo. No hay platillo prohibido.
 
-| Platillo | Dónde está la Fuerza | Fresco | Rendidor | Concentrado | Cómo pedirlo o armarlo | Con poca hambre o náusea |
+| Platillo | Dónde está la Proteína | Fresco | Rendidor | Concentrado | Cómo pedirlo o armarlo | Con poca hambre o náusea |
 |---|---|---|---|---|---|---|
-| Tacos de guisado (tinga, bistec a la mexicana, rajas con huevo) | El guisado | Salsa, cebolla, nopales | Tortilla (1 por taco; doble = 2) | Arroz o papa que a veces ponen debajo; crema | Tortilla sencilla, guisado con carne o huevo, extra nopales | 1–2 tacos, el de más Fuerza primero |
+| Tacos de guisado (tinga, bistec a la mexicana, rajas con huevo) | El guisado | Salsa, cebolla, nopales | Tortilla (1 por taco; doble = 2) | Arroz o papa que a veces ponen debajo; crema | Tortilla sencilla, guisado con carne o huevo, extra nopales | 1–2 tacos, el de más Proteína primero |
 | Tacos de pastor, bistec, suadero | La carne | Cebolla, cilantro, piña, salsa | Tortilla | La grasa del trompo o la plancha; suadero es más graso | Bistec o pastor escurrido; pide cebollitas o nopal asado | Bistec o pollo, sin grasa extra |
-| Tacos de canasta | Poca (frijol, chicharrón, papa) | Salsa | Tortilla | Están bañados en grasa | Combinar con una Fuerza aparte | Mejor otra opción en días de náusea |
-| Quesadilla de comal | El queso | Flor de calabaza, champiñones, rajas | Tortilla | Queso Oaxaca (+proteína) | Pide "con poquito queso" y relleno de verdura o pollo | 1 quesadilla con panela o pollo |
+| Tacos de canasta | Poca (frijol, chicharrón, papa) | Salsa | Tortilla | Llevan mucha grasa | Combinar con una proteína aparte | Mejor otra opción en días de náusea |
+| Quesadilla de comal | El queso | Flor de calabaza, champiñones, rajas | Tortilla | Queso Oaxaca (también trae proteína) | Pide "con poquito queso" y relleno de verdura o pollo | 1 quesadilla con panela o pollo |
 | Quesadilla frita (de mercado) | El relleno | Relleno de verdura | Masa | Fritura | Pídela de comal si se puede | Evitar frita |
 | Caldo de pollo / tlalpeño / de res | La pieza de carne | Verduras del caldo | Arroz, papa, tortilla | Aguacate, la grasa del caldo | Mucha verdura, pieza sin piel, desgrasado | Primero la carne, el caldo en sorbos; de noche mejor no caldos [NU16 · opinión (revisión, débil)] |
-| Sopa de fideo / sopa de pasta | Casi no trae | Jitomate | Fideo | Aceite del sofrito | Taza chica como entrada, no como plato principal | Suave; pero suma Fuerza aparte |
+| Sopa de fideo / sopa de pasta | Casi no trae | Jitomate | Fideo | Aceite del sofrito | Taza chica como entrada, no como plato principal | Suave; pero suma proteína aparte |
 | Pozole (rojo, blanco, verde) | Pollo o maciza de cerdo | Lechuga, rábano, cebolla | Maíz pozolero, tostada | Cabeza o carne grasa, crema, chicharrón, aguacate | Pollo o maciza, "carga" de lechuga y rábano, tostada horneada | Tazón chico; primero carne, maíz si cabe |
 | Mole con pollo | El pollo | Ensalada aparte | Arroz, tortilla | La salsa de mole (lleva grasa, semillas y a veces chocolate) | Pieza de pollo sin piel, mole "bañado" no "ahogado", arroz chico | El mole puede caer pesado; poca salsa |
 | Enchiladas (verdes, rojas, suizas) | Pollo o queso | Salsa, lechuga | Tortillas (3–5) | Tortilla pasada por aceite, crema, queso gratinado | 2–3 enchiladas horneadas de pollo, poca crema | 1–2, salsa no picante |
 | Entomatadas / enfrijoladas | Pollo, huevo o queso dentro | Salsa de jitomate, cebolla | Tortillas, frijol | Crema, queso | Rellenas de pollo o huevo | Ver receta 9 |
 | Chilaquiles | Pollo deshebrado, huevo | Salsa, cebolla | — | Totopos fritos, crema, queso | Con pollo o huevo, poca crema; totopos horneados en casa | Porción chica; salsa verde suave |
 | Torta | Milanesa, pierna, jamón, huevo | Jitomate, lechuga, aguacate | Bolillo o telera | Mayonesa, aguacate, milanesa frita | Pierna o pollo, sin migajón, media torta | Media torta |
-| Tamal | Poca (relleno de pollo o rajas con queso) | Salsa | — | Masa con manteca | 1 tamal + una Fuerza (huevo, café con leche) | Medio tamal |
+| Tamal | Poca (relleno de pollo o rajas con queso) | Salsa | Masa | Manteca de la masa | 1 tamal + una proteína (huevo, café con leche) | Medio tamal |
 | Sopes, huaraches, tlacoyos (de comal) | Pollo, bistec, queso, huevo encima | Nopales, salsa, lechuga | Masa | Crema, queso, si se fríen | Tlacoyo de comal con nopales y queso fresco | 1 tlacoyo |
 | Flautas / tacos dorados | Pollo o res | Lechuga, salsa | Tortilla | Fritura, crema | 2 flautas + ensalada; o "tacos dorados al horno" en casa | Evitar en días de náusea |
 | Ceviche / coctel de camarón | Pescado, camarón | Jitomate, pepino, cebolla | Tostadas, galletas | Aguacate, mayonesa | Tostada horneada | El limón y el picante pueden dar agruras |
@@ -233,25 +235,25 @@ La habilidad que se enseña es **"desarmar"** el platillo: ver dónde está cada
 
 **Plato de 4 (comida fuerte o cena normal), en un plato de tamaño normal de tu casa (no el de pozole):**
 
-- **Fuerza:** un cuarto del plato o un poco más; como medida, **la palma de tu mano** (grosor y tamaño, sin dedos).
+- **Proteína:** un cuarto del plato o un poco más; como medida, **la palma de tu mano** (grosor y tamaño, sin dedos).
 - **Fresco:** la mitad del plato.
 - **Rendidor:** un cuarto del plato: 1–2 tortillas, o un puño de arroz, papa o pasta, o media taza de frijoles.
 - **Concentrado:** un toque: **un pulgar** (el aceite con que se cocinó, unas rebanadas de aguacate, una cucharada de crema o un poco de queso Oaxaca).
 
-**El orden importa: Fuerza → Fresco → Rendidor.** Comer primero la proteína aumenta la probabilidad de llegar a la meta cuando el apetito es poco [NU01 · opinión (consenso)].
+**El orden importa: Proteína → Fresco → Rendidor.** Comer primero la proteína aumenta la probabilidad de llegar a la meta cuando el apetito es poco [NU01 · opinión (consenso)].
 
 **Cómo se come:** despacio, sentado, y se para cuando estás "a gusto", no "lleno" [NU02 · opinión (consenso)]. Con GLP-1 el "lleno" llega antes y pasarse da náusea [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
 
 ### B.7 El plato chico (días de poca hambre)
 
-Cuando no cabe la comida, **el plato se encoge, pero la Fuerza no**:
+Cuando no cabe la comida, **el plato se encoge, la proteína no**:
 
 1. Sirve en plato chico o de postre.
-2. Pon primero la Fuerza (palma o media palma) y cómela primero.
+2. Pon primero la Proteína (palma o media palma) y cómela primero.
 3. Luego unas cucharadas de Fresco cocido y suave (calabacita, chayote, zanahoria).
 4. Rendidor si cabe: media tortilla, unas cucharadas de arroz.
 5. Si no cabe nada más, lo que quedó se guarda para la siguiente comida (en un par de horas).
-6. Si en todo el día no entra casi nada, ver F.6 (licuado de Fuerza) y la regla de las 4 horas (F.5).
+6. Si en todo el día no entra casi nada, ver F.6 (licuado que sostiene) y la regla de las 4 horas (F.5).
 
 Un poco de Concentrado nutritivo (crema de cacahuate en el licuado, aguacate) puede ayudar a no quedarse muy corto de energía. Si hay náusea, la grasa se limita [NU02 · opinión (consenso)]. La nutrióloga decide cuál pesa más en cada persona.
 
@@ -261,32 +263,32 @@ Propuesta de **8 microlecciones** (3–5 tarjetas cada una, una idea por tarjeta
 
 | # | Microlección | Idea única | Acción fuera de la app |
 |---|---|---|---|
-| P4-1 | Tu plato tiene 4 piezas | Fuerza, Fresco, Rendidor, Concentrado. Ningún alimento está prohibido. | Toma foto de tu comida y dime qué piezas ves. |
-| P4-2 | La Fuerza va primero | Con GLP-1 el reto es comer suficiente proteína. | En tu siguiente comida, empieza por la Fuerza. |
+| P4-1 | Tu plato tiene 4 piezas | Proteína, Fresco, Rendidor, Concentrado. Ningún alimento está prohibido. | Toma foto de tu comida y dime qué piezas ves. |
+| P4-2 | La proteína va primero | Con GLP-1 el reto es comer suficiente proteína. | En tu siguiente comida, empieza por la proteína. |
 | P4-3 | Fresco: el que llena | Mucha agua y fibra, poca energía por bocado. | Agrega un Fresco a una comida de hoy. |
-| P4-4 | Rendidor: la tortilla sí va | Energía de la mesa mexicana; frijol y lenteja traen +proteína. | Cuenta tus tortillas de hoy, sin cambiar nada. |
-| P4-5 | Concentrado: poquito rinde mucho | Mucha energía en poco bocado; algunos son nutritivos. | Mide con tu pulgar el aceite o el aguacate de una comida. |
+| P4-4 | Rendidor: la tortilla sí va | Energía de la mesa mexicana; frijol y lenteja también traen proteína. | Cuenta tus tortillas de hoy, sin cambiar nada. |
+| P4-5 | Concentrado: un toque basta | Mucha energía en poco bocado; algunos son nutritivos. | Mide con tu pulgar el aceite o el aguacate de una comida. |
 | P4-6 | Lo que se toma no llena | Bebidas con calorías. | Cambia una bebida con calorías por agua o una sin calorías, si quieres. |
 | P4-7 | Desarma tu taco | Platillos combinados. | Desarma tu platillo favorito en las 4 piezas. |
-| P4-8 | Tu plato chico | Días de poca hambre: se encoge el plato, no la Fuerza. | Arma un plato chico y mándame foto. |
+| P4-8 | Tu plato chico | Días de poca hambre: se encoge el plato, no la proteína. | Arma un plato chico y mándame foto. |
 
 **Ejemplo de tarjetas (P4-2):**
 
 > 1/4 · Con tu tratamiento es normal tener menos hambre. Eso ayuda. Pero hay un riesgo: comer tan poco que tu cuerpo no reciba lo que necesita, sobre todo **proteína**.
 >
-> 2/4 · La proteína cuida tus músculos mientras bajas de peso. En Lunes le decimos **Fuerza**: huevo, pollo, pescado, atún, panela, yogur natural, frijoles con queso.
+> 2/4 · La proteína cuida tus músculos mientras bajas de peso. En tu Plato de 4 es la pieza **Proteína**: huevo, pollo, pescado, atún, panela, yogur natural, frijoles con queso.
 >
-> 3/4 · El truco es el orden: **la Fuerza va primero**. Si te llenas a la mitad del plato, ya comiste lo más importante.
+> 3/4 · El truco es el orden: **la proteína va primero**. Si te llenas a la mitad del plato, ya comiste lo más importante.
 >
-> 4/4 · Hoy, en tu comida, empieza por la Fuerza. Mañana te pregunto cómo te fue.
+> 4/4 · Hoy, en tu comida, empieza por la proteína. Mañana te pregunto cómo te fue.
 
 **Quiz que no castiga (P4-1):**
 
 > ¿En qué pieza va la tortilla de maíz?
-> a) Fuerza · b) Rendidor · c) Concentrado
+> a) Proteína · b) Rendidor · c) Concentrado
 > Si responde (a) o (c): "Casi. La tortilla es **Rendidor**: da energía y es la base de la mesa mexicana. Si está frita, como en tostada dorada, ahí sí sube a Concentrado." Si responde (b): "¡Exacto! Rendidor. Y sí va en tu plato."
 
-**Prueba de dominio (teach-back):** la persona desarma por escrito o en audio su comida del día y dice qué pieza puso primero. Se considera dominada si identifica la Fuerza y al menos 3 de las 4 piezas sin ayuda [CO62 · asociación (revisión sistemática)].
+**Prueba de dominio (teach-back):** la persona desarma por escrito o en audio su comida del día y dice qué pieza puso primero. Se considera dominada si identifica la Proteína y al menos 3 de las 4 piezas sin ayuda; este umbral es **opinión** (propuesta propia). El teach-back como método tiene respaldo [CO62 · asociación (revisión sistemática)].
 
 ---
 
@@ -298,38 +300,38 @@ Propuesta de **8 microlecciones** (3–5 tarjetas cada una, una idea por tarjeta
 
 | Tiempo | Hora orientativa | Qué lleva | Por qué |
 |---|---|---|---|
-| **Desayuno** | 7:00–9:00 | Fuerza + Rendidor + Fresco. Aquí va bien la fibra (frijol, avena, nopales). | Empezar el día con proteína; la fibra de día y no de noche ayuda con náusea y estreñimiento [NU16 · opinión (revisión, débil)], [NU02 · opinión (consenso)]. |
-| **Almuerzo o colación** | 10:30–12:00 | Fuerza chica + Fresco (fruta). | Con GLP-1 es fácil pasar muchas horas sin comer y luego tener antojo fuerte en la tarde o noche [H8 · opinión]. La fruta va mejor como colación que dentro de la comida grande [NU16 · opinión (revisión, débil)]. |
+| **Desayuno** | 7:00–9:00 | Proteína + Rendidor + Fresco. Aquí va bien la fibra (frijol, avena, nopales). | Empezar el día con proteína; la fibra de día y no de noche ayuda con náusea y estreñimiento [NU16 · opinión (revisión, débil)], [NU02 · opinión (consenso)]. |
+| **Almuerzo o colación** | 10:30–12:00 | Proteína chica + Fresco (fruta). | Con GLP-1 es fácil pasar muchas horas sin comer y luego tener antojo fuerte en la tarde o noche [H8 · opinión]. La fruta va mejor como colación que dentro de la comida grande [NU16 · opinión (revisión, débil)]. |
 | **Comida fuerte** | 14:00–16:00 | Plato de 4 completo. Aquí van caldos, leguminosas y la porción más grande. | Es la comida principal en México; la fibra y las leguminosas van mejor al mediodía [NU16 · opinión (revisión, débil)]. |
-| **Colación de la tarde** (opcional) | 17:30–18:30 | Fuerza chica (yogur, queso, huevo) o el "café con pan" decidido con calma. | Evita llegar a la noche con hambre fuerte. |
-| **Cena ligera** | 20:00–21:00 | Fuerza suave (pescado, pollo, huevo, panela) + Fresco cocido con poca fibra + Rendidor chico. Sin caldos, sin leguminosas, sin fritos. | La náusea y el vómito son más frecuentes de noche; cena ligera y baja en fibra [NU16 · opinión (revisión, débil)]. No acostarse justo después [NU16 · opinión (revisión, débil)]. |
+| **Colación de la tarde** (opcional) | 17:30–18:30 | Proteína chica (yogur, queso, huevo) o el "café con pan" decidido con calma. | Evita llegar a la noche con hambre fuerte. |
+| **Cena ligera** | 20:00–21:00 | Proteína suave (pescado, pollo, huevo, panela) + Fresco cocido con poca fibra + Rendidor chico. Sin caldos, sin leguminosas, sin fritos. | La náusea y el vómito son más frecuentes de noche; cena ligera y baja en fibra [NU16 · opinión (revisión, débil)]. No acostarse justo después [NU16 · opinión (revisión, débil)]. |
 
 Algunas personas toleran mejor **4 a 6 comidas pequeñas** [NU02 · opinión (consenso, evidencia limitada)] o "desayunar y luego comidas pequeñas cada 3–4 horas" cuando hay náusea [NU01 · opinión (consenso)]. El plan base usa 4–5 tiempos y la nutrióloga ajusta.
 
 ### C.2 Metas base (tal como vienen en la evidencia)
 
-> Son **consensos y revisiones**, no metas oficiales específicas para GLP-1 (Vacíos de evidencia, investigación PubMed). **Con enfermedad renal, insuficiencia cardiaca o en adultos mayores, la cifra la pone el médico o la nutrióloga.**
+> Son **consensos y revisiones**, no metas oficiales específicas para GLP-1 (Vacíos de evidencia, investigación PubMed). **Todas las cifras de proteína, fibra y líquidos de esta tabla son valor a validar por nutrióloga.** **Con enfermedad renal, insuficiencia cardiaca o en adultos mayores, la cifra la pone el médico o la nutrióloga.**
 
 | Qué | Meta propuesta | Fuente | Nota |
 |---|---|---|---|
-| Proteína, fase de pérdida | 1.2–1.5 g/kg de peso actual/día (≈25–30 % de la energía en una dieta de 1,600 kcal) | [NU02 · opinión (consenso)] | Otros textos dan 1.0–1.5 g/kg de peso ajustado o **80–120 g/día** como meta absoluta, más fácil de seguir [NU01 · opinión (consenso)], [NU02 · opinión (consenso)]. No hay una cifra única. Usar el peso actual puede sobreestimar en personas con más grasa [NU01 · opinión (consenso)]. |
-| Proteína, propuesta clínica reciente | ≥1.2 g/kg; hasta 1.6 g/kg sin enfermedad renal; ~0.3–0.4 g/kg por comida | [NU21 · opinión (revisión, débil)] | Con enfermedad renal, la cifra la pone el médico o la nutrióloga. |
-| Proteína por comida | ≥25–30 g por comida | [NU44 · opinión (revisión, débil)] | Sostiene el mensaje "Fuerza en cada comida". |
-| Proteína, mantenimiento | ≥0.8 g/kg/día; adultos mayores ≥1.0–1.2 | [NU02 · opinión (consenso)], [NU43 · opinión (consenso)] | PROT-AGE: limitar si la filtración renal es <30 [NU43 · opinión (consenso)]. |
-| Fibra | ≥25 g/día mujeres; ≥30 g/día hombres; ≥35 g/día con diabetes. Mezclar fuentes y **subir poco a poco con más agua** | [NU02 · opinión (consenso)], [NU48 · ensayo (metaanálisis)] | El mayor beneficio en desenlaces se vio con 25–29 g/día [NU48 · ensayo (metaanálisis)]. |
-| Líquidos | >2 L/día; 2–4 L o ~35 mL/kg según clima y actividad; más con diarrea, vómito, ejercicio o ayuno. Orina oscura = falta de agua | [NU02 · opinión (consenso)] | Con insuficiencia cardiaca o renal, la meta la pone el médico. |
+| Proteína, fase de pérdida | 1.2–1.5 g/kg de peso actual/día · **valor a validar por nutrióloga** | [NU02 · opinión (consenso)] | Otros textos dan 1.0–1.5 g/kg de peso ajustado o **80–120 g/día** como meta absoluta, más fácil de seguir [NU01 · opinión (consenso)], [NU02 · opinión (consenso)]. No hay una cifra única. Usar el peso actual puede sobreestimar en personas con más grasa [NU01 · opinión (consenso)]. |
+| Proteína, propuesta clínica reciente | ≥1.2 g/kg; hasta 1.6 g/kg sin enfermedad renal; ~0.3–0.4 g/kg por comida · **valor a validar por nutrióloga** | [NU21 · opinión (revisión, débil)] | Con enfermedad renal, la cifra la pone el médico o la nutrióloga. |
+| Proteína por comida | ≥25–30 g por comida · **valor a validar por nutrióloga** | [NU44 · opinión (revisión, débil)] | Sostiene el mensaje "proteína en cada comida". |
+| Proteína, mantenimiento | ≥0.8 g/kg/día; adultos mayores ≥1.0–1.2 · **valor a validar por nutrióloga** | [NU02 · opinión (consenso)], [NU43 · opinión (consenso)] | PROT-AGE: limitar si la filtración renal es <30 [NU43 · opinión (consenso)]. |
+| Fibra | ≥25 g/día mujeres; ≥30 g/día hombres; ≥35 g/día con diabetes. Mezclar fuentes y **subir poco a poco con más agua** · **valor a validar por nutrióloga** | [NU02 · opinión (consenso)], [NU48 · ensayo (metaanálisis)] | El mayor beneficio en desenlaces se vio con 25–29 g/día [NU48 · ensayo (metaanálisis)]. |
+| Líquidos | >2 L/día; 2–4 L o ~35 mL/kg según clima y actividad; más con diarrea, vómito, ejercicio o ayuno. Orina oscura = falta de agua · **valor a validar por nutrióloga** | [NU02 · opinión (consenso)] | Con insuficiencia cardiaca o renal, la meta la pone el médico. |
 | Energía mínima (kcal) | **s/d** | — | El programa **no** pone un número. Lo define la nutrióloga (ver Anexo, nota 1). |
 | Grasa | No quitarla del todo: un poco de grasa saludable en cada comida | [NU02 · opinión (consenso)] | Ayuda a vaciar la vesícula y absorber vitaminas; las cifras en gramos se dejan a la nutrióloga. |
 | Alcohol | Minimizar | [NU02 · opinión (consenso)], [NU07 · ensayo (guía)] | Ver F.4. |
 | Micronutrientes en riesgo | Hierro, calcio, magnesio, zinc, vitaminas A, D, E, K, B1, B12 y C | [NU01 · opinión (consenso)], [NU22 · asociación], [NU24 · opinión (revisión)] | 12.7 % con deficiencia diagnosticada a 6 meses [NU23 · asociación]. Lunes **detecta y deriva**; el médico decide laboratorios y suplementos. |
 
-**Ejemplo para la nutrióloga (no para la persona):** una persona de 100 kg con 1.2–1.5 g/kg de peso actual tendría 120–150 g/día; con la meta absoluta de 80–120 g/día tendría menos. Esa diferencia es justo lo que la nutrióloga resuelve caso por caso.
+**Nota para la nutrióloga (no para la persona):** NU02 expresa la meta de 1.2–1.5 g/kg también como ≈25–30 % de la energía de una dieta de 1,600 kcal; se deja aquí solo como referencia del consenso, **valor a validar por nutrióloga**, y no se usa en el programa. **Ejemplo:** una persona de 100 kg con 1.2–1.5 g/kg de peso actual tendría 120–150 g/día; con la meta absoluta de 80–120 g/día tendría menos. Esa diferencia es justo lo que la nutrióloga resuelve caso por caso.
 
 ### C.3 Cómo se traduce la meta al plato (sin contar gramos)
 
-La persona **no** necesita calcular gramos. La nutrióloga traduce la meta a **palmas de Fuerza por día** (ver D.1), por ejemplo: "una palma en desayuno, comida y cena, y media palma en cada colación". Cuántas palmas corresponden a cada meta en gramos es **valor a validar por nutrióloga**.
+La persona **no** necesita calcular gramos. La nutrióloga traduce la meta a **palmas de proteína por día** (ver D.1), por ejemplo: "una palma en desayuno, comida y cena, y media palma en cada colación". Cuántas palmas corresponden a cada meta en gramos es **valor a validar por nutrióloga**.
 
-Seguimiento simple: **"¿Hubo Fuerza en esta comida? sí / no"** (registro mínimo, ver `04-motor-de-habitos.md`).
+Seguimiento simple: **"¿Hubo proteína en esta comida? sí / no"** (registro mínimo, ver `04-motor-de-habitos.md`).
 
 ### C.4 Qué tan personal es el plan (decisión abierta 1)
 
@@ -345,9 +347,9 @@ Seguimiento simple: **"¿Hubo Fuerza en esta comida? sí / no"** (registro míni
 
 1. **Entrada:** cuestionario de hábitos (horarios, qué come hoy, quién cocina, presupuesto, comida fuera), tamizaje de conducta alimentaria y de inseguridad alimentaria [NU01 · opinión (consenso)]; el tamizaje y la ruta están en `06-seguridad-clinica.md`.
 2. **Valoración de la nutrióloga** (en línea o asíncrona con los datos de entrada): asigna tamaño de plan y ajustes. Si la persona ya tiene nutrióloga, se le pide su plan y Lunes lo traduce a Plato de 4.
-3. **Semanas 1–3:** Plato de 4 + "Fuerza primero" + mini registro "qué comí → cómo me cayó" (F.8).
+3. **Semanas 1–3:** Plato de 4 + "la proteína va primero" + mini registro "qué comí → cómo me cayó" (F.8).
 4. **Semana 3 o 4:** práctica de 3 días de registro detallado (G.4) que la nutrióloga revisa.
-5. **Ajustes:** por síntomas, por pérdida de peso muy rápida o comer muy poco [NU02 · opinión (consenso)], por cambios que indique el médico.
+5. **Ajustes:** por síntomas, por pérdida de peso muy rápida o comer muy poco [NU02 · opinión (consenso)] (criterios y tiempos de aviso de `06-seguridad-clinica.md` §4 y §8.1; ver F.1), por cambios que indique el médico.
 
 ---
 
@@ -361,7 +363,7 @@ La mano siempre va contigo y es proporcional a tu cuerpo. Es un método de **est
 
 | Medida | Cómo se ve | Para qué pieza | Ejemplos |
 |---|---|---|---|
-| **Palma** | Tamaño y grosor de tu palma, sin dedos | Fuerza | Un bistec, una pechuga chica, un filete de pescado, una rebanada gruesa de panela |
+| **Palma** | Tamaño y grosor de tu palma, sin dedos | Proteína | Un bistec, una pechuga chica, un filete de pescado, una rebanada gruesa de panela |
 | **Puño** | Tu puño cerrado | Rendidor cocido, fruta picada | Arroz, pasta, papa, avena cocida, fruta en cubos |
 | **Dos manos juntas** | Las dos palmas abiertas, juntas, como cuenco | Fresco | Ensalada, nopales, verduras cocidas |
 | **Pulgar** | Tu dedo pulgar completo | Concentrado de grasa | Aceite, crema, crema de cacahuate, mantequilla, aguacate |
@@ -374,13 +376,13 @@ La "unidad Lunes" es una medida casera fácil de repetir. **No** se afirma que c
 
 | Pieza | Alimento | Unidad Lunes (medida casera) | Equivalencia SMAE / gramos / kcal |
 |---|---|---|---|
-| Fuerza | Huevo | 1 pieza | valor a validar por nutrióloga |
-| Fuerza | Pollo, res, cerdo magro, pescado | 1 palma | valor a validar por nutrióloga |
-| Fuerza | Atún en agua | ½ lata drenada | valor a validar por nutrióloga |
-| Fuerza | Queso panela o fresco | 1 rebanada del tamaño de 2 dedos juntos | valor a validar por nutrióloga |
-| Fuerza | Yogur natural | 1 taza (taza medidora) o 1 envase individual | valor a validar por nutrióloga |
-| Fuerza | Leche | 1 taza | valor a validar por nutrióloga |
-| Fuerza | Requesón | ½ taza | valor a validar por nutrióloga |
+| Proteína | Huevo | 1 pieza | valor a validar por nutrióloga |
+| Proteína | Pollo, res, cerdo magro, pescado | 1 palma | valor a validar por nutrióloga |
+| Proteína | Atún en agua | ½ lata drenada | valor a validar por nutrióloga |
+| Proteína | Queso panela o fresco | 1 rebanada del tamaño de 2 dedos juntos | valor a validar por nutrióloga |
+| Proteína | Yogur natural | 1 taza (taza medidora) o 1 envase individual | valor a validar por nutrióloga |
+| Proteína | Leche | 1 taza | valor a validar por nutrióloga |
+| Proteína | Requesón | ½ taza | valor a validar por nutrióloga |
 | Fresco | Verdura cocida | 1 taza o dos manos juntas de cruda | valor a validar por nutrióloga |
 | Fresco | Nopales | 1 taza | valor a validar por nutrióloga |
 | Fresco | Fruta picada | 1 puño | valor a validar por nutrióloga |
@@ -408,13 +410,13 @@ El SMAE es la referencia que usan las nutriólogas en México para traducir porc
 | Frutas | Fresco |
 | Cereales y tubérculos sin grasa | Rendidor |
 | Cereales y tubérculos con grasa | Rendidor o Concentrado (según cuánta grasa) |
-| Leguminosas | Rendidor (+proteína) |
-| Alimentos de origen animal con muy bajo o bajo aporte de grasa | Fuerza |
-| Alimentos de origen animal con moderado aporte de grasa | Fuerza (porción cuidada) |
-| Alimentos de origen animal con alto aporte de grasa | Concentrado (+proteína) |
-| Leche (descremada, semidescremada, entera) | Fuerza |
+| Leguminosas | Rendidor (también trae proteína) |
+| Alimentos de origen animal con muy bajo o bajo aporte de grasa | Proteína |
+| Alimentos de origen animal con moderado aporte de grasa | Proteína (porción cuidada) |
+| Alimentos de origen animal con alto aporte de grasa | Concentrado (también trae proteína) |
+| Leche (descremada, semidescremada, entera) | Proteína |
 | Leche con azúcar | Bebidas con calorías |
-| Aceites y grasas (sin proteína / con proteína) | Concentrado / Concentrado (+proteína) |
+| Aceites y grasas (sin proteína / con proteína) | Concentrado / Concentrado (también trae proteína) |
 | Azúcares (sin grasa / con grasa) | Concentrado o Bebidas con calorías |
 | Alimentos libres de energía | Bebidas sin calorías, condimentos, salsas caseras |
 | Bebidas alcohólicas | Bebidas con calorías |
@@ -425,7 +427,7 @@ Con esta tabla la nutrióloga puede escribir su plan en equivalentes y Lunes lo 
 
 La regla para adaptar cualquier receta o menú: **cambia una pieza por otra de la misma categoría**, en la misma medida casera.
 
-- **Fuerza:** pollo ↔ pescado ↔ huevo ↔ panela ↔ atún ↔ res magra ↔ soya texturizada.
+- **Proteína:** pollo ↔ pescado ↔ huevo ↔ panela ↔ atún ↔ res magra ↔ soya texturizada.
 - **Fresco:** calabacita ↔ chayote ↔ nopales ↔ ejotes ↔ espinaca; papaya ↔ melón ↔ guayaba ↔ manzana.
 - **Rendidor:** 1 tortilla ↔ 1 puño de arroz ↔ ½ taza de frijoles ↔ ½ bolillo sin migajón (equivalencia exacta: valor a validar por nutrióloga).
 - **Concentrado:** aceite ↔ aguacate ↔ crema ↔ cacahuates, en medida de pulgar o puñito.
@@ -438,7 +440,7 @@ La regla para adaptar cualquier receta o menú: **cambia una pieza por otra de l
 
 ### E.1 Siete días de ejemplo
 
-Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa versión: plato chico, Fuerza primero, comida sencilla (cocida, al vapor, al horno), sin fritos ni picante, líquidos en sorbos entre comidas, cena muy ligera [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
+Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa versión: plato chico, la proteína primero, comida sencilla (cocida, al vapor, al horno), sin fritos ni picante, líquidos en sorbos entre comidas, cena muy ligera [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
 
 **Día 1 · Lunes en casa (presupuesto medio)**
 
@@ -454,9 +456,9 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 
 | Tiempo | Día normal | Día con poca hambre o náusea |
 |---|---|---|
-| Desayuno | Licuado de Fuerza (receta 7) o yogur con avena y plátano (receta 10) | ½ licuado en sorbos durante la mañana |
+| Desayuno | Licuado que sostiene (receta 7) o yogur con avena y plátano (receta 10) | ½ licuado en sorbos durante la mañana |
 | Colación | 1 huevo cocido + jícama en bastones | 1 huevo cocido o 1 rebanada de panela |
-| Comida en la fonda | Pide caldo o consomé en taza chica (o la sopa de pasta en porción chica); guisado con Fuerza (pollo en salsa verde, bistec a la mexicana, pescado); arroz en media porción o cámbialo por verdura o ensalada; 2 tortillas; agua del día "con poquita azúcar" o natural | Pide primero el guisado y come la Fuerza; el resto en recipiente para la tarde; la sopa al final en sorbos o se omite |
+| Comida en la fonda | Pide caldo o consomé en taza chica (o la sopa de pasta en porción chica); guisado con proteína (pollo en salsa verde, bistec a la mexicana, pescado); arroz en media porción o cámbialo por verdura o ensalada; 2 tortillas; agua del día "con poquita azúcar" o natural | Pide primero el guisado y come la Proteína; el resto en recipiente para la tarde; la sopa al final en sorbos o se omite |
 | Tarde (opcional) | Café con leche sin azúcar + fruta | Lo que quedó de la comida, en pequeño |
 | Cena | Tostadas horneadas de atún con pico de gallo (receta 5) | Medio sándwich de pollo deshebrado o 1 taza de yogur |
 
@@ -489,7 +491,7 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 | Colación | 1 pieza de fruta | Té |
 | Comida | Pescado empapelado con calabacita y jitomate (receta 4), 1 puño de arroz, ensalada | Pescado empapelado sin chile, arroz |
 | Pastel en la oficina | Decide antes: "una rebanada chica, sentado, despacio, y lo disfruto" o "me lo llevo para mañana" | Probablemente caiga pesado: "me lo llevo" |
-| Reunión (cervezas) | Antes de salir, come Fuerza (yogur, huevo, panela). En la reunión: decide antes cuántas, alterna con agua, botana de pepino, jícama, ceviche o 1 puñito de cacahuates (ver F.4) | En días de náusea, mejor sin alcohol [NU02 · opinión (consenso)]; agua natural o té |
+| Reunión (cervezas) | Antes de salir, come proteína (yogur, huevo, panela). En la reunión: decide antes cuántas, alterna con agua, botana de pepino, jícama, ceviche o 1 puñito de cacahuates (ver F.4) | En días de náusea, mejor sin alcohol [NU02 · opinión (consenso)]; agua natural o té |
 | Cena | Si no hubo reunión: sándwich de pollo con verdura | Galletas saladas con requesón |
 
 **Día 6 · Sábado de mercado (antojitos)**
@@ -509,7 +511,7 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 | Almuerzo tardío | 2–3 tacos de barbacoa (maciza, escurrida) con cebolla, cilantro y salsa; consomé en taza chica | 1 taco de maciza; el consomé en sorbos o se omite |
 | Comida familiar | **Pozole:** tazón mediano con pollo o maciza, "cargado" de lechuga y rábano, 1 tostada horneada. **O mole:** 1 pieza de pollo sin piel, mole "bañado", 1 puño de arroz, ensalada | Pide plato chico desde el principio ("sírveme poquito, porfa"); primero la carne; maíz o arroz si cabe |
 | "Sírvete más" | Frase lista: "Estuvo buenísimo, ya quedé a gusto. ¿Me das tantito para llevar?" | La misma frase; nadie tiene que saber de tu tratamiento si no quieres |
-| Cena | Muy ligera: fruta + 1 rebanada de panela, o té | Té; si en todo el día comiste muy poco, medio licuado de Fuerza |
+| Cena | Muy ligera: fruta + 1 rebanada de panela, o té | Té; si en todo el día comiste muy poco, medio licuado que sostiene |
 
 ### E.2 Diez recetas propias
 
@@ -519,15 +521,15 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 - *Ingredientes (1 porción):* 2 huevos · 1 taza de nopales en tiras, cocidos y escurridos · ½ jitomate picado · 1 cucharada de cebolla picada · chile serrano al gusto (opcional) · 1 cucharadita de aceite · sal.
 - *Pasos:* 1) Calienta el aceite y sofríe cebolla, jitomate y chile 2 minutos. 2) Agrega los nopales y calienta. 3) Añade los huevos batidos y revuelve hasta que cuajen.
 - *Porción:* todo el sartén + 1–2 tortillas.
-- *Piezas:* Fuerza (huevo) + Fresco (nopales, jitomate) + Concentrado (pulgar de aceite).
-- *Por qué sirve con GLP-1:* Fuerza fácil y barata en el desayuno; la fibra del nopal va de día, no de noche.
+- *Piezas:* Proteína (huevo) + Fresco (nopales, jitomate) + Concentrado (pulgar de aceite).
+- *Por qué sirve con GLP-1:* proteína fácil y barata en el desayuno; la fibra del nopal va de día, no de noche.
 - *Poca hambre o náusea:* 1 huevo, sin chile, nopales en poca cantidad.
 
 **Receta 2 · Tinga de pollo ligera**
 - *Ingredientes (4 porciones):* 2 pechugas o 4 muslos sin piel · 3 jitomates · ½ cebolla en rodajas · 1–2 chiles chipotles (opcional) · 1 diente de ajo · 1 cucharadita de aceite · sal.
 - *Pasos:* 1) Cuece el pollo en agua con sal y ajo; deshebra. 2) Licúa jitomate con chipotle y un poco del caldo. 3) Acitrona la cebolla con el aceite, agrega la salsa, hierve 5 minutos y mezcla el pollo.
 - *Porción:* 1 palma de tinga + 2 tostadas horneadas + lechuga.
-- *Piezas:* Fuerza + Fresco + Rendidor (tostada).
+- *Piezas:* Proteína + Fresco + Rendidor (tostada).
 - *Por qué sirve:* cocinada sin freír el pollo; se guarda 3 días en refrigerador (ahorra tiempo entre semana).
 - *Poca hambre o náusea:* sin chipotle; sobre arroz suave en vez de tostada.
 
@@ -535,7 +537,7 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 - *Ingredientes (4 porciones):* 4 piezas de pollo sin piel · 2 calabacitas · 1 chayote · 2 zanahorias · ¼ de col (opcional) · ¼ de cebolla · 1 diente de ajo · cilantro · sal.
 - *Pasos:* 1) Hierve el pollo con cebolla, ajo y sal 30 minutos; retira la espuma y la grasa de arriba. 2) Agrega zanahoria y chayote 10 minutos; luego calabacita y col 5 minutos. 3) Sirve con cilantro y limón.
 - *Porción:* 1 pieza de pollo + 1 taza o más de verdura + caldo.
-- *Piezas:* Fuerza + Fresco; Rendidor si se acompaña con arroz o tortilla.
+- *Piezas:* Proteína + Fresco; Rendidor si se acompaña con arroz o tortilla.
 - *Por qué sirve:* suave, hidrata y se tolera bien con poca hambre al **mediodía**. De noche, mejor no caldos [NU16 · opinión (revisión, débil)].
 - *Poca hambre o náusea:* primero el pollo deshebrado, luego verdura y al final el caldo en sorbos.
 
@@ -543,7 +545,7 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 - *Ingredientes (1 porción):* 1 filete de pescado blanco (palma) · ½ calabacita en rodajas · ½ jitomate en rodajas · 2 rodajas de cebolla · epazote u orégano · 1 cucharadita de aceite · sal y limón.
 - *Pasos:* 1) Pon todo sobre papel aluminio o de horno, cierra bien. 2) Hornea a fuego medio unos 20 minutos, o en sartén tapado con un poco de agua.
 - *Porción:* el paquete completo + 1 puño de arroz.
-- *Piezas:* Fuerza + Fresco + Concentrado (pulgar de aceite).
+- *Piezas:* Proteína + Fresco + Concentrado (pulgar de aceite).
 - *Por qué sirve:* proteína baja en grasa y cocción al vapor; ideal para cena ligera [NU16 · opinión (revisión, débil)].
 - *Poca hambre o náusea:* sin cebolla; solo calabacita.
 
@@ -551,7 +553,7 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 - *Ingredientes (1 porción):* 1 lata de atún en agua, drenada · ½ jitomate · ¼ de pepino · 1 cucharada de cebolla · cilantro · limón · 2 tostadas horneadas · 2–3 rebanadas de aguacate (opcional).
 - *Pasos:* 1) Pica jitomate, pepino, cebolla y cilantro. 2) Mezcla con el atún y limón. 3) Sirve sobre las tostadas.
 - *Porción:* 2 tostadas (½ lata por tostada).
-- *Piezas:* Fuerza + Fresco + Rendidor + Concentrado (aguacate).
+- *Piezas:* Proteína + Fresco + Rendidor + Concentrado (aguacate).
 - *Por qué sirve:* frío y sin cocinar: algunas personas con náusea toleran mejor lo frío (s/d).
 - *Poca hambre o náusea:* 1 tostada, sin cebolla ni limón si hay agruras.
 
@@ -559,15 +561,15 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 - *Ingredientes (4 porciones):* 2 tazas de frijoles de olla cocidos con su caldo · 2 tazas de nopales cocidos en cuadritos · ½ cebolla · 1 jitomate · 1 rama de epazote · 200 g o 4 rebanadas de queso panela en cubos (cantidad exacta: valor a validar por nutrióloga) · sal.
 - *Pasos:* 1) Sofríe cebolla y jitomate con muy poco aceite. 2) Agrega frijoles, nopales y epazote; hierve 10 minutos. 3) Al servir, agrega la panela en cubos.
 - *Porción:* 1 taza + 1–2 tortillas.
-- *Piezas:* Rendidor (+proteína) + Fresco + Fuerza.
+- *Piezas:* Rendidor (también trae proteína) + Fresco + Proteína.
 - *Por qué sirve:* combina proteína del queso con la fibra y proteína del frijol; muy barato. Va al **mediodía**, no en la cena [NU16 · opinión (revisión, débil)]. La fibra se sube poco a poco [NU02 · opinión (consenso)].
 - *Poca hambre o náusea:* el caldo colado con la panela; los frijoles enteros otro día. Si dan gases, porción chica.
 
-**Receta 7 · Licuado de Fuerza (para poca hambre)**
+**Receta 7 · Licuado que sostiene (para poca hambre)**
 - *Ingredientes (1 porción):* 1 taza de leche (o bebida de soya sin azúcar) · ½ taza de yogur natural · ½ plátano o 1 puño de papaya · 2 cucharadas de avena cruda · 1 cucharadita de crema de cacahuate (opcional) · canela.
 - *Pasos:* licúa todo. Toma en sorbos, en 20–30 minutos.
 - *Porción:* 1 vaso grande; se puede dividir en dos tomas.
-- *Piezas:* Fuerza + Rendidor + Fresco + Concentrado.
+- *Piezas:* Proteína + Rendidor + Fresco + Concentrado.
 - *Por qué sirve:* los licuados con leche o yogur suelen ser más fáciles que la comida sólida cuando no hay apetito [NU01 · opinión (consenso)].
 - *Poca hambre o náusea:* frío, sin crema de cacahuate; medio vaso cada vez.
 
@@ -575,7 +577,7 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 - *Ingredientes (4 porciones):* ½ kg de carne molida magra de res o de pollo · 1 chayote en cubos chicos · 2 zanahorias en cubos · 1 papa chica en cubos (opcional) · 2 jitomates licuados · ¼ de cebolla · 1 diente de ajo · sal.
 - *Pasos:* 1) Dora la carne en su propia grasa; escurre la grasa que suelte. 2) Agrega cebolla y ajo, luego jitomate licuado. 3) Añade verduras, tapa y cocina 15 minutos.
 - *Porción:* 1 palma de picadillo + 1 puño de arroz o 2 tortillas.
-- *Piezas:* Fuerza + Fresco + Rendidor.
+- *Piezas:* Proteína + Fresco + Rendidor.
 - *Por qué sirve:* carne molida, suave de masticar; la verdura va escondida.
 - *Poca hambre o náusea:* de pollo, sin papa, en plato chico.
 
@@ -583,16 +585,16 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 - *Ingredientes (2 porciones):* 4 tortillas · 1 taza de frijoles de olla licuados con un poco de su caldo · 1 taza de pollo deshebrado · 2 cucharadas de queso fresco desmoronado · cebolla en rodajas · lechuga.
 - *Pasos:* 1) Calienta el frijol licuado hasta que espese. 2) Calienta las tortillas en comal (sin freír) y pásalas por el frijol. 3) Rellena con pollo, dobla y termina con queso, cebolla y lechuga.
 - *Porción:* 2 enfrijoladas + ensalada.
-- *Piezas:* Fuerza + Rendidor (+proteína) + Fresco.
-- *Por qué sirve:* antojito clásico armado con Fuerza adentro y sin fritura.
+- *Piezas:* Proteína + Rendidor (también trae proteína) + Fresco.
+- *Por qué sirve:* antojito clásico armado con proteína adentro y sin fritura.
 - *Poca hambre o náusea:* 1 enfrijolada, sin cebolla; mejor al mediodía por el frijol.
 
 **Receta 10 · Yogur con fruta, avena y cacahuate**
 - *Ingredientes (1 porción):* 1 taza de yogur natural · 1 puño de fruta de temporada picada · 2 cucharadas de avena · 1 cucharadita de cacahuate picado o pepitas · canela.
 - *Pasos:* sirve el yogur, agrega fruta, avena y cacahuate.
 - *Porción:* 1 tazón.
-- *Piezas:* Fuerza + Fresco + Rendidor + Concentrado.
-- *Por qué sirve:* colación o cena fría y suave; el yogur es de las Fuerzas que mejor se toleran con poco apetito [NU01 · opinión (consenso)].
+- *Piezas:* Proteína + Fresco + Rendidor + Concentrado.
+- *Por qué sirve:* colación o cena fría y suave; el yogur es de las proteínas que mejor se toleran con poco apetito [NU01 · opinión (consenso)].
 - *Poca hambre o náusea:* solo yogur con papaya; sin cacahuate.
 
 ---
@@ -605,19 +607,19 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 
 | Situación | Qué puede hacer la persona (comida y hábitos) | Cuándo escalar (ver `06-seguridad-clinica.md`) | Fuente |
 |---|---|---|---|
-| **Poca hambre** | Comer por reloj, no por hambre (F.5). Plato chico con Fuerza primero. Licuado de Fuerza (F.6). Alarma en el celular para comer. | Si casi no come en 2–3 días seguidos, si baja de peso muy rápido o si se siente débil o mareado → coach avisa a nutrióloga; médico si hay mareo o desmayo. | [NU01 · opinión (consenso)], [NU02 · opinión (consenso)] |
+| **Poca hambre** | Comer por reloj, no por hambre (F.5). Plato chico con la proteína primero. Licuado que sostiene (F.6). Alarma en el celular para comer. | Mismo criterio que `06-seguridad-clinica.md` §4: **nutrióloga** si come menos de 2 veces al día varios días o casi no come proteína; **médico** si hay debilidad, mareo o baja de peso muy rápida; **psicóloga** si come poco por miedo a subir de peso (§6); **urgencias** si hay confusión o alteración de la vista o al caminar. Tiempos (§8.1, nivel 2): el coach responde el mismo día (≤4 h hábiles) y abre la derivación ese día; el profesional contacta en ≤24 h si hay riesgo nutricional alto (debilidad, mareo, casi no come) y en ≤72 h hábiles en lo demás. | [NU01 · opinión (consenso)], [NU02 · opinión (consenso)] |
 | **Náusea** | Porciones chicas y frecuentes; comer despacio; cocina sencilla (vapor, horno, hervido); evitar grasa, fritos y picante; comida fría o tibia; té de jengibre o menta; líquidos en sorbos entre comidas; no acostarse justo después; ropa floja. | Si no tolera líquidos → médico el mismo día. | [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)], [NU01 · opinión (consenso)] |
 | **Vómito** | Hidratación en sorbos; avisar al coach. | Vómito persistente: **siempre a médico** (riesgo renal por deshidratación). Confusión o alteración de la vista o al caminar → **urgencias**. | [NU01 · opinión (consenso)], [NU26 · asociación] |
-| **Estreñimiento** | Fibra que sube poco a poco (nopales, frijol, avena, fruta con cáscara, verdura) **junto con más agua**; moverse a diario. Si con la dieta no alcanza, la fibra en suplemento la decide su médico o nutrióloga (sin marcas). | Varios días sin evacuar con dolor o abdomen muy inflamado → médico. | [NU02 · opinión (consenso)] |
+| **Estreñimiento** | Fibra que sube poco a poco (nopales, frijol, avena, fruta con cáscara, verdura) **junto con más agua**; moverse a diario. Si con la dieta no alcanza, la fibra en suplemento la decide su médico o nutrióloga (sin marcas). | Varios días sin evacuar con dolor → médico. **Urgencias si no evacúas ni sacas gases y tienes la panza muy inflamada, dolor o vómito** (obstrucción intestinal, listada como reacción adversa) [RG11 · regulatorio]. | [NU02 · opinión (consenso)], [RG11 · regulatorio] |
 | **Diarrea** | Hidratación con agua y líquidos sin azúcar en sorbos; comida suave (arroz, plátano, pollo cocido, caldo colado de día); evitar grasa y comidas grandes. | Signos de deshidratación (orina poca u oscura, mareo) → médico el mismo día. | [NU02 · opinión (consenso)], [NU01 · opinión (consenso)] |
-| **Reflujo o agruras** | Porciones chicas; no acostarse después de comer; cena temprano y ligera; menos grasa, picante, cítricos, café y gas si le molestan. | Dolor en el pecho, dificultad para tragar o agruras que no ceden → médico. El reflujo aumenta un poco con GLP-1 (+4 por 1,000). | [NU16 · opinión (revisión, débil)], [ME41 · ensayo (metaanálisis)] |
+| **Reflujo o agruras** | Porciones chicas; no acostarse después de comer; cena temprano y ligera; menos grasa, picante, cítricos, café y gas si le molestan. | **Dolor u opresión en el pecho → urgencias o 911** (no se asume que es reflujo). Agruras frecuentes o dificultad para tragar → **médico pronto**. El reflujo aumenta un poco con GLP-1 (+4 por 1,000). | [NU16 · opinión (revisión, débil)], [ME41 · ensayo (metaanálisis)] |
 | **Eructos y gases** (tema frecuente en el grupo de pacientes de México) | Comer despacio y con boca cerrada; evitar bebidas con gas y popote; registrar si ciertos alimentos (frijol, col, brócoli, cebolla cruda) se lo provocan y probar porciones chicas. | Si se acompañan de dolor fuerte o vómito → médico. | [NU02 · opinión (consenso)]; experiencia del grupo (05-pacientes-mexico, solo tema) |
 | **Dolor abdominal fuerte** | — | **Siempre a médico**; intenso y persistente, o hacia la espalda → **urgencias**. | Tabla 4.10; [NU35 · ensayo (metaanálisis)], [NU36 · ensayo] |
 | **Mareo o cansancio** | Revisar si comió y tomó suficiente; no entrenar fuerte ese día. | Desmayo, confusión → médico/urgencias. Con insulina o sulfonilureas: protocolo de hipoglucemia (06). | [NU02 · opinión (consenso)], [EJ28 · opinión (consenso)] |
 
 ### F.2 Fibra: la tensión entre "más fibra" y "cena ligera"
 
-- **NU02** pide fibra alta (≥25–30 g/día) para salud y para el estreñimiento [NU02 · opinión (consenso)].
+- **NU02** pide fibra alta (≥25–30 g/día; **valor a validar por nutrióloga**) para salud y para el estreñimiento [NU02 · opinión (consenso)].
 - **NU16** sugiere cenas con poca fibra (sin integrales ni leguminosas de noche) para la náusea [NU16 · opinión (revisión, débil)].
 - **Cómo se concilian (propuesta):** **fibra de día, cena ligera.** Frijol, avena, nopales, verduras crudas e integrales en desayuno y comida; en la cena, verdura cocida suave y sin cáscara. Se ajusta según el síntoma de cada persona: si su problema es estreñimiento, la nutrióloga puede subir la fibra también en la noche; si es náusea nocturna, se baja.
 - **Subir poco a poco y con agua:** si de golpe se come mucha fibra, aumentan gases y molestias [NU02 · opinión (consenso)].
@@ -625,8 +627,8 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 
 ### F.3 Hidratación
 
-- Meta: **más de 2 litros al día** de líquidos, más con calor, ejercicio, diarrea o vómito [NU02 · opinión (consenso)]. Con insuficiencia cardiaca o renal, la meta la pone el médico.
-- **Cómo se cuenta sin complicarse:** en vasos. 2 L = 8 vasos de 250 mL (mide una vez con taza medidora cuánto le cabe a tu vaso).
+- Meta: **más de 2 litros al día** de líquidos (**valor a validar por nutrióloga**), más con calor, ejercicio, diarrea o vómito [NU02 · opinión (consenso)]. Con insuficiencia cardiaca o renal, la meta la pone el médico.
+- **Cómo se cuenta sin complicarse:** en vasos. 2 L = 8 vasos de 250 mL (la meta de cada persona: **valor a validar por nutrióloga**) (mide una vez con taza medidora cuánto le cabe a tu vaso).
 - **Qué cuenta:** agua, té, café sin azúcar, aguas sin azúcar, leche, caldo. Las bebidas con calorías cuentan como líquido, pero también como energía.
 - **Cómo:** sorbos durante el día, no mucho de golpe durante la comida (llena el estómago y puede dar náusea) [NU16 · opinión (revisión, débil)]. Agua entre comidas también ayuda a sentirse satisfecho [NU02 · opinión (consenso)].
 - **Señal simple:** orina oscura = falta de agua [NU02 · opinión (consenso)].
@@ -636,36 +638,37 @@ Cada día tiene su versión **"día con poca hambre o náusea"**. Reglas de esa 
 
 - La recomendación es **minimizarlo** [NU02 · opinión (consenso)]; con hígado graso, desalentarlo [NU07 · ensayo (guía)]. Empeora el apego, aporta energía que no llena y puede empeorar náusea y reflujo [NU02 · opinión (consenso)].
 - Los GLP-1 podrían reducir las ganas de tomar [NU39 · asociación], [NU40 · ensayo (n=48)]; **esto no es una indicación** ni se promueve.
-- **Plan para la reunión (si decide tomar):** 1) come Fuerza antes; 2) decide de antemano cuántas; 3) alterna cada bebida con un vaso de agua; 4) evita las bebidas con gas si hay náusea; 5) botana de Fresco o Fuerza (pepino, jícama, ceviche, cacahuates en puñito); 6) en días de náusea o de cambio indicado por el médico, mejor sin alcohol.
+- **Plan para la reunión (si decide tomar):** 1) come proteína antes; 2) decide de antemano cuántas; 3) alterna cada bebida con un vaso de agua; 4) evita las bebidas con gas si hay náusea; 5) botana de Fresco o Proteína (pepino, jícama, ceviche, cacahuates en puñito); 6) en días de náusea o de cambio indicado por el médico, mejor sin alcohol.
 - **Con insulina o sulfonilureas:** el alcohol y la hipoglucemia se pregunta al médico (s/d en el repo sobre la interacción específica).
 - **Ruta:** si la persona refiere tomar más de lo que quiere o no poder parar → acompañante y médico (06).
 
 ### F.5 Muchas horas sin comer ("comer por reloj")
 
 - Con GLP-1 es común pasar muchas horas sin hambre y sin comer, y que eso termine en un antojo fuerte en la noche [H8 · opinión].
-- **Regla de las 4 horas (propuesta):** mientras estés despierto, **no pases más de 4 horas sin algo con Fuerza**, aunque no tengas hambre. Se apoya en la sugerencia de comidas pequeñas cada 3–4 horas y en poner una alarma para comer cuando el apetito es bajo [NU01 · opinión (consenso)].
-- **Cómo se practica:** la persona pone 4–5 alarmas (desayuno, almuerzo, comida, tarde, cena) durante 1 semana y marca "comí algo con Fuerza: sí / no".
-- **Tensión a resolver con la nutrióloga:** NU02 menciona "evitar comer sin hambre" como consejo para síntomas digestivos [NU02 · opinión (consenso)], y NU01 sugiere comer por recordatorio cuando el apetito es bajo [NU01 · opinión (consenso)]. Propuesta: **comer poco y con Fuerza, por reloj; no comer de más sin hambre.**
+- **Regla de las 4 horas (propuesta):** mientras estés despierto, **no pases más de 4 horas sin algo con proteína**, aunque no tengas hambre. Se apoya en la sugerencia de comidas pequeñas cada 3–4 horas y en poner una alarma para comer cuando el apetito es bajo [NU01 · opinión (consenso)].
+- **Cómo se practica:** la persona pone 4–5 alarmas (desayuno, almuerzo, comida, tarde, cena) durante 1 semana y marca "comí algo con proteína: sí / no".
+- **Tensión a resolver con la nutrióloga:** NU02 menciona "evitar comer sin hambre" como consejo para síntomas digestivos [NU02 · opinión (consenso)], y NU01 sugiere comer por recordatorio cuando el apetito es bajo [NU01 · opinión (consenso)]. Propuesta: **comer poco y con Proteína, por reloj; no comer de más sin hambre.**
 
 ### F.6 Proteína cuando no cabe la comida
 
 Orden de opciones cuando la comida sólida no entra:
 
-1. **Fuerza suave en poco volumen:** yogur natural (mejor tipo griego natural), requesón, huevo cocido, panela, atún, pescado al vapor [NU01 · opinión (consenso)].
-2. **Licuados caseros de Fuerza** (sin marcas), en sorbos:
+1. **Proteína suave en poco volumen:** yogur natural (mejor tipo griego natural), requesón, huevo cocido, panela, atún, pescado al vapor [NU01 · opinión (consenso)].
+2. **Licuados caseros que sostienen** (sin marcas), en sorbos:
    - Licuado base: leche + yogur natural + ½ plátano + avena (receta 7).
    - Licuado de papaya: leche + yogur + papaya + canela.
    - Licuado de avena y cacahuate: leche + avena + 1 cucharadita de crema de cacahuate (si no hay náusea).
    - Atole de avena con leche (tibio, poca azúcar).
-3. **Caldo con Fuerza** al mediodía: caldo de pollo con el pollo deshebrado muy fino.
-4. **Proteína en polvo o reemplazos de comida:** la evidencia los menciona como opción si no se llega a la meta [NU25 · opinión (revisión, débil)], [NU51 · ensayo (metaanálisis)]. En Lunes **solo si los indica la nutrióloga o el médico**, sin marcas ni cantidades en el programa.
+3. **Caldo con proteína** al mediodía: caldo de pollo con el pollo deshebrado muy fino.
+4. **Proteína en polvo:** una revisión la menciona como opción si no se llega a la meta de proteína con comida [NU25 · opinión (revisión, débil)]. En Lunes **solo si la indica la nutrióloga o el médico**, sin marcas ni cantidades.
+5. **Reemplazos de comida** (otra cosa): sirven para **bajar de peso** como parte de un plan con menos energía [NU51 · ensayo (metaanálisis)]; esa evidencia no es sobre llegar a la meta de proteína. Tampoco se usan sin indicación de la nutrióloga o el médico.
 
 ### F.7 En los días que tu médico te indicó un cambio
 
 Lunes no habla de dosis. Cuando la persona cuenta que **su médico le indicó un cambio** en el tratamiento:
 
 - Esos días los síntomas digestivos pueden aumentar. Conviene evitar comida grasosa, frita o muy condimentada, sobre todo en esa etapa [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
-- **Plan "semana de cambio"** (propuesta): plato chico y comida sencilla por 2–3 días; Fuerza suave (receta 7, 10, 4); sin alcohol ni bebidas con gas; líquidos en sorbos; cena temprano; usar el mini registro (F.8) con más atención; la meta de pasos se **congela** (no sube ni baja) y la fuerza se hace en nivel suave o se pospone si hay vómito o diarrea.
+- **Plan "semana de cambio"** (propuesta): plato chico y comida sencilla por 2–3 días; proteína suave (receta 7, 10, 4); sin alcohol ni bebidas con gas; líquidos en sorbos; cena temprano; usar el mini registro (F.8) con más atención; la meta de pasos se **congela** (no sube ni baja) y la fuerza se hace en nivel suave o se pospone si hay vómito o diarrea.
 - Si los síntomas no permiten comer o beber → médico (06). Si hay dudas sobre el cambio indicado → "prepara tu pregunta para tu consulta" (guion del coach, `05-acompanamiento-humano.md`).
 - Nunca se sugiere pedir, adelantar, retrasar ni saltar un cambio.
 
@@ -679,7 +682,7 @@ Lunes no habla de dosis. Cuando la persona cuenta que **su médico le indicó un
 |---|---|---|
 | 1 | ¿Qué comiste? | Foto **o** 3 palabras ("tacos de bistec") |
 | 2 | ¿De qué tamaño fue? | Plato chico · normal · grande |
-| 3 | ¿Empezaste por la Fuerza? | Sí · No · No había |
+| 3 | ¿Empezaste por la proteína? | Sí · No · No había |
 | 4 | ¿Cómo te cayó? (1–2 h después) | Bien · Pesado · Náusea · Agruras · Inflamado o gases · Diarrea · Me dio más hambre · Otro |
 | 5 | (Opcional) ¿Algo especial hoy? | Día de cambio indicado por mi médico · Comí rápido · Mucho estrés · Dormí mal · Alcohol |
 
@@ -688,7 +691,7 @@ Lunes no habla de dosis. Cuando la persona cuenta que **su médico le indicó un
 - **Después:** solo cuando hay molestias, en una semana de cambio indicado por el médico o cuando la persona quiera.
 
 **Cómo se usa (revisión semanal con el coach, 5 minutos):**
-1. El coach o el sistema arma dos listas: **"Me cae bien"** (lo que salió "bien" 2 o más veces) y **"Por ahora, con cuidado"** (lo que causó molestia 2 o más veces). Ningún alimento va a una lista de "prohibidos": "con cuidado" significa probar otra forma (más chico, cocido, más temprano, sin picante).
+1. El coach o el sistema arma dos listas: **"Me cae bien"** (lo que salió "bien" 2 o más veces) y **"Para probar distinto"** (lo que causó molestia 2 o más veces). Ningún alimento va a una lista de "prohibidos": "para probar distinto" significa probar otra forma (más chico, cocido, más temprano, sin picante).
 2. Se busca **el cómo**, no solo el qué: ¿la molestia vino del tamaño, de comer rápido, de la hora, de la grasa?
 3. La persona elige **un experimento** para la siguiente semana: "Voy a probar los frijoles al mediodía en vez de en la cena."
 4. Las listas se comparten con la nutrióloga en su revisión.
@@ -705,7 +708,10 @@ Este archivo **no** define el protocolo; lo hace `07-trabajo/06-seguridad-clinic
 | Dolor abdominal intenso o persistente, o hacia la espalda; dolor arriba a la derecha con fiebre o piel amarilla | Urgencias / médico el mismo día |
 | Confusión o alteración de la vista o al caminar tras vomitar o comer muy poco | Urgencias |
 | Comer casi nada por miedo a subir de peso, atracones, vomitar a propósito, "como compulsivamente" | Psicóloga y médico (ruta de conducta alimentaria) |
-| Comer muy poco varios días o bajar de peso muy rápido | Nutrióloga y médico |
+| Comer menos de 2 veces al día varios días o casi no comer proteína | Nutrióloga (coach el mismo día; nutrióloga ≤24 h si hay riesgo alto, ≤72 h hábiles en lo demás; 06 §4 y §8.1) |
+| Debilidad, mareo o bajar de peso muy rápido | Médico (06 §4) |
+| No evacúas ni sacas gases y tienes la panza muy inflamada, dolor o vómito | **Urgencias** [RG11 · regulatorio] |
+| Dolor u opresión en el pecho, falta de aire que no se quita al parar | **Urgencias o 911** |
 | No poder comprar comida suficiente | Coach + recurso social (s/d: no hay directorio de apoyos en el repo) |
 | Sudor, temblor, confusión con insulina o sulfonilureas | Protocolo de hipoglucemia y médico |
 
@@ -723,13 +729,15 @@ Fuente de las señales: tabla 4.10 y 1.5 de `03-evidencia/investigacion-pubmed-g
 
 | Nivel | Nombre | Cómo se siente | Qué hacer |
 |---|---|---|---|
-| 0 | **Alarma** | Mareo, temblor, dolor de cabeza, mal humor fuerte | Come ya algo con Fuerza. Si usas insulina o sulfonilureas, sigue tu plan de hipoglucemia (06). |
+| 0 | **Alarma** | Hambre muy fuerte, urgencia por comer | Come algo con proteína. |
 | 1 | **Hambre clara** | La panza pide, cuesta concentrarse | Es buen momento para comer. |
 | 2 | **Ganitas** | Podrías comer | Si toca por horario, come. |
 | 3 | **Ni fu ni fa** | Ni hambre ni lleno | Con GLP-1 muchos pasan el día aquí: **toca comer por reloj** (F.5). |
 | 4 | **A gusto** | Satisfecho; podrías seguir pero no lo necesitas | **El mejor momento para parar.** |
 | 5 | **Lleno** | Pesado | Con GLP-1 se llega aquí más rápido. |
 | 6 | **De más** | Incómodo, náusea, agruras | Señal para servir menos la próxima vez. |
+
+**Ojo, esto no es hambre:** si te da mareo, temblor o sudor frío, come o toma algo ya. Si pasa seguido, es fuerte o no se quita → avisa a tu coach y a tu médico (`06-seguridad-clinica.md`). Si usas insulina o sulfonilureas, sigue tu plan para bajas de azúcar.
 
 **Hambre física vs hambre emocional (para enseñar):**
 
@@ -761,7 +769,7 @@ La lista es una guía práctica, no un diagnóstico (opinión; s/d de validació
 - **Qué es:** armar la semana con lo que le gusta, lo que puede pagar, sus horarios y lo que le cae bien.
 - **Cómo se enseña:** "Tu menú de 5 favoritos": la persona escribe 5 comidas que ya come y le gustan; con el coach las arma en Plato de 4 (cambiando piezas dentro de la misma categoría, D.4) y las marca para "día normal" y "día de poca hambre".
 - **Cómo se practica:** cada domingo (o el día de su "tu lunes"), planea 3 comidas fuertes de la semana usando sus favoritos + la lista "Me cae bien" (F.8). Plan si-entonces: "Si el miércoles llego tarde, entonces ceno la tinga que dejé hecha." Los planes si-entonces funcionan mejor para **agregar** conductas [CO45 · ensayo (metaanálisis)].
-- **Prueba de dominio:** presenta un menú de 3 días que la nutrióloga revisa y que cumple Fuerza en cada comida.
+- **Prueba de dominio:** presenta un menú de 3 días que la nutrióloga revisa y que cumple proteína en cada comida.
 - **Necesidades metabólicas:** diabetes, enfermedad renal, hígado graso, presión alta → los ajustes los pone la nutrióloga o el médico; Lunes los refleja en el plan.
 
 ### G.4 Llevar control de macros y kcal (con baja carga)
@@ -772,13 +780,13 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 
 | Nivel | Para quién | Qué registra | Cuándo |
 |---|---|---|---|
-| **Base** (todos) | Todos | Por comida: "¿hubo Fuerza? sí/no"; vasos de agua al día; síntoma con un toque (F.8) | Diario, <1 min |
+| **Base** (todos) | Todos | Por comida: "¿hubo proteína? sí/no"; vasos de agua al día; síntoma con un toque (F.8) | Diario, <1 min |
 | **Práctica de 3 días** (todos, una vez) | Todos, en semana 3 o 4 | Todo lo que come y toma en 3 días (2 entre semana + 1 de fin de semana), con foto y medidas caseras (palma, puño, tortillas, pulgar) | Una vez; se puede repetir en mantenimiento |
 | **Opcional detallado** | Quien lo pida y **no** tenga señales de conducta alimentaria alterada | Proteína en gramos y kcal aproximadas, con tabla que valide la nutrióloga | Cuando quiera |
 
 - **Cómo se enseña:** "Tu mano es tu báscula" (D.1). Luego, la nutrióloga o el coach toma los 3 días, los traduce con el SMAE y le devuelve a la persona **3 datos**: cuánta proteína comió en promedio y en qué comidas, cuánta fibra aproximada, y qué cambio pequeño haría la diferencia. Las kcal se muestran como **rango aproximado**, nunca como calificación.
 - **Cómo se practica:** con la retroalimentación de los 3 días, la persona estima con la mano sus comidas de una semana y compara con lo que le dijo la nutrióloga.
-- **Prueba de dominio:** estima en palmas la Fuerza de un día y explica en qué comida le falta.
+- **Prueba de dominio:** estima en palmas la proteína de un día y explica en qué comida le falta.
 - **Ruta:** si contar le genera ansiedad, obsesión o culpa → se suspende el nivel detallado y se habla con psicología (06). Registrar con foto es una forma reconocida de monitoreo [NU01 · opinión (consenso)].
 
 ### G.5 Leer etiquetas mexicanas
@@ -788,7 +796,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 - **Los 5 pasos de Lunes para leer una etiqueta:**
   1. **Sellos:** ¿cuáles trae? (información).
   2. **Porción y contenido del envase:** ¿cuántas porciones trae el paquete? (es común que el paquete sea más de una).
-  3. **Proteína:** busca el renglón de proteína; ¿suma a tu Fuerza?
+  3. **Proteína:** busca el renglón de proteína; ¿suma a la pieza Proteína de tu plato?
   4. **Ingredientes:** el primero es el que más hay.
   5. **Azúcares y fibra:** compara entre dos productos parecidos.
 - **Cómo se practica:** en el súper o la tiendita, compara **dos versiones** del mismo producto (dos yogures, dos panes de caja, dos cereales) y manda foto con cuál eligió y por qué.
@@ -796,33 +804,33 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 
 ### G.6 Hacer el súper y plan de despensa semanal
 
-- **Cómo se enseña:** "Tu despensa de 4 piezas": la lista se organiza por piezas para que siempre haya Fuerza en casa.
+- **Cómo se enseña:** "Tu despensa de 4 piezas": la lista se organiza por piezas para que siempre haya proteína en casa.
 - **Cómo se practica:** cada semana, antes de comprar: 1) revisa qué hay; 2) elige 3 comidas fuertes de la semana (G.3); 3) arma la lista; 4) compra; 5) prepara 1–2 cosas por adelantado (frijoles de olla, pollo cocido, verdura picada).
-- **Prueba de dominio:** presenta su lista de una semana con Fuerza para cada día.
+- **Prueba de dominio:** presenta su lista de una semana con proteína para cada día.
 
 **Lista modelo de despensa semanal (1 persona; para familia, multiplicar). PROPUESTA · cantidades a ajustar por nutrióloga.**
 
 | Pieza | Dónde conviene | Qué comprar |
 |---|---|---|
-| Fuerza | Tiendita / mercado | 1–1½ docenas de huevo; 1 L de leche o más |
-| Fuerza | Mercado / pollería / supermercado | Pollo sin piel para 4–5 comidas (pechuga, muslo o pierna); pescado para 1–2 comidas (fresco o congelado) |
-| Fuerza | Supermercado / tiendita | 2–3 latas de atún en agua o sardina; yogur natural para 4–5 colaciones; queso panela o fresco |
+| Proteína | Tiendita / mercado | 1–1½ docenas de huevo; 1 L de leche o más |
+| Proteína | Mercado / pollería / supermercado | Pollo sin piel para 4–5 comidas (pechuga, muslo o pierna); pescado para 1–2 comidas (fresco o congelado) |
+| Proteína | Supermercado / tiendita | 2–3 latas de atún en agua o sardina; yogur natural para 4–5 colaciones; queso panela o fresco |
 | Fresco | Mercado o tianguis (más barato y de temporada) | Nopales, calabacita, chayote, jitomate, tomate verde, cebolla, ajo, chiles, pepino, jícama, zanahoria, lechuga o espinaca; 2–3 frutas de temporada |
 | Rendidor | Tortillería / mercado / a granel | Tortillas para la semana; 1 kg de frijol (rinde para varias comidas); avena; arroz; lentejas |
 | Concentrado | Mercado / supermercado | Aguacate (1–2), cacahuates naturales o pepitas, aceite |
 | Bebidas | — | Flor de jamaica, té, café; agua |
 
 **Presupuesto (sin precios: los precios en México son s/d en el repo):**
-- Lo más rendidor en Fuerza por peso gastado suele ser huevo, frijol con queso, atún, pollo en piezas y leche (s/d de comparación de precios; validar con la nutrióloga y con la cohorte cero).
+- Lo que más proteína da por peso gastado suele ser huevo, frijol con queso, atún, pollo en piezas y leche (s/d de comparación de precios; validar con la nutrióloga y con la cohorte cero).
 - Verdura y fruta **de temporada** en mercado o tianguis.
 - Cocinar en tanda: una olla de frijoles y un pollo cocido el domingo alcanzan para 3–4 comidas.
 - Si la persona refiere que no le alcanza para comer suficiente → ruta del coach (F.9). La inseguridad alimentaria se tamiza al inicio [NU01 · opinión (consenso)].
 
 ### G.7 Qué comer, cómo y cuándo para evitar molestias GI
 
-- **Qué:** Fuerza suave, Fresco cocido, Rendidor sencillo; menos grasa, fritos y picante en días de molestias [NU02 · opinión (consenso)].
+- **Qué:** proteína suave, Fresco cocido, Rendidor sencillo; menos grasa, fritos y picante en días de molestias [NU02 · opinión (consenso)].
 - **Cómo:** plato chico, despacio, sentado, parar en "a gusto", líquidos entre comidas, no acostarse después, ropa floja [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
-- **Cuándo:** desayuno siempre; no más de 4 horas sin algo con Fuerza; fibra de día; cena temprano y ligera; más cuidado en los días de cambio indicado por el médico (F.7).
+- **Cuándo:** desayuno siempre; no más de 4 horas sin algo con proteína; fibra de día; cena temprano y ligera; más cuidado en los días de cambio indicado por el médico (F.7).
 - **Cómo se enseña:** microlección "Comer con calma" + tarjeta resumen "Qué, cómo y cuándo" que la persona puede guardar.
 - **Cómo se practica:** mini registro F.8 durante 3 semanas y un experimento semanal.
 - **Prueba de dominio:** la persona explica qué ajuste le funcionó con su propio síntoma ("si como frijoles de noche me inflamo; ahora los como a mediodía").
@@ -833,12 +841,22 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 
 > **PROPUESTA · Pendiente de revisión del médico** (y de un profesional de ejercicio si se integra). Antes de cualquier plan, va el tamizaje.
 
+**Qué parte de esta sección le toca a cada persona, según su ruta de movimiento del tamizaje (`06-seguridad-clinica.md` §2.3, bloque E):**
+
+| Ruta | Quién (resumen de 06) | Qué le toca de esta sección |
+|---|---|---|
+| **M3 · visto bueno médico primero** | Inactivo con diabetes, enfermedad cardiaca o renal; dolor de pecho, falta de aire o mareo con el esfuerzo; presión descontrolada; herida en los pies; retinopatía sin tratar o cirugía de ojos reciente | Solo caminar como ya lo hace. **Se congela la progresión de pasos y de minutos** (H.3, H.4). **Sin rutina de fuerza (H.5) ni snacks de ejercicio vigorosos (H.6)** hasta que su médico dé el visto bueno; después pasa a M2 o M1 según lo que diga el médico. |
+| **M2 · plan adaptado** | Condiciones con precauciones: presión controlada, neuropatía sin heridas, dolor de rodilla, cadera o espalda, enfermedad renal con visto bueno, diabetes con insulina o sulfonilureas, adultos mayores | Pasos y minutos con su progresión (H.3, H.4); **fuerza solo en niveles 1 y 2, con las versiones adaptadas de H.5**; snacks de ejercicio en versión suave (pausas activas); **siempre con las precauciones de H.9**. |
+| **M1 · plan base** | Sin condiciones de riesgo | Todo lo de esta sección. |
+
+[EJ27 · opinión (consenso)], [EJ28 · opinión (consenso)]; rutas definidas en `06-seguridad-clinica.md` (propuesta para validar con el médico).
+
 ### H.1 Tamizaje previo
 
 - El tamizaje para movimiento y sus rutas están en `07-trabajo/06-seguridad-clinica.md`. Este archivo asume que ya se hizo.
 - Se basa en tres cosas: (1) la actividad actual, (2) síntomas o enfermedad cardiovascular, metabólica o renal conocida y (3) la intensidad que se quiere hacer [EJ27 · opinión (consenso)], [EJ28 · opinión (consenso)].
 - Quien es inactivo y tiene diabetes, enfermedad cardiaca o renal necesita valoración médica antes de hacer más que caminar rápido [EJ27 · opinión (consenso)], [EJ28 · opinión (consenso)]. Diabetes con insulina o sulfonilureas, enfermedad renal o cardiaca → visto bueno de su médico (`limites.md` §2).
-- Para alguien sin contraindicaciones, empezar actividad ligera o moderada como caminar rápido no requiere valoración médica previa en general [EJ13 · ensayo (guía OMS)].
+- Para alguien sin contraindicaciones, empezar actividad ligera o moderada como caminar rápido no requiere valoración médica previa en general [EJ27 · opinión (consenso)]; la guía de la OMS dice lo mismo [EJ13 · ensayo (guía OMS)].
 - Preguntas que deciden el plan (para diseñar con el médico): diabetes y qué medicamentos usa; retinopatía; neuropatía; riñón; corazón; presión; articulaciones (rodilla, cadera, espalda); edad; caídas recientes; embarazo.
 
 ### H.2 Plan base
@@ -846,7 +864,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 | Componente | Cantidad | Fuente |
 |---|---|---|
 | Aeróbico moderado (caminar rápido, bici, nadar, bailar) | 150–300 min/semana (o 75–150 vigoroso) | [EJ13 · ensayo (guía OMS)], [NU04 · opinión (buena práctica de guía GRADE)], [NU02 · opinión (consenso)] |
-| Fuerza (grandes grupos musculares, progresiva) | 2–3 sesiones/semana; puede ser hasta 6 si se alternan grupos con 48 h de descanso para cada uno | [EJ13 · ensayo (guía OMS)], [NU02 · opinión (consenso)], [NU04 · opinión (buena práctica de guía GRADE)] |
+| Ejercicio de fuerza (grandes grupos musculares, progresivo) | 2–3 sesiones/semana; puede ser hasta 6 si se alternan grupos con 48 h de descanso para cada uno | [EJ13 · ensayo (guía OMS)], [NU02 · opinión (consenso)], [NU04 · opinión (buena práctica de guía GRADE)] |
 | Menos tiempo sentado | Cortar periodos largos; en diabetes, ~3 min de movimiento cada 30 min mejora la glucosa | [EJ13 · ensayo (guía OMS)], [EJ28 · opinión (consenso)]; controlar conductas sedentarias: [NU04 · ensayo (guía GRADE; condicional, certeza baja)] |
 | Pasos | El beneficio se aplana hacia 6,000–8,000 pasos/día en ≥60 años y 8,000–10,000 en <60 | [EJ25 · asociación], [EJ26 · asociación] |
 | Si falta tiempo | "Snacks de ejercicio" ≥3 veces al día (H.6) | [NU04 · ensayo (guía GRADE; condicional, certeza muy baja)] |
@@ -896,7 +914,8 @@ Carlo escribió "caminar por al menos X min todos los días (40 min, por definir
 **Reglas para todos los niveles:**
 - Calienta 3–5 minutos (caminar en tu lugar, mover brazos y hombros).
 - **No aguantes la respiración:** saca el aire al hacer el esfuerzo (importante con presión alta, riñón o retinopatía [EJ28 · opinión (consenso)]).
-- Movimiento lento y controlado. Dolor articular agudo, mareo, dolor en el pecho o falta de aire desproporcionada → **para** y avisa (06).
+- Movimiento lento y controlado. Si sientes un dolor fuerte en una articulación → **para** y avísale a tu coach.
+- **Si sientes dolor u opresión en el pecho, falta de aire que no se quita al parar, o mareo fuerte: para y llama al 911 o ve a urgencias.** Después avisa a tu coach (`06-seguridad-clinica.md` §3).
 - Esfuerzo: termina cada serie sintiendo que podrías hacer 2–3 repeticiones más.
 - Descanso de 1 minuto entre series; al menos 1 día de descanso entre sesiones de los mismos músculos [NU04 · opinión (buena práctica de guía GRADE)].
 - **No entrenar fuerte** el día que hubo vómito o diarrea, ni justo después de comer si hay náusea [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
@@ -991,7 +1010,7 @@ La guía mexicana pide prescribir actividad según las características y **pref
 |---|---|---|---|
 | Caminata en parque, alameda o deportivo | Parques, unidades deportivas | Todos; la base | Calor y sol del mediodía |
 | Baile (cumbia, salsa, danzón) | Plazas, casas de cultura, salones | Quien disfruta la música y el grupo | Rodilla: giros suaves |
-| Zumba o baile en la plaza o el parque | Muchas plazas y parques (verificar en su colonia) | Quien quiere grupo y no gastar | Saltos: versión sin brinco |
+| Baile en grupo o aeróbics en la plaza o el parque | Muchas plazas y parques (verificar en su colonia) | Quien quiere grupo y no gastar | Saltos: versión sin brinco |
 | Natación o aquaeróbics | Deportivos públicos o privados | Rodilla, cadera, espalda, peso alto | Neuropatía con úlceras: no nadar [EJ28 · opinión (consenso)] |
 | Bicicleta (fija o en calle; paseos dominicales donde los haya) | Casa, ciclovías, parques | Rodilla, peso alto | Seguridad vial |
 | Futbol rápido, básquet, voleibol | Canchas de colonia, ligas | Quien busca juego y amigos | Arrancar con caminata y fuerza antes; impactos en rodilla |
@@ -1022,11 +1041,11 @@ La guía mexicana pide prescribir actividad según las características y **pref
 | Neuropatía autonómica | Usar esfuerzo percibido; cuidar hidratación y temperatura | Valoración cardiaca previa | [EJ28 · opinión (consenso)] |
 | Enfermedad renal | Evitar pesas pesadas, alta intensidad y aguantar la respiración | Visto bueno del médico | [EJ28 · opinión (consenso)], `limites.md` §2 |
 | Hipertensión | Ejercicio dinámico moderado; evitar pesas pesadas y aguantar la respiración. El ejercicio baja la presión | Seguir indicaciones del médico | [EJ28 · opinión (consenso)], [EJ29 · ensayo (metaanálisis)] |
-| Cardiopatía | Prescripción individual | Siempre con cardiología | [EJ30 · ensayo (guía; no leída)] |
+| Cardiopatía | Prescripción individual | Siempre con cardiología | Guía ESC de referencia: EJ30 sin resumen ni texto leído → **s/d** |
 | Artrosis de rodilla o cadera | Ejercicio de fuerza recomendado; reduce dolor; tai chi y equilibrio ayudan | — | [EJ31 · ensayo (guía)], [EJ32 · ensayo (metaanálisis)] |
 | Adultos mayores u obesidad sarcopénica | Prioridad a fuerza y equilibrio; proteína suficiente | Valorar la función (fuerza de prensión) | [EJ34 · opinión (consenso)], [EJ24 · ensayo] |
 | Calor | Hidratarse; evitar horas de más calor y sol directo | — | [EJ28 · opinión (consenso)] |
-| **Propio del GLP-1** | Hidratación extra; no ejercicio intenso justo después de comer si hay náusea; con vómito o diarrea, no entrenar fuerte ese día; comer algo con Fuerza antes si se lleva muchas horas sin comer | Mareo o desmayo → médico | [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)]; inferencia de consensos, no ensayo |
+| **Propio del GLP-1** | Hidratación extra; no ejercicio intenso justo después de comer si hay náusea; con vómito o diarrea, no entrenar fuerte ese día; comer algo con proteína antes si se lleva muchas horas sin comer | Mareo o desmayo → médico | [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)]; inferencia de consensos, no ensayo |
 | **Pérdida de peso rápida** | Priorizar fuerza y proteína; no "compensar" comiendo menos por haber hecho ejercicio | Si hay debilidad o mareo → médico y nutrióloga | [EJ23 · ensayo (metaanálisis)], [NU01 · opinión (consenso)] |
 
 ---
@@ -1036,16 +1055,18 @@ La guía mexicana pide prescribir actividad según las características y **pref
 Cada una con opciones y mi recomendación. Lo marcado como **recomendada** sigue siendo propuesta hasta que decidas.
 
 **I-1. Nombre del sistema de comida.**
-- (a) **"Plato de 4"** con piezas Fuerza, Fresco, Rendidor, Concentrado — **recomendada**: corto, mexicano, dice cuántas piezas hay y se puede decir en una frase ("arma tu Plato de 4").
-- (b) "Mi Plato Lunes" (más de marca, menos descriptivo).
-- (c) "Los Cuatro" (más corto, pero ambiguo fuera de contexto).
+- Nombre del sistema: (a) **"Plato de 4"** — **recomendada**: corto, mexicano, dice cuántas piezas hay y se puede decir en una frase ("arma tu Plato de 4"); (b) "Mi Plato Lunes" (más de marca, menos descriptivo); (c) "Los Cuatro" (más corto, pero ambiguo fuera de contexto).
+- Nombre de la pieza de proteína (decisión del orquestador, pendiente de tu visto bueno): (a) **"Proteína"** — **recomendada**: dice lo que es y deja la palabra "fuerza" solo para el ejercicio; (b) "Proteína" (era la propuesta inicial; se confunde con el ejercicio de fuerza); (c) "Constructor"; (d) "Sostén".
+- Las otras piezas: Fresco, Rendidor y Concentrado. **"Concentrado" se prueba con la cohorte cero:** preguntar si se entiende como "mucha energía en poco bocado" y si alguien lo siente como regaño; si es así, se cambia antes de la cohorte de pago.
+
+**I-1b. Cómo se ven las piezas en la app.** Propuesta: las piezas **no se ordenan como escalera** de colores, niveles ni "de mejor a peor"; se muestran lado a lado, con **íconos que se distinguen por forma** (palma abierta, hoja, mazorca, gota), no por color. Esto también separa a Lunes del sistema de colores de Noom.
 
 **I-2. Qué tan personal es el plan (decisión abierta 1).** Opciones A, B y C en C.4. **Recomendada: B** — plan base en 3 tamaños + ajustes por nutrióloga + recetas adaptables. Requiere que la nutrióloga defina los 3 tamaños antes de la cohorte cero.
 
 **I-3. Minutos de caminata (decisión abierta 4).** Opciones A, B y C en H.4. **Recomendada: B** — escalera desde 10 min/día hasta 30 min × 5 días en el núcleo y **40 min/día como meta de mantenimiento**; cualquier aeróbico cuenta.
 
 **I-4. Registro de macros y kcal (decisión abierta 5).** Propuesta en G.4:
-- (a) Solo registro base (Fuerza sí/no, agua, síntoma).
+- (a) Solo registro base (proteína sí/no, agua, síntoma).
 - (b) Registro base + **práctica de 3 días** detallada una vez, revisada por la nutrióloga + nivel detallado opcional — **recomendada**: cumple tu pedido de "llevar control de macros y kcal" como habilidad sin cargar a todos con un contador diario.
 - (c) Contador completo diario para todos (más carga y abandono; riesgo con conducta alimentaria alterada).
 
@@ -1059,13 +1080,13 @@ Cada una con opciones y mi recomendación. Lo marcado como **recomendada** sigue
 - (b) Igual, pero +500 para quien arranca con <3,000 pasos, para acercarse más al techo en 12 semanas (más rápido; no probado).
 - (c) Meta fija para todos (7,000) sin progresión (simple, pero ignora la línea base).
 
-**I-7. Proporciones del plato frente al plato oficial mexicano.** El "Plato de 4" propone ½ Fresco, ¼+ Fuerza, ¼ Rendidor y un toque de Concentrado, con la Fuerza primero. México tiene su propia guía visual oficial de alimentación (no está en el repo; a verificar).
+**I-7. Proporciones del plato frente al plato oficial mexicano.** El "Plato de 4" propone ½ Fresco, ¼+ Proteína, ¼ Rendidor y un toque de Concentrado, con la proteína primero. México tiene su propia guía visual oficial de alimentación (no está en el repo; a verificar).
 - (a) Usar las proporciones del Plato de 4 — **recomendada**, con revisión de la nutrióloga.
 - (b) Alinear visualmente con la guía oficial mexicana (mayor familiaridad; habría que agregar la capa de proteína para GLP-1).
 
 **I-8. Proteína en polvo y reemplazos de comida.**
 - (a) No mencionarlos.
-- (b) Mencionarlos solo como "pregúntale a tu nutrióloga o médico", sin marcas ni cantidades — **recomendada** (la evidencia los incluye [NU25 · opinión], [NU51 · ensayo], y las personas los preguntan).
+- (b) Mencionarlos solo como "pregúntale a tu nutrióloga o médico", sin marcas ni cantidades — **recomendada** (la proteína en polvo aparece en una revisión como apoyo para llegar a la meta [NU25 · opinión]; los reemplazos de comida tienen evidencia para bajar de peso, no para la meta de proteína [NU51 · ensayo]; y las personas los preguntan).
 - (c) Incluirlos en el plan base (requiere marca o especificación: choca con las reglas).
 
 **I-9. Número de tiempos de comida.**
