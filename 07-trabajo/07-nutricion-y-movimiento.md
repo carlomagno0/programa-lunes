@@ -259,36 +259,37 @@ Un poco de Concentrado nutritivo (crema de cacahuate en el licuado, aguacate) pu
 
 ### B.8 Cómo se enseña por WhatsApp
 
-Propuesta de **8 microlecciones** (3–5 tarjetas cada una, una idea por tarjeta, 1–3 minutos). Va en el currículo (`02-curriculo.md`) donde el orquestador lo ubique; sugerencia: semanas 1–3.
+Propuesta de **8 microlecciones + 1 repaso** (3–5 tarjetas cada una, una idea por tarjeta, 1–3 minutos), con el calendario del currículo (`02-curriculo.md`, decisión del orquestador): **"la proteína va primero" y comer con poca hambre en S02–S03; el Plato de 4 completo en S05; repaso en S11.**
 
-| # | Microlección | Idea única | Acción fuera de la app |
-|---|---|---|---|
-| P4-1 | Tu plato tiene 4 piezas | Proteína, Fresco, Rendidor, Concentrado. Ningún alimento está prohibido. | Toma foto de tu comida y dime qué piezas ves. |
-| P4-2 | La proteína va primero | Con GLP-1 el reto es comer suficiente proteína. | En tu siguiente comida, empieza por la proteína. |
-| P4-3 | Fresco: el que llena | Mucha agua y fibra, poca energía por bocado. | Agrega un Fresco a una comida de hoy. |
-| P4-4 | Rendidor: la tortilla sí va | Energía de la mesa mexicana; frijol y lenteja también traen proteína. | Cuenta tus tortillas de hoy, sin cambiar nada. |
-| P4-5 | Concentrado: un toque basta | Mucha energía en poco bocado; algunos son nutritivos. | Mide con tu pulgar el aceite o el aguacate de una comida. |
-| P4-6 | Lo que se toma no llena | Bebidas con calorías. | Cambia una bebida con calorías por agua o una sin calorías, si quieres. |
-| P4-7 | Desarma tu taco | Platillos combinados. | Desarma tu platillo favorito en las 4 piezas. |
-| P4-8 | Tu plato chico | Días de poca hambre: se encoge el plato, no la proteína. | Arma un plato chico y mándame foto. |
+| # | Semana | Microlección | Idea única | Acción fuera de la app |
+|---|---|---|---|---|
+| P4-1 | S02 | La proteína va primero | Con GLP-1 el reto es comer suficiente proteína. | En tu siguiente comida, empieza por la proteína. |
+| P4-2 | S02–S03 | Tu plato chico | Días de poca hambre: se encoge el plato, no la proteína (B.7, F.5, F.6). | Arma un plato chico y mándame foto. |
+| P4-3 | S05 | Tu plato tiene 4 piezas | Proteína, Fresco, Rendidor, Concentrado. Ningún alimento está prohibido. | Toma foto de tu comida y dime qué piezas ves. |
+| P4-4 | S05 | Fresco: el que llena | Mucha agua y fibra, poca energía por bocado. | Agrega un Fresco a una comida de hoy. |
+| P4-5 | S05 | Rendidor: la tortilla sí va | Energía de la mesa mexicana; frijol y lenteja también traen proteína. | Cuenta tus tortillas de hoy, sin cambiar nada. |
+| P4-6 | S05 | Concentrado: un toque basta | Mucha energía en poco bocado; algunos son nutritivos. | Mide con tu pulgar el aceite o el aguacate de una comida. |
+| P4-7 | S05 | Lo que se toma no llena | Bebidas con calorías. | Cambia una bebida con calorías por agua o una sin calorías, si quieres. |
+| P4-8 | S05 | Desarma tu taco | Platillos combinados. | Desarma tu platillo favorito en las 4 piezas. |
+| P4-R | S11 | Repaso: tu Plato de 4 hoy | Qué piezas ya arma sin pensar y cuál le cuesta. | Desarma tu comida del día y dime qué pieza pusiste primero (teach-back). |
 
-**Ejemplo de tarjetas (P4-2):**
+**Ejemplo de tarjetas (P4-1, S02):**
 
 > 1/4 · Con tu tratamiento es normal tener menos hambre. Eso ayuda. Pero hay un riesgo: comer tan poco que tu cuerpo no reciba lo que necesita, sobre todo **proteína**.
 >
-> 2/4 · La proteína cuida tus músculos mientras bajas de peso. En tu Plato de 4 es la pieza **Proteína**: huevo, pollo, pescado, atún, panela, yogur natural, frijoles con queso.
+> 2/4 · La proteína cuida tus músculos mientras bajas de peso. Algunos alimentos con mucha proteína: huevo, pollo, pescado, atún, panela, yogur natural, frijoles con queso.
 >
 > 3/4 · El truco es el orden: **la proteína va primero**. Si te llenas a la mitad del plato, ya comiste lo más importante.
 >
 > 4/4 · Hoy, en tu comida, empieza por la proteína. Mañana te pregunto cómo te fue.
 
-**Quiz que no castiga (P4-1):**
+**Quiz que no castiga (P4-3, S05):**
 
 > ¿En qué pieza va la tortilla de maíz?
 > a) Proteína · b) Rendidor · c) Concentrado
 > Si responde (a) o (c): "Casi. La tortilla es **Rendidor**: da energía y es la base de la mesa mexicana. Si está frita, como en tostada dorada, ahí sí sube a Concentrado." Si responde (b): "¡Exacto! Rendidor. Y sí va en tu plato."
 
-**Prueba de dominio (teach-back):** la persona desarma por escrito o en audio su comida del día y dice qué pieza puso primero. Se considera dominada si identifica la Proteína y al menos 3 de las 4 piezas sin ayuda; este umbral es **opinión** (propuesta propia). El teach-back como método tiene respaldo [CO62 · asociación (revisión sistemática)].
+**Prueba de dominio (teach-back, S05 y repaso en S11):** la persona desarma por escrito o en audio su comida del día y dice qué pieza puso primero. Se considera dominada si identifica la Proteína y al menos 3 de las 4 piezas sin ayuda; este umbral es **opinión** (propuesta propia). El teach-back como método tiene respaldo [CO62 · asociación (revisión sistemática)].
 
 ---
 
@@ -338,7 +339,7 @@ Seguimiento simple: **"¿Hubo proteína en esta comida? sí / no"** (registro m�
 | Opción | Cómo funciona | A favor | En contra |
 |---|---|---|---|
 | **A. Un plan único para todos** | Mismo plan base, mismos menús. | Rápido de arrancar. | No cumple la personalización que pide la guía mexicana [NU04 · opinión (buena práctica de guía GRADE)]; ignora diabetes, riñón, presupuesto y gustos; `limites.md` pide firma de nutrióloga. |
-| **B. Plan base + ajustes por nutrióloga + recetas adaptables** (recomendada) | Lunes tiene un plan base en **3 tamaños** (chico, mediano, grande: cuántas palmas, puños, tortillas y pulgares por comida). La nutrióloga hace una valoración inicial, **asigna el tamaño** y anota ajustes (diabetes, riñón, intolerancias, presupuesto, horarios, gustos). Las recetas y menús se adaptan cambiando piezas dentro de la misma categoría. Revisión de la nutrióloga en semana 4–6 y cuando haya señales (síntomas, comer muy poco, bajar muy rápido). | Escala a cohortes de 8–16; cumple la firma profesional; personaliza lo que importa; usa la evidencia de que la nutrióloga en el equipo es lo recomendado [NU02 · opinión (consenso)], [NU05 · ensayo (guía)]. | Requiere definir los 3 tamaños con la nutrióloga antes del 14-dic. |
+| **B. Plan base + ajustes por nutrióloga + recetas adaptables** (recomendada) | Lunes tiene un plan base en **3 tamaños** (chico, mediano, grande: cuántas palmas, puños, tortillas y pulgares por comida). La nutrióloga hace una valoración inicial, **asigna el tamaño** y anota ajustes (diabetes, riñón, intolerancias, presupuesto, horarios, gustos). Las recetas y menús se adaptan cambiando piezas dentro de la misma categoría. Revisión de la nutrióloga en S05–S06 (con los 3 días de registro detallado) y cuando haya señales (síntomas, comer muy poco, bajar muy rápido). | Escala a cohortes de 8–16; cumple la firma profesional; personaliza lo que importa; usa la evidencia de que la nutrióloga en el equipo es lo recomendado [NU02 · opinión (consenso)], [NU05 · ensayo (guía)]. | Requiere definir los 3 tamaños con la nutrióloga antes del 14-dic. |
 | **C. Plan 100 % individual desde el día 1** | La nutrióloga diseña cada plan desde cero. | Máxima personalización. | Cuello de botella y costo; no hay nutrióloga confirmada todavía (decisión abierta 3). |
 
 **Recomendación:** opción **B** (coincide con la recomendación previa de `decisiones.md`).
@@ -347,9 +348,10 @@ Seguimiento simple: **"¿Hubo proteína en esta comida? sí / no"** (registro m�
 
 1. **Entrada:** cuestionario de hábitos (horarios, qué come hoy, quién cocina, presupuesto, comida fuera), tamizaje de conducta alimentaria y de inseguridad alimentaria [NU01 · opinión (consenso)]; el tamizaje y la ruta están en `06-seguridad-clinica.md`.
 2. **Valoración de la nutrióloga** (en línea o asíncrona con los datos de entrada): asigna tamaño de plan y ajustes. Si la persona ya tiene nutrióloga, se le pide su plan y Lunes lo traduce a Plato de 4.
-3. **Semanas 1–3:** Plato de 4 + "la proteína va primero" + mini registro "qué comí → cómo me cayó" (F.8).
-4. **Semana 3 o 4:** práctica de 3 días de registro detallado (G.4) que la nutrióloga revisa.
-5. **Ajustes:** por síntomas, por pérdida de peso muy rápida o comer muy poco [NU02 · opinión (consenso)] (criterios y tiempos de aviso de `06-seguridad-clinica.md` §4 y §8.1; ver F.1), por cambios que indique el médico.
+3. **S02–S03:** "la proteína va primero", comer con poca hambre (plato chico, regla de las 4 horas) y mini registro "qué comí → cómo me cayó" (F.8).
+4. **S05:** Plato de 4 completo + práctica de 3 días de registro detallado de macros y kcal (G.4), que la nutrióloga revisa.
+5. **S11:** repaso del Plato de 4 (P4-R).
+6. **Ajustes:** por síntomas, por pérdida de peso muy rápida o comer muy poco [NU02 · opinión (consenso)] (criterios y tiempos de aviso de `06-seguridad-clinica.md` §4 y §8.1; ver F.1), por cambios que indique el médico.
 
 ---
 
@@ -687,7 +689,7 @@ Lunes no habla de dosis. Cuando la persona cuenta que **su médico le indicó un
 | 5 | (Opcional) ¿Algo especial hoy? | Día de cambio indicado por mi médico · Comí rápido · Mucho estrés · Dormí mal · Alcohol |
 
 **Cuándo se usa:**
-- **Semanas 1–3 (descubrir):** en todas las comidas principales, o al menos en las que causaron molestia.
+- **S02–S05 (descubrir):** en todas las comidas principales, o al menos en las que causaron molestia.
 - **Después:** solo cuando hay molestias, en una semana de cambio indicado por el médico o cuando la persona quiera.
 
 **Cómo se usa (revisión semanal con el coach, 5 minutos):**
@@ -781,7 +783,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 | Nivel | Para quién | Qué registra | Cuándo |
 |---|---|---|---|
 | **Base** (todos) | Todos | Por comida: "¿hubo proteína? sí/no"; vasos de agua al día; síntoma con un toque (F.8) | Diario, <1 min |
-| **Práctica de 3 días** (todos, una vez) | Todos, en semana 3 o 4 | Todo lo que come y toma en 3 días (2 entre semana + 1 de fin de semana), con foto y medidas caseras (palma, puño, tortillas, pulgar) | Una vez; se puede repetir en mantenimiento |
+| **Práctica de 3 días** (todos, una vez) | Todos, en S05 | Todo lo que come y toma en 3 días (2 entre semana + 1 de fin de semana), con foto y medidas caseras (palma, puño, tortillas, pulgar) | Una vez; se puede repetir en mantenimiento |
 | **Opcional detallado** | Quien lo pida y **no** tenga señales de conducta alimentaria alterada | Proteína en gramos y kcal aproximadas, con tabla que valide la nutrióloga | Cuando quiera |
 
 - **Cómo se enseña:** "Tu mano es tu báscula" (D.1). Luego, la nutrióloga o el coach toma los 3 días, los traduce con el SMAE y le devuelve a la persona **3 datos**: cuánta proteína comió en promedio y en qué comidas, cuánta fibra aproximada, y qué cambio pequeño haría la diferencia. Las kcal se muestran como **rango aproximado**, nunca como calificación.
@@ -878,8 +880,8 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 
 > Regla propuesta por Carlo como ejemplo (+300 al cumplir). Es compatible con la evidencia pero **no está probada como regla** → opinión [Carlo 2026-11-19 · decisión de Carlo]; [investigación PubMed §2.2 · opinión]. Debe coincidir con `04-motor-de-habitos.md`.
 
-1. **Línea base (semana 1):** la persona usa el contador de pasos de su celular o un podómetro **sin cambiar nada** durante 7 días. Línea base = promedio diario.
-2. **Primera meta (semana 2):** línea base **+300 pasos/día** de promedio.
+1. **Línea base (S00–S01):** la persona usa el contador de pasos de su celular o un podómetro **sin cambiar nada** durante 7 días. Línea base = promedio diario.
+2. **Primera meta (desde S02, como acción chica):** línea base **+300 pasos/día** de promedio. La lección de caminata llega en S04.
 3. **Regla de subida:** si cumple la meta **≥5 de 7 días**, la meta de la semana siguiente sube **+300**.
 4. **Si cumple 3–4 días:** la meta se queda igual. Sin mensaje de fracaso.
 5. **Si cumple ≤2 días dos semanas seguidas:** conversación con el coach (¿la meta es realista? ¿qué se atravesó?). Opciones: bajar 300, cambiar a minutos (H.4) o mover la caminata a otro momento del día. Nunca castigo.
@@ -887,7 +889,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 7. **Techo / meta de llegada:** **8,000 pasos/día en ≥60 años** y **10,000 en <60** (donde el beneficio deja de crecer [EJ25 · asociación]). Una meta intermedia razonable es ~7,000 [EJ26 · asociación]. Al llegar al techo, la meta se mantiene; subir más es opcional.
 8. **Sin celular ni podómetro:** se usa minutos de caminata (H.4).
 
-**Ejemplo:** línea base 3,200 → semana 2: 3,500 → si cumple cada semana, llega a ~6,500 hacia la semana 13 y a 8,000 hacia la semana 18 (ya en mantenimiento). Está bien: el ritmo es de la persona.
+**Ejemplo:** línea base 3,200 (S00–S01) → S02: 3,500 → si cumple cada semana, llega a ~6,500 hacia S12 y a 8,000 hacia S17 (ya en mantenimiento). Está bien: el ritmo es de la persona.
 
 **Para Carlo:** con +300 por semana, alguien muy sedentario no llega al techo en 12 semanas. Ver decisión I-6.
 
@@ -898,7 +900,7 @@ Carlo escribió "caminar por al menos X min todos los días (40 min, por definir
 | Opción | Cómo funciona | A favor | En contra |
 |---|---|---|---|
 | **A. 40 min diarios para todos desde el inicio** | Meta fija de 40 min/día (≈280 min/semana). | Clara; cae dentro de 150–300 [EJ13 · ensayo (guía OMS)] y cerca de >250 asociado a mantenimiento [EJ11 · opinión (consenso)]. | Alta para quien hoy no camina; riesgo de dolor articular y abandono; no respeta "empezar desde lo que la persona hace hoy" [EJ13 · ensayo (guía OMS)]. |
-| **B. Escalera hasta 40 min** (recomendada) | Semana 1: línea base. Semana 2: 10 min/día (pueden ser 2 de 5). Cada semana que cumple ≥5 de 7 días: +5 min/día. **Meta del núcleo:** 30 min/día, 5 días (150 min/semana). **Meta de mantenimiento:** 40 min/día (≈280 min/semana). | Progresiva como pide la guía; misma lógica que los pasos (cumplir 5 de 7 días); llega a los 40 de Carlo como meta final. | Algunas personas tardan más en llegar. |
+| **B. Escalera hasta 40 min** (recomendada) | S00–S01: línea base. Desde S02, como acción chica: 10 min/día (pueden ser 2 de 5). Desde la lección de caminata (S04), cada semana que cumple ≥5 de 7 días: +5 min/día. **Meta del núcleo:** 30 min/día, 5 días (150 min/semana). **Meta de mantenimiento:** 40 min/día (≈280 min/semana). | Progresiva como pide la guía; misma lógica que los pasos (cumplir 5 de 7 días); llega a los 40 de Carlo como meta final. | Algunas personas tardan más en llegar. |
 | **C. Meta semanal flexible en minutos** | 150 min/semana en el núcleo y 200–300 en mantenimiento, con cualquier actividad aeróbica (caminar, bici, baile, natación) en el reparto que quiera. | Máxima flexibilidad; cuenta el deporte que le guste (H.8). | Menos concreto; más difícil de anclar como hábito diario. |
 
 **Recomendación:** **B**, con la flexibilidad de C: la caminata es la actividad por defecto, pero cualquier aeróbico moderado cuenta para los minutos. Pasos y minutos no se suman como dos metas distintas: la persona elige **una métrica principal** (pasos si tiene contador; minutos si no) para no duplicar el registro.
@@ -908,6 +910,8 @@ Carlo escribió "caminar por al menos X min todos los días (40 min, por definir
 ### H.5 Rutina de fuerza en casa (3 niveles)
 
 > **PROPUESTA · Pendiente de revisión del médico.** Las guías piden fuerza de grandes grupos musculares, de intensidad moderada o más, ≥2 días/semana y progresiva [EJ13 · ensayo (guía OMS)], [NU02 · opinión (consenso)]. Las series, repeticiones y la regla de progresión son **opinión** (parámetros habituales; s/d de fuente específica en el repo).
+
+**Calendario (currículo):** la **primera sesión de fuerza es en S04**, junto con la lección de caminata, siempre en nivel 1 y solo para rutas M1 y M2. Se pasa al nivel 2 con la regla para subir (abajo), no por fecha.
 
 **Material de casa:** silla firme sin ruedas, pared, mesa o barra de cocina firme, escalón, mochila (se carga con libros o botellas), botellas de 1–2 L con agua o arena, garrafón chico de 4–5 L. **No** cargar el garrafón de 20 L como pesa (es muy pesado y difícil de agarrar). Un litro de agua pesa más o menos un kilo: así se gradúa la carga.
 
@@ -1019,11 +1023,11 @@ La guía mexicana pide prescribir actividad según las características y **pref
 | Senderismo | Cerros y parques nacionales cercanos | Quien disfruta la naturaleza | Terreno irregular con neuropatía [EJ28 · opinión (consenso)] |
 | Box, defensa personal, gimnasio | Gimnasios de barrio | Quien busca fuerza | Intensidad alta: revisar tamizaje |
 
-**Cómo probarlas ("4 semanas, 4 pruebas"):**
-1. La persona elige hasta 4 actividades del menú que le den curiosidad.
-2. Prueba **una por semana**, al menos una vez.
+**Cómo probarlas ("4 semanas, 4 pruebas", de S09 a S12):**
+1. En S09 la persona elige hasta 4 actividades del menú que le den curiosidad (respetando su ruta M1/M2/M3).
+2. Prueba **una por semana**, al menos una vez (S09, S10, S11, S12).
 3. Después de cada prueba califica 3 cosas del 1 al 5: **¿lo disfruté?**, **¿me dan ganas de repetir?**, **¿me queda cerca y lo puedo pagar?**
-4. Se queda con la de mejor calificación y la ancla con un plan si-entonces: "Si es martes a las 7, entonces voy al baile de la plaza." Los planes si-entonces aumentan la actividad física si se refuerzan [CO46 · ensayo (metaanálisis)].
+4. **Comprobación en S12:** se queda con la de mejor calificación, cuenta cuál eligió y por qué, y la ancla con un plan si-entonces: "Si es martes a las 7, entonces voy al baile de la plaza." Los planes si-entonces aumentan la actividad física si se refuerzan [CO46 · ensayo (metaanálisis)].
 5. Ir con alguien (pareja, amiga, hijos) ayuda; es opcional.
 
 ### H.9 Precauciones por comorbilidad y propias del GLP-1
@@ -1053,6 +1057,8 @@ La guía mexicana pide prescribir actividad según las características y **pref
 ## I. Decisiones para Carlo
 
 Cada una con opciones y mi recomendación. Lo marcado como **recomendada** sigue siendo propuesta hasta que decidas.
+
+> **Nota:** las decisiones que también aparecen en el mapa (`01-mapa-del-programa.md`) y en `06-seguridad-clinica.md` se unifican en `07-trabajo/09-decisiones-para-carlo.md`.
 
 **I-1. Nombre del sistema de comida.**
 - Nombre del sistema: (a) **"Plato de 4"** — **recomendada**: corto, mexicano, dice cuántas piezas hay y se puede decir en una frase ("arma tu Plato de 4"); (b) "Mi Plato Lunes" (más de marca, menos descriptivo); (c) "Los Cuatro" (más corto, pero ambiguo fuera de contexto).
