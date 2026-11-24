@@ -595,23 +595,17 @@ Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que
 **Nivel 1 · Una línea**
 "Estos 3 días te pregunto, cuando se te antoje algo, qué hora era, dónde estabas y con quién: solo para conocerte."
 
-**Mensaje de arranque (WhatsApp)**
-> Hola, {nombre}. Estos 3 días vamos a conocer tus momentos de antojo.
-> Un antojo no es lo mismo que hambre: es ganas de algo en especial, en cierto momento o lugar.
-> Cuando te pase, mándame un mensaje con lo que te pregunto abajo. No tienes que dejar de comer nada. Solo notarlo.
+**Antes de empezar:** la persona elige 2 o 3 horas al día para que le pregunten (p. ej. media mañana, 5 p. m. y 9 p. m.) (`04` §7.2).
 
-**Las preguntas (una vez por antojo; se puede contestar con un audio)**
-1. ¿Qué se te antojó?
-2. ¿Qué hora era y dónde estabas? (casa, trabajo, la calle, el coche…)
-3. ¿Con quién estabas y qué estabas haciendo?
-4. ¿Cómo te sentías en ese momento? (cansancio, estrés, aburrimiento, gusto, nada en especial…)
-5. ¿Desde cuándo te pasa en ese momento? (es nuevo · hace meses · hace años)
+**Mensaje de arranque (WhatsApp, el miércoles a la primera hora elegida)**
+> Mensaje automático de Lunes: Hola, {nombre}. Estos 3 días vamos a conocer tus momentos de antojo.
+> Un antojo no es lo mismo que hambre: son ganas de algo en especial, en cierto momento o lugar.
+> Te voy a preguntar 2 o 3 veces al día. No tienes que dejar de comer nada. Solo notarlo.
 
-**Mensaje de cada noche (si no llegó ningún antojo)**
-> ¿Hoy hubo algún momento de antojo? Si no hubo, también es información. Contesta "hoy no".
+**Las preguntas:** son las de `04` §7.2, versión corta de S00: **M-MAP-01** (¿tuviste algún antojo desde la última pregunta?), **M-MAP-02** (a qué hora), **M-MAP-03** (dónde estabas) y **M-MAP-05** (qué estabas haciendo o sintiendo). No se reescriben aquí. Cierre de cada respuesta: "Gracias. Un antojo no es un error: es información sobre tu día."
 
-**Mensaje de cierre (día 3)**
-> Gracias. Con esto ya tenemos una primera foto de tus momentos de antojo. Lo vamos a volver a mirar más adelante, sin juicio.
+**Mensaje de cierre (viernes en la noche)**
+> Mensaje automático de Lunes: Gracias. Con esto ya tenemos una primera foto de tus momentos de antojo. El lunes, en Tu lunes, te mostramos lo que salió, sin juicio.
 
 **Variantes por entrada**
 - `VAR-YT`: en el mensaje de arranque se añade: "Si con tu medicamento casi no tienes antojos, está bien: un mapa casi vacío también nos dice algo."

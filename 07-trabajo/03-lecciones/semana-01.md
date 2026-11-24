@@ -31,11 +31,11 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | ID | S01-R |
 | Título | Tu lunes |
 | Verbos | Hacer · Volver |
-| Objetivos | PRO-1 (primer pesaje del ritual), EJE-3 (línea base), TRA-1 (mi plan de regreso), TRA-2; repaso de MED-3 |
+| Objetivos | PRO-1 (primer pesaje del ritual), EJE-3 (línea base), TRA-1 (plan SOS, renglones 1 y 3), TRA-2; repaso de MED-3 |
 | Duración | ~12 min (el primero es un poco más largo) |
-| Revisa | Psicóloga (ánimo, plan de regreso, tono) · médico (repaso de MED-3) |
+| Revisa | Psicóloga (ánimo, plan SOS, tono) · médico (repaso de MED-3) |
 | Estado | Pendiente de revisión profesional |
-| Pieza del programa | El ritual "Tu lunes", las dos preguntas de la noche y "Mi plan de regreso" |
+| Pieza del programa | El ritual "Tu lunes", el registro semanal (`04` §2.6), las dos preguntas de la noche y el plan SOS (renglones 1 y 3) |
 | Cohorte cero | Lun 21-dic, a la hora elegida en S00-C4 |
 
 **Nivel 1 · Una línea (mensaje que abre el ritual)**
@@ -80,14 +80,23 @@ Si responde "nada": "Gracias por la honestidad. Que hoy estés aquí ya es algo.
 > ¿Cómo ha estado tu ánimo esta semana, del 0 al 10?
 > 0 = muy mal · 10 = muy bien
 
-**R1.4 · Pregunta de cuidado (cada semana)**
-> Esta semana, ¿hubo algún momento en que comiste sin poder parar, o en que dejaste de comer por miedo?
+**R1.4 · Pregunta de cuidado (cada semana; RS-7 de `04`)**
+> Esta semana, ¿hubo algún momento en que comiste sin poder parar, o dejaste de comer por miedo a subir?
 > - No
-> - Sí, una vez (sensible → ruta)
-> - Sí, varias veces (sensible → ruta)
-> - Prefiero platicarlo con alguien (sensible → ruta)
+> - Sí (sensible → ruta)
+> - Prefiero platicarlo (sensible → ruta)
 
-Respuesta a cualquier "sí" o "prefiero platicarlo": "Gracias por contármelo. No estás {sola|solo} con esto. Hoy mismo alguien del equipo te escribe." + AYUDA-E versión corta.
+Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contármelo. No estás {sola|solo} con esto. Hoy mismo alguien del equipo te escribe." + AYUDA-E versión corta.
+
+**R1.4b · Tu medicamento esta semana (cada semana; RS-6 de `04`)**
+> Esta semana, ¿te aplicaste o tomaste tu medicamento según el plan de tu médico?
+> - Sí, como me indicó
+> - Hubo un cambio que indicó mi médico
+> - No pude
+> - Estoy en pausa por indicación de mi médico
+> - Todavía no empiezo
+
+Nunca se pregunta la dosis. Las respuestas, los mensajes y las rutas son los de `04` §2.6 (tabla "Rutas de RS-6"), sin cambios. "Hubo un cambio que indicó mi médico" activa la semana de cambio (`07` F.7).
 
 **R1.5 · Tu primer pesaje del ritual**
 > Si hoy es tu día de pesaje:
@@ -139,55 +148,62 @@ Regla: se anota la barrera para que el coach vea el patrón (motor de hábitos, 
 
 **R3.1 · Tu acción de esta semana**
 > Esta semana tu acción tiene dos partes:
-> 1. Cada noche, dos preguntas cortas sobre tu día.
+> 1. Cada noche, dos preguntas de un toque sobre tu día.
 > 2. Mirar tus pasos, **sin meta todavía**. Con esta semana terminamos tu punto de partida.
 >
 > *Imagen: una luna con dos globos de pregunta y un contador de pasos.*
 
-**R3.2 · Las dos preguntas de la noche (redacción de Lunes)**
-> 1. ¿Qué hice hoy que me acercó a lo que quiero?
-> 2. ¿Qué me gustaría repetir o cambiar mañana?
-> Basta una palabra o un audio corto. "Hoy nada" también es una respuesta.
+**R3.2 · Las dos preguntas de la noche (texto de `04` §2.3, RB-6 y RB-7)**
+> 1. Hoy, ¿hiciste algo por tu para qué? (Sí · Un poquito · Hoy no)
+> 2. ¿Cómo te trataste hoy? (Con paciencia · Normal · Muy duro conmigo)
+> Tu para qué es lo que quieres para tu vida con este tratamiento. El viernes lo escribes con calma.
 >
-> *Imagen: un celular en el buró con un mensaje de Lunes.*
+> *Imagen: un celular en el buró con dos filas de botones.*
 
-Respuestas automáticas a la pregunta 1 (rotan): "Anotado. Eso cuenta." · "Gracias por contarlo." · Si escribe "hoy nada": "Gracias por la honestidad. Mañana es otro día; ¿qué te gustaría repetir o cambiar?". **Nunca** "¡no rompas tu racha!".
+Los mensajes de la noche, sus cierres y sus rutas son los de `04` §2.4 (M-RB-07, M-RB-08, M-RB-09), con la etiqueta "Mensaje automático de Lunes:". **Nunca** "¡no rompas tu racha!".
 
 **R3.3 · Elige el tamaño**
 > ¿Qué tamaño le queda a tu semana?
 > - Completa: preguntas cada noche + mirar pasos cada día
-> - Mediana: preguntas 4 noches + pasos cuando me acuerde
-> - Chica: preguntas 2 noches. Con eso basta.
-
-### Paso 3b · Mi plan de regreso (solo en S01; se revisa en S08 y S12)
-
-**R3b.1**
-> Todos nos alejamos a veces de lo que nos hace bien. Lo que ayuda es notarlo pronto.
-> Vamos a armar tu plan de regreso: tres líneas, dos minutos.
+> - Chica: preguntas 3 noches + pasos cuando me acuerde
+> **La chica cuenta igual.** Si haces tu acción al menos 3 días, en el tamaño que sea, tu semana es un **"Lunes que sí"**.
 >
-> *Imagen: un camino con una flecha de vuelta.*
+> *Imagen: dos tazas, una grande y una chica, las dos con la misma palomita.*
 
-**R3b.2 · Interacción: mi señal**
-> Cuando me empiezo a alejar, lo primero que noto es que…
-> - dejo de abrir mis lecciones
-> - dejo de pesarme
-> - me salto comidas
-> - como sin darme cuenta frente a la tele o el celular
-> - me encierro y no quiero hablar con nadie (sensible → ruta)
-> - otra: ____
+Nota: "Lunes que sí" es el nombre propuesto en `04` §5.2 (decisión MH1). El contador solo sube; nada se reinicia ni se marca un hueco.
 
-**R3b.3 · Interacción: mi respuesta y mi persona**
-> Cuando note mi señal, voy a ____ (por ejemplo: abrir solo la tarjeta de hoy; mandarle a mi coach "aquí ando").
-> Y le voy a avisar a ____ (tu coach, alguien de casa, una amiga).
+### Paso 3b · Tu plan SOS (renglones 1 y 3; se completa en S04, S08 y S12)
 
-**R3b.4 · Lo que hace Lunes**
-> Si pasan 3 días sin que entres, tu coach te escribe. No es para regañarte.
-> Tu plan queda guardado. Lo vamos a revisar más adelante.
-> Tu plan: "Cuando note que ____, voy a ____ y le aviso a ____."
+La plantilla completa de 7 renglones está en `04` §6.2; aquí solo se llenan los dos de S01 (`04` §6.3).
+
+**R3b.1 · Para qué sirve**
+> Todos nos alejamos a veces de lo que nos hace bien. Un tropiezo no borra lo que llevas.
+> Lo que ayuda es notar pronto la señal. Hoy empiezas tu plan SOS con dos renglones. Toma un minuto.
 >
-> *Imagen: tarjeta con el plan escrito por la persona.*
+> *Imagen: una tarjeta con 7 renglones; solo el 1 y el 3 resaltados.*
 
-Si elige "me encierro y no quiero hablar con nadie": "Gracias por decirlo. Eso merece cuidado. Tu coach te escribe hoy para saber cómo estás." (Ruta nivel 1; sube a 2 si viene con ánimo bajo o desesperanza.)
+**R3b.2 · Renglón 1: mi señal**
+> Todos tenemos una señal de que nos estamos alejando: dejar de pesarse, saltarse comidas, dejar de contestar, decir "el lunes empiezo".
+> ¿Cuál crees que es la tuya?
+> - Dejo de pesarme
+> - Me salto comidas
+> - Dejo de contestar
+> - Digo "el lunes empiezo"
+> - Me encierro y no quiero hablar con nadie (sensible → ruta)
+> - Otra: ____
+
+**R3b.3 · Renglón 3: a quién aviso**
+> Si pasa, ¿a quién quieres que le avisemos o con quién quieres hablar? Puede ser solo tu coach.
+> ____
+
+**R3b.4 · Lo que acordamos**
+> Si dejas de contestar 3 días, tu coach te escribe. No es para regañarte: es para saber cómo estás.
+> Cuando quieras, escribe **SOS** y te llega tu plan.
+> Tu plan, por ahora: "Mi señal: ____. Le aviso a: ____."
+>
+> *Imagen: la tarjeta con los dos renglones llenos con las palabras de la persona.*
+
+Si elige "Me encierro y no quiero hablar con nadie": "Gracias por decirlo. Eso merece cuidado. Tu coach te escribe hoy para saber cómo estás." (Ruta nivel 1; sube a 2 si viene con ánimo bajo o desesperanza.) El acuerdo "si dejo de contestar 3 días, mi coach me escribe" es la regla RE-1 de `04` §5.5.
 
 ### Paso 4 · Tu frase si-entonces
 
@@ -215,24 +231,21 @@ Reglas para que el sistema o el coach la revisen (sin corregir con dureza):
 
 ### Paso 5 · Check-in con tu coach
 
-El sistema manda al coach un resumen: qué salió bien, ánimo, pregunta de cuidado, prueba de dominio, barrera COM-B, plan elegido, plan de regreso y frase si-entonces. El coach responde por WhatsApp en el tiempo de `05` (propuesta: el mismo lunes o el martes en la mañana).
+El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, prueba de dominio, barrera COM-B, tamaño elegido, plan SOS y frase si-entonces. El coach responde por WhatsApp, con su nombre, en el tiempo de `05` §1.7. **Usa las plantillas de `05` §4.2** (G-04 salió bien · G-05 a medias · G-06 no salió, con COM-B · G-07 segunda semana) y, para la prueba de dominio, `05` §4.3 (G-08 y G-09). Estructura: reflejo o afirmación concreta + una pregunta o un ajuste; máximo 5 líneas; preguntar antes de informar; sin juicio.
 
-**Plantilla del coach (estilo de entrevista motivacional: preguntar, reflejar, resumir; pedir permiso antes de informar; sin juicio)**
+**Versión de S01 (primer ritual), ejemplo armado con G-04/G-05:**
 
-> **Saludo y reflejo:** "Hola, {nombre}, soy {nombre del coach}. Ya leí tu primer lunes. Me cuentas que lo que salió bien fue {lo que escribió}. [Reflejo:] Se nota que {lo que eso dice de la persona, p. ej. 'le estás poniendo atención a tu cuerpo'}."
-> **Pregunta abierta:** "¿Qué te ayudó a {eso que salió bien}?" *o, si escribió "nada":* "¿Cómo fue tu semana, en general?"
-> **Resumen del plan:** "Entonces, esta semana: {tamaño elegido}, con tu frase 'si {si}, entonces {entonces}'. Y si notas que {señal}, vas a {respuesta} y le avisas a {persona}. ¿Lo dije bien?"
-> **Permiso antes de informar (solo si hace falta):** "¿Te late si te comparto una idea para {la barrera que eligió}?"
-> **Cierre:** "Aquí estoy. Nos leemos el lunes, y antes si lo necesitas."
+> "Hola, {nombre}, soy {nombre del coach}. Ya leí tu primer lunes. Me cuentas que lo que salió bien fue {lo que escribió}: eso es ponerle atención a tu cuerpo.
+> ¿Qué te ayudó a lograrlo?
+> Para esta semana quedó: {tamaño}, con tu frase 'si {si}, entonces {entonces}'. Y si notas que {señal}, le avisas a {persona}. ¿Lo dije bien?"
 
-**Versiones según cómo fue:**
-- **Salió bien:** reflejar el esfuerzo, no el resultado ("le dedicaste tiempo aunque fue semana de posadas").
-- **A medias:** "Hiciste {lo que sí}. ¿Qué crees que hizo la diferencia esos días?"
-- **No salió:** "Gracias por contarlo tal cual. Elegiste que lo que más pesó fue {barrera}. ¿Qué sería lo más pequeño que sí cabe esta semana?"
+- **Si escribió "nada" en lo que salió bien:** "Gracias por decirlo tal cual. Que hoy estés aquí ya es algo. ¿Cómo fue tu semana, en general?"
+- **Si no hizo la acción de S00:** G-06 con la barrera que eligió en R-COMB.
+- **Si no aprobó la prueba de MED-3:** G-09 (ejemplo "caso de urgencias") esa misma semana.
 
-**Lo que el coach no hace:** no felicita por kilos, no compara con otras personas, no dice "tienes que", no responde dudas de dosis (usa `06` §5.1), no deja sin respuesta una señal de las rutas.
+**Lo que el coach no hace:** no comenta el número de la báscula salvo que la persona lo pida (`05` §2.2), no felicita por kilos, no compara con otras personas, no dice "tienes que", no responde dudas de dosis (usa `06` §5.1), no deja sin respuesta una señal de las rutas.
 
-**Ánimo:** si R1.3 sale 0–3, el coach pregunta con cuidado ese mismo día ("Me pusiste {número}. ¿Qué ha estado pasando?") y sigue `06` §6.3–6.4. Ánimo ≤3/10 dos semanas seguidas o una caída de 4 puntos → nivel 1–2 (`06` §6.4).
+**Ánimo (cada semana desde S01):** si R1.3 sale 0–3, el coach pregunta con cuidado ese mismo día ("Me pusiste {número}. ¿Qué ha estado pasando?") y sigue `06` §6.3–6.4. Ánimo ≤3/10 dos semanas seguidas o una caída de 4 puntos → nivel 1–2 (`06` §6.4). Si deja de contestar después de un ánimo ≤3, aplica RE-2 de `04` §5.5.
 
 ### Paso 6 · Lección del lunes
 
@@ -247,6 +260,8 @@ El sistema manda al coach un resumen: qué salió bien, ánimo, pregunta de cuid
 | No aprueba la prueba de MED-3 | R2.2 | Objetivo crítico | Repasa S00-C3 esa semana y vuelve a preguntar |
 | "Me sentí mal" en COM-B con síntomas | R-COMB | §3 si es foco rojo; §4 si es esperado | Mensaje modelo de §3 si aplica; si no, plantilla "Mi pregunta para mi consulta" |
 | "Me encierro y no quiero hablar con nadie" | R3b.2 | §6.1, nivel 1 | Escribe ese día; explora ánimo |
+| RS-6 "No pude" o "Decidí dejarlo" | R1.4b | `04` §2.6 y `06` §5.2 (costo, abasto, olvido, molestias, dejarlo) | Según la tabla de `04` §2.6; nunca dónde conseguirlo ni dosis |
+| "Muy duro conmigo" 3 o más noches | Preguntas de la noche | `04` §2.4 y §9; `06` §6.1 Autoestima, nivel 1 | Lo retoma con G-04/G-05 y pregunta cómo se ha hablado |
 | Texto libre con frases de §6.1 (p. ej. "no sirvo para nada") | Cualquier paso | Nivel de la frase | Sigue §6.2; nivel 3 → §7 |
 | Pregunta de dosis en el check-in | Paso 5 | §5.1–5.2 | Guion de 3 pasos |
 
@@ -254,8 +269,9 @@ El sistema manda al coach un resumen: qué salió bien, ánimo, pregunta de cuid
 
 - Estructura de 6 pasos: mapa §3.2 (propuesta). COM-B: [CO53 · marco]; preguntas con redacción propia.
 - Frase si-entonces: ayuda sobre todo a **agregar** conductas [CO45 · ensayo] [CO46 · ensayo]; atarla a una señal de rutina: [CO39 · ensayo].
-- Dos preguntas de la noche: técnica H11 [H11 · opinión]; redacción propia (indicación del revisor). Que la recompensa llegue rápido: s/d en el índice (mapa §7.2).
-- Plan de regreso (señal temprana, respuesta, persona): plan de recaída [CO58 · asociación]; modelo de Marlatt: s/d. Reenganche a los 3 días: mapa §4.4 (propuesta).
+- Dos preguntas de la noche: texto de `04` §2.3 (RB-6, RB-7), redacción propia que sigue la técnica H11 [H11 · opinión]; la segunda se apoya en autocompasión y estigma interiorizado [CO42 · ensayo] [CO60 · asociación]. Que la recompensa llegue rápido: s/d en el índice (mapa §7.2).
+- "Lunes que sí" (constancia que solo sube; la versión chica cuenta igual): `04` §5.2 (propuesta MH1).
+- Plan SOS, renglones 1 y 3: `04` §6.2–6.3; plan de recaída [CO58 · asociación]; modelo de Marlatt: s/d. Reenganche a los 3 días: RE-1 de `04` §5.5.
 - Ánimo 0–10 y pregunta de cuidado cada semana: `06` §6.4 (umbrales propuestos, s/d); indicación del revisor (2026-11-24).
 - Procedimiento de pesaje (al despertar, tras ir al baño, antes de desayunar, misma báscula): práctica habitual, s/d en el repo; lo valida el médico y lo fija `08`. Pesaje semanal: [CO48 · ensayo].
 - Estilo del coach: entrevista motivacional como estilo, sobre todo para apego [CO27 · ensayo]; formato preguntar-escuchar-resumir-informar (H9) [H9 · opinión].
@@ -332,9 +348,9 @@ Respuestas:
 
 **T7 · Hoy en la noche**
 > Esta noche te llegan tus dos preguntas:
-> ¿Qué hice hoy que me acercó a lo que quiero?
-> ¿Qué me gustaría repetir o cambiar mañana?
+> "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?".
 > Haber leído esto ya cuenta como algo.
+> Y si hoy te hablaste con dureza, puedes contestar "Muy duro conmigo". Sin juicio.
 >
 > *Imagen: una luna y un celular en el buró.*
 
@@ -816,7 +832,7 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 | Duración | ~5 min |
 | Revisa | Psicóloga |
 | Estado | Pendiente de revisión profesional |
-| Pieza del programa | "Mi para qué" guardado en el perfil; cambia la primera pregunta de la noche |
+| Pieza del programa | "Mi para qué" guardado en el perfil; aparece debajo de la primera pregunta de la noche |
 | Cohorte cero | Vie 25-dic |
 
 **Nivel 1 · Una línea**
@@ -871,10 +887,10 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 >
 > *Imagen: una mesa de domingo con cazuelas y tortillas.*
 
-**T7 · Tus noches cambian un poquito**
-> Desde hoy, tu primera pregunta de la noche se acerca a tu frase:
-> "¿Qué hice hoy que me acercó a {tu para qué}?"
-> Si un día la respuesta es "nada", también está bien. Mañana sigue.
+**T7 · Tus noches, con tu frase**
+> Cada noche te preguntamos: "Hoy, ¿hiciste algo por tu para qué?".
+> Desde hoy, debajo de la pregunta vas a ver tu frase: "{Lo hago para poder…}".
+> Si un día contestas "Hoy no", también está bien. Mañana sigue.
 >
 > *Imagen: la luna y el celular de las noches, con la frase de la persona.*
 
@@ -967,10 +983,11 @@ El domingo en la noche, mensaje: "Mañana es tu lunes. Te espero a las {hora}." 
 ## Ajustes al currículo (explicación)
 
 1. **S01-L2:** el título del currículo es "Tres fuerzas detrás de tu hambre". Se cambió a **"Tu hambre tiene tres partes"** para no usar la palabra "fuerza" (reservada al ejercicio) y para no usar "capas", que es el término del marco de Macklin. Las tres partes llevan nombres propios de Lunes: **el guardián, la costumbre y el volante**. La idea central se ajustó según el revisor: el volante "funciona mejor con un plan" (no "se cansa") y el medicamento baja las dos primeras "en parte".
-2. **Las dos preguntas de la noche:** el currículo usa una redacción muy cercana a la de Macklin. Se cambiaron por "¿Qué hice hoy que me acercó a lo que quiero?" y "¿Qué me gustaría repetir o cambiar mañana?" (indicación del revisor). Desde S01-L5 la primera incluye su para qué. La redacción final la fija `04`.
+2. **Las dos preguntas de la noche:** el currículo usa una redacción muy cercana a la de Macklin. Se usan las de `04` §2.3 (unificación del orquestador): "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?". Como la persona escribe su para qué hasta el viernes (L5), R3.2 explica qué es mientras tanto.
 3. **S01-L5:** el currículo dice "pregúntate '¿y eso para qué?' hasta llegar a algo que te importe". Esa cadena se parece a un ejercicio con nombre de Noom y a la técnica de Macklin. Se cambió por: elegir lo que importa → imaginar una escena concreta → escribir "Lo hago para poder ___".
-4. **"Señal de alerta" de S01-R:** se armó como **"Mi plan de regreso"** (señal propia + respuesta + persona a quien avisa), sin usar el nombre "plan SOS" de Noom.
-5. **Ánimo y pregunta de cuidado en cada ritual:** se agregaron por indicación del revisor (`06` §6.4).
+4. **"Señal de alerta" de S01-R:** es el plan SOS de `04` §6 (7 renglones; en S01 se llenan el 1 y el 3), por unificación del orquestador. **Aviso:** "plan SOS" es también el nombre de un ejercicio de Noom (`04-benchmark-noom/…` §3.12 #3). La plantilla de Lunes es propia, pero conviene que Carlo decida si se cambia el nombre (p. ej. "Mi plan de regreso").
+5. **Ánimo, pregunta de cuidado y medicamento en cada ritual:** RS-3, RS-7 y RS-6 de `04` §2.6 (indicación del revisor y `06` §6.4).
+6. **Constancia:** el tamaño de la acción tiene dos versiones (completa y chica) y la chica cuenta igual para "Lunes que sí" (`04` §5.2).
 
 ## Notas para el orquestador
 

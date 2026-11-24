@@ -50,6 +50,8 @@ Un archivo por semana: `semana-XX.md`, con dos dígitos.
 - **Lenguaje:** español de México cotidiano; "tú"; frases de menos de 20 palabras; sin jerga. Si se nombra una técnica, se explica en la misma tarjeta.
 - **Género:** se escribe en neutro siempre que se pueda ("te sientes con energía" en vez de "estás cansada"). Cuando no se puede, se escribe `{lista|listo}` y el sistema elige según el perfil.
 - **Variables:** `{nombre}`, `{nombre del coach}`, `{molécula}` (semaglutida, tirzepatida, liraglutida; **nunca la marca**), `{día de lunes}`, `{hora de lección}`, `{día de pesaje}`.
+- **Mensajes automáticos:** todo mensaje que manda el sistema empieza con **"Mensaje automático de Lunes:"** y nunca habla como si fuera el coach (`05` §1.2). En los guiones se omite la etiqueta por espacio, pero siempre se envía. Los mensajes del coach van con su nombre y sin etiqueta.
+- **Registro y constancia:** las preguntas de registro (nocturnas, registro semanal, molestias) son las de `04` §2; las lecciones no las reescriben. La constancia se cuenta en positivo como "semanas con tu acción", que la persona ve como **"Lunes que sí"** (propuesta MH1 de `04` §5.2). La versión chica de una acción cuenta igual. No hay rachas.
 - **Pendientes que no se inventan:** `[psicóloga aliada — por confirmar]`, `[línea de crisis — por confirmar]`, `[horario — por confirmar]`. Se llenan antes de publicar (`06` §9.1).
 - **Palabras que no se usan con la persona:** incorrecto, error (para una respuesta), reprobaste, fallaste, fuerza de voluntad, comida buena/mala, chatarra, prohibido, trampa, "permitido", "pecado", "portarse bien/mal", racha, castigo, terapia (salvo para decir que la da psicología con cédula).
 - **Sin números de peso:** ni kilos, ni plazos personales, ni porcentajes (la variante con porcentajes de S01-L4 solo se activa si Carlo aprueba D4-B).
@@ -126,5 +128,5 @@ Cada lección tiene una tabla: **disparador · dónde aparece · ruta y nivel de
 
 ## De dónde sale la mecánica (y qué no se tomó)
 
-- De Noom (`04-benchmark-noom/…` §3.3, §3.7): tarjetas cortas con quiz y una acción fuera de la app; lección que enseña una pieza del programa; tope de una lección por día. **No** se tomaron textos, botones, nombres de ejercicios, la cadena "objetivo → por qué → por qué", ni su "plan SOS": en Lunes se llama **"Mi plan de regreso"** y se arma distinto.
-- De Macklin (H1, H2, H6, H10, H11, H13): la técnica. **No** se tomaron los nombres de las tres capas (en Lunes son **el guardián, la costumbre y el volante**) ni el texto de sus dos preguntas de la noche (en Lunes hay redacción propia, ver S01-R).
+- De Noom (`04-benchmark-noom/…` §3.3, §3.7): tarjetas cortas con quiz y una acción fuera de la app; lección que enseña una pieza del programa; tope de una lección por día. **No** se tomaron textos, botones, nombres de ejercicios, la cadena "objetivo → por qué → por qué", ni sus textos del "plan SOS". Lunes usa su propia plantilla de 7 renglones (`04` §6.2); el nombre "plan SOS" coincide con el de Noom y queda como decisión para Carlo.
+- De Macklin (H1, H2, H6, H10, H11, H13): la técnica. **No** se tomaron los nombres de las tres capas (en Lunes son **el guardián, la costumbre y el volante**) ni el texto de sus dos preguntas de la noche (en Lunes son las de `04` §2.3: "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?").
