@@ -12,6 +12,8 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Mensajes automáticos:** todo mensaje del sistema empieza con "Mensaje automático de Lunes:". En los guiones se omite por espacio, pero siempre se envía (`README.md`).
 >
+> **Reglas sistémicas del orquestador (2026-11-24) que aplican a todo este archivo:** las lecciones y los mensajes automáticos hablan como "Lunes" o "nosotros" (el "yo" es solo del coach); con vista previa discreta la etiqueta es "Mensaje automático:" y se usa la variante discreta del Nivel 1; el botón que ve la persona para el Nivel 3 se llama **"Para saber más"** ("Una línea" y "A fondo" son nombres internos); la constancia se muestra como **{nombre de constancia}**; el plan de recaída es **"Mi plan de regreso"** (palabra clave **REGRESO**); toda promesa de contacto de nivel 1 o 2 usa la frase fija: "Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."
+>
 > **Cohorte cero:** S03-R y L1 lun 4-ene · L2 mar 5 · L3 mié 6 (Día de Reyes) · L4 jue 7 · L5 vie 8 · fin de semana 9–10-ene. **Cohorte de pago** (S00 = 25-ene): S03 = 15-feb.
 
 ## Índice
@@ -46,6 +48,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 **Nivel 1 · Una línea**
 "Buenos días, {nombre}: es tu tercer lunes. Vemos cómo te fue en las fiestas, cerramos lo de tu medicamento y empieza tu semana de proteína primero."
+*Variante discreta:* "Buenos días, {nombre}: vemos cómo te fue en las fiestas, cerramos lo de la semana pasada y empieza tu semana de proteína primero."
 
 ### Paso 1 · Cómo te fue
 
@@ -54,7 +57,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 > Noches que contestaste: {n} de 7.
 > Pasos: promedio de {número}. Tu meta era {meta}. La cumpliste {n} días.
 > Molestias que anotaste: {lista corta, o "ninguna"}.
-> {Si cuenta:} Tu semana fue un **Lunes que sí**. Llevas {n}.
+> {Si cuenta:} Tu semana cuenta para **{nombre de constancia}**. Llevas {n}.
 >
 > *Imagen: la barra de pasos con la línea de tu meta y los días que la pasaste, sin colores de juicio.*
 
@@ -79,7 +82,7 @@ Si la semana no contó, la última línea no aparece. No se marca ningún hueco.
 Respuestas:
 - **3 o más:** "Muy bien. Esta semana cuidamos que en cada una haya proteína."
 - **2 o 1:** "Gracias por contarlo. Con poca hambre pasa mucho. Esta semana vemos cómo comer suficiente sin forzarte."
-- **Casi nada:** "Gracias por decirlo. Comer muy poco merece cuidado. Tu coach te escribe hoy. ¿Has sentido mareo o debilidad?" (Sí → `06` §4 "poco apetito", médico; con confusión o alteración de la vista o al caminar → `06` §3, urgencias. No → nutrióloga, `06` §4.)
+- **Casi nada:** "Gracias por decirlo. Comer muy poco merece cuidado. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]. ¿Has sentido mareo o debilidad?" (Sí → `06` §4 "poco apetito", médico; con confusión o alteración de la vista o al caminar → `06` §3, urgencias. No → nutrióloga, `06` §4.)
 
 La respuesta de proteína es el **punto de partida** de la escalera de proteína si no hay otro dato (R-PRO-1 de `04` §4.4; si no, se usa la pregunta I1 del tamizaje).
 
@@ -106,7 +109,7 @@ Respuestas: "Sí" o "Un poco" → "Qué bueno. Lo anotamos en tu lista **Me cae 
 
 La prueba se diseñó en `semana-02.md` (sección final) y el coach la empezó a cerrar en la semana festiva. **Aquí queda el registro formal.** El ritual solo pregunta los casos que el coach todavía no cerró. El texto de los casos y el criterio no cambian.
 
-> Antes de seguir, ¿me ayudas con {n} pregunta(s) cortas de la semana pasada? Contéstalas con tus palabras, por escrito o en audio. No es examen: es para estar seguros de que te llevas lo más importante.
+> Antes de seguir, ¿nos ayudas con {n} pregunta(s) cortas de la semana pasada? Contéstalas con tus palabras, por escrito o en audio. No es examen: es para estar seguros de que te llevas lo más importante.
 
 | Caso | Pregunta (literal de S02) | Aprobado | ¿Obligatorio? |
 |---|---|---|---|
@@ -120,7 +123,7 @@ La prueba se diseñó en `semana-02.md` (sección final) y el coach la empezó a
 
 **Retro en pantalla (igual para todos los casos):**
 - Si la respuesta cumple: "Así es. Eso ya quedó."
-- Si no cumple: "Gracias por contestar. Tu coach te escribe hoy para repasarlo juntos." (Nunca "incorrecto". Tarea al coach.)
+- Si no cumple: "Gracias por contestar. Lo repasamos juntos. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nunca "incorrecto". Tarea al coach.)
 
 **Qué hace el coach (D7 del mapa; nota de coach de `semana-02.md`):**
 1. **Si (a), (b) o (d) no quedó:** G-09 de `05` §4.3 **esta misma semana** (agradecer → lo que sí está bien → pedir permiso → corregir en una idea → teach-back → afirmar). Si la persona no contestó en la semana festiva, el coach la cierra en una **llamada corta** (5–10 min) antes del jueves 7-ene.
@@ -317,10 +320,10 @@ Preguntas fijas de esta semana (`05` §2.2): "¿Cuántas veces comiste ayer? ¿H
 
 Respuestas:
 - **3 o más:** "Muy bien. Esta semana cuidamos que cada una lleve proteína."
-- **2 o 1:** "Gracias por contarlo. Hoy te propongo una alarma para la comida que más se te pasa."
-- **Casi nada:** "Gracias por decírmelo. Esto merece cuidado y no lo tienes que resolver {sola|solo}. Tu coach te escribe hoy y lo vemos con la nutrióloga." (Nivel 1–2; `06` §4.)
-- **Miedo a subir:** pantalla aparte: "Gracias por confiarlo. Mucha gente lo siente y tiene ayuda. Hoy alguien del equipo te escribe." + AYUDA-E. (Nivel 2; `06` §6.1 Restricción por miedo.)
-- **Mareo o debilidad:** "Gracias por avisar. Tu coach te escribe hoy. Si te desmayas, estás confundida o confundido, o se te altera la vista: urgencias." (`06` §3–§4.)
+- **2 o 1:** "Gracias por contarlo. Te proponemos una alarma para la comida que más se te pasa."
+- **Casi nada:** "Gracias por decírnoslo. Esto merece cuidado y no lo tienes que resolver {sola|solo}. Lo vemos con la nutrióloga. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1–2; `06` §4.)
+- **Miedo a subir:** pantalla aparte: "Gracias por confiarlo. Mucha gente lo siente y tiene ayuda. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (Nivel 2; `06` §6.1 Restricción por miedo.)
+- **Mareo o debilidad:** "Gracias por avisar. Si te desmayas, estás {confundida|confundido}, se te altera la vista o tienes dolor u opresión en el pecho: urgencias o 911. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §3–§4.)
 
 **Quiz que no castiga**
 
@@ -352,7 +355,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`) + AYUDA-E versión corta (por el miedo a comer).
 
 **Nivel 3 · A fondo**
-Con estos medicamentos las personas comen bastante menos: en revisiones de estudios, entre 16 % y 39 % menos energía [NU08 · opinión] [NU18 · asociación], y en ensayos con semaglutida bajaron el apetito y lo que se comía en una comida libre [NU09 · ensayo] [NU10 · ensayo]. Los consensos de nutrición para GLP-1 dicen que el reto principal es comer suficiente y de calidad, con proteína en cada comida, y sugieren comer por horario con recordatorios cuando el apetito es muy bajo [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]. En una cohorte grande de personas con diabetes tipo 2 que usaban estos medicamentos, el 12.7 % tuvo alguna deficiencia de nutrientes diagnosticada a los 6 meses [NU23 · asociación]; las revisiones describen riesgo de deficiencias y de pérdida de músculo cuando se come muy poco [NU22 · asociación]. La idea de que pasar muchas horas sin comer termina en antojo fuerte viene de la práctica clínica [H8 · opinión]. Cuántas horas se puede pasar sin comer y cuántas colaciones lleva cada persona lo decide la nutrióloga (pregunta abierta en `preguntas-y-decisiones.md`).
+Con estos medicamentos las personas comen bastante menos: en revisiones de estudios, entre 16 % y 39 % menos energía [NU08 · opinión] [NU18 · asociación], y en ensayos con semaglutida bajaron el apetito y lo que se comía en una comida libre [NU09 · ensayo] [NU10 · ensayo]. Los consensos de nutrición para GLP-1 dicen que el reto principal es comer suficiente y de calidad, con proteína en cada comida, y sugieren comer por horario con recordatorios cuando el apetito es muy bajo [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]. En una cohorte grande de personas con diabetes tipo 2 que usaban estos medicamentos, el 12.7 % tuvo alguna deficiencia de nutrientes diagnosticada a los 6 meses [NU23 · asociación]; las revisiones describen riesgo de deficiencias y de pérdida de músculo cuando se come muy poco [NU22 · asociación]. La idea de que pasar muchas horas sin comer termina en antojo fuerte viene de la práctica clínica (opinión, s/d de estudio). Cuántas horas se puede pasar sin comer y cuántas colaciones lleva cada persona lo decide la nutrióloga (pregunta abierta en `preguntas-y-decisiones.md`).
 
 **Variantes por entrada**
 - `VAR-PI`: T1: "Cuando empieces tu medicamento, es normal tener menos hambre…". T8: "Hoy, ¿cómo comes en un día normal?" y se agrega: "Es más fácil empezar con la proteína ya, antes de que baje el hambre."
@@ -364,7 +367,7 @@ Con estos medicamentos las personas comen bastante menos: en revisiones de estud
   >
   > *Imagen: un reloj con tres comidas marcadas.*
   >
-  > **T2-LD · La proteína te deja satisfecha o satisfecho**
+  > **T2-LD · La proteína te deja {satisfecha|satisfecho}**
   > La proteína llena por más tiempo y cuida tu músculo. Por eso va primero, también ahora.
   >
   > *Imagen: un plato con huevo con salsa y frijoles.*
@@ -385,7 +388,7 @@ Con estos medicamentos las personas comen bastante menos: en revisiones de estud
 - Se come 16–39 % menos: [NU08 · opinión] [NU18 · asociación]; ensayos de apetito e ingesta: [NU09 · ensayo] [NU10 · ensayo]. La cifra no se muestra a la persona.
 - "Lo primero que se queda corto es la proteína": `06` I1 y [NU02 · opinión (consenso)]; comer muy poco y deficiencias: [NU23 · asociación] [NU22 · asociación].
 - Músculo y pérdida de peso; proteína y ejercicio lo cuidan: [NU41 · ensayo] [EJ23 · ensayo]; `07` A1–A3.
-- Antojo nocturno tras muchas horas sin comer: [H8 · opinión] (técnica de Macklin, sin su texto).
+- Antojo nocturno tras muchas horas sin comer: [H8 · opinión] (herramienta de Macklin; solo aquí, no en tarjetas ni en el nivel 3).
 - "Come a tus horas" y alarma: [NU01 · opinión (consenso)]. **No** se usa la "regla de las 4 horas" de `07` F.5 en la tarjeta: sigue abierta con la nutrióloga (`preguntas-y-decisiones.md`, "Comer sin hambre").
 - Señales de comer muy poco y su ruta: `06` §4 y `07` F.1, F.9.
 
@@ -411,7 +414,7 @@ Con estos medicamentos las personas comen bastante menos: en revisiones de estud
 **Nivel 2 · La lección**
 
 **T1 · Por qué la proteína va primero**
-> La proteína cuida tu músculo mientras bajas de peso y te deja satisfecha o satisfecho por más tiempo.
+> La proteína cuida tu músculo mientras bajas de peso y te deja {satisfecha|satisfecho} por más tiempo.
 > Si te llenas a la mitad del plato, que lo primero que comiste haya sido la proteína.
 >
 > *Imagen: un plato con una flecha que empieza en el huevo.*
@@ -585,7 +588,7 @@ Los consensos de nutrición para personas con GLP-1 ponen la proteína como prio
 >
 > *Imagen: ninguna; botones y caja de texto.*
 
-Respuesta: "Listo. Guárdala para la comida del domingo." Si escribe que en casa la presionan mucho o la regañan por lo que come: "Gracias por contarlo. Tu coach te escribe para pensarlo juntos." (G-28 de `05` §4.10; si hay maltrato o control de lo que come → `06` §6.1 Violencia, nivel 2.)
+Respuesta: "Listo. Guárdala para la comida del domingo." Si escribe que en casa la presionan mucho o la regañan por lo que come: "Gracias por contarlo. Lo pensamos juntos. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (G-28 de `05` §4.10; si hay maltrato o control de lo que come → `06` §6.1 Violencia, nivel 2.)
 
 **Quiz que no castiga**
 
@@ -697,7 +700,7 @@ Estos medicamentos hacen más lento el vaciamiento del estómago, sobre todo al 
 
 **T6 · Cuando ya no es de agua**
 > Si vomitas o tienes diarrea y no retienes ni el agua, orinas poco u oscuro o te mareas: **habla hoy con tu médico.**
-> Si estás confundida o confundido, o te desmayas: **urgencias.**
+> Si estás {confundida|confundido}, te desmayas, o tienes dolor u opresión en el pecho o falta de aire: **911 o urgencias.**
 >
 > *Imagen: un vaso volteado y un teléfono.*
 
@@ -751,7 +754,7 @@ Un consenso de nutrición para GLP-1 recomienda más de 2 litros de líquidos al
 **Variantes por entrada**
 - `VAR-PI`: T1: "Cuando empieces, vas a comer menos y vas a recibir menos agua de la comida…". El resto igual.
 - `VAR-YT`: igual.
-- `VAR-LD`: T1 se cambia por: "El agua te ayuda a sentirte bien y es fácil olvidarla. Entre comidas, también ayuda a sentirte satisfecha o satisfecho." El resto igual.
+- `VAR-LD`: T1 se cambia por: "El agua te ayuda a sentirte bien y es fácil olvidarla. Entre comidas, también ayuda a sentirte {satisfecha|satisfecho}." El resto igual.
 - **Corazón o riñón** (tamizaje E2 o E4): T3 muestra solo la segunda frase; T8 no propone subir vasos; el coach prepara la pregunta "¿cuánto líquido me conviene?" para su consulta.
 
 **Rutas**
@@ -877,7 +880,7 @@ Los consensos para personas con GLP-1 recomiendan identificar qué alimentos y f
 **Variantes por entrada**
 - `VAR-PI`: T1: "Todavía no empiezas tu medicamento, pero ya puedes ver qué te cae bien." T5 se llena con lo que la persona ya sabe de sí.
 - `VAR-YT`: igual; si ya tenía una lista propia, se pasa a estas dos.
-- `VAR-LD`: T1 agrega: "Aunque ya no uses el medicamento, te sirve para conocer lo que te sienta bien y lo que te deja satisfecha o satisfecho."
+- `VAR-LD`: T1 agrega: "Aunque ya no uses el medicamento, te sirve para conocer lo que te sienta bien y lo que te deja {satisfecha|satisfecho}."
 
 **Rutas**
 
@@ -907,9 +910,9 @@ Los consensos para personas con GLP-1 recomiendan identificar qué alimentos y f
 > *Imagen: una rebanada de rosca en un plato chico junto a un vaso de leche.*
 
 **T-S03-B · Se acabaron las fiestas: volver sin castigo**
-> Si en las fiestas comiste distinto, no hay nada que pagar ni que compensar.
-> No hace falta "empezar el lunes": hoy, tu siguiente comida con proteína ya es volver.
-> Si te descubres pensando "ya lo eché a perder", pregúntate: ¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?
+> Si en las fiestas comiste distinto, no hay nada que pagar ni compensar.
+> No hace falta "empezar el lunes": tu siguiente comida con proteína ya es volver.
+> Si piensas "ya lo eché a perder", pregúntate: ¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?
 >
 > *Imagen: un calendario de enero con un día cualquiera marcado con una palomita.*
 

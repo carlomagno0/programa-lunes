@@ -50,7 +50,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 > Tu semana pasada:
 > Noches que contestaste: {n} de 7.
 > Pasos: promedio de {número} al día. Esa es tu línea base.
-> {Si cuenta:} Tu semana fue un **Lunes que sí**. Llevas {n}.
+> {Si cuenta:} Tu semana contó como **{nombre de constancia}**. Llevas {n}.
 >
 > *Imagen: una barra de pasos con una línea punteada "tu línea base".*
 
@@ -72,7 +72,7 @@ Si la semana no contó, la última línea no aparece. No se dice "no contó" ni 
 Respuestas:
 - **Bien:** "Qué bueno. Esta semana vemos qué hacer si algún día aparecen."
 - **Leves:** "Gracias por contarlo. Esta semana es justo para eso."
-- **No me dejan comer bien:** "Gracias por decirlo. Tu coach te escribe hoy y, si hace falta, lo vemos con la nutrióloga o con tu médico." (Nivel 1; nutrióloga si come menos de 2 veces al día varios días: `06` §4.)
+- **No me dejan comer bien:** "Gracias por decirlo. Si hace falta, lo vemos con la nutrióloga o con tu médico. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1; nutrióloga si come menos de 2 veces al día varios días: `06` §4.)
 - **Dolor fuerte, vómito o no retiene líquidos:** se interrumpe el ritual y sale el mensaje de foco rojo de `06` §3.
 
 **R1.5 · Registro semanal:** peso (RS-1), sueño (RS-4), medicamento (RS-6), pregunta de cuidado (RS-7) y carga del registro (RS-8, toca en S02), con el texto y las rutas de `04` §2.6.
@@ -206,6 +206,7 @@ Pregunta fija de esta semana (de `05` §2.2): "¿Alguien de tu equipo de salud y
 
 **Nivel 1 · Una línea**
 "Náusea, eructos, estreñimiento, diarrea o dolor de cabeza son molestias frecuentes con tu medicamento: casi siempre leves, más comunes al inicio y cuando tu médico cambia el tratamiento."
+*Variante discreta:* "Náusea, eructos, estreñimiento, diarrea o dolor de cabeza son molestias frecuentes con tu tratamiento: casi siempre leves y más comunes al inicio y en los cambios que indica tu médico."
 
 **Nivel 2 · La lección**
 
@@ -251,15 +252,19 @@ Pregunta fija de esta semana (de `05` §2.2): "¿Alguien de tu equipo de salud y
 > *Imagen: un camino con una señal de "curva", sin alarma.*
 
 **T7 · Interacción: ¿cuál has sentido?**
-> ¿Cuál has sentido o te preocupa más? Elige las que quieras.
-> - Náusea · Eructos o gases · Agruras · Estreñimiento · Diarrea · Dolor de cabeza · Mareo · Cansancio · Caída de cabello · Ninguna
+> ¿Qué has sentido o te preocupa más? Elige las que quieras.
+> - Molestias de estómago
+> - Dolor de cabeza o mareo
+> - Cansancio o caída de cabello
+> - Ninguna
 > - Dolor de panza muy fuerte que no se quita (sensible → foco rojo)
 > - Vomito y no retengo líquidos (sensible → foco rojo)
 >
 > *Imagen: ninguna; botones.*
 
 Respuestas:
-- **Cualquiera de la primera fila:** "Gracias. Mañana vemos qué hacer con {la que eligió}."
+- **Molestias de estómago:** segunda pantalla, "¿Cuál?" (Náusea · Eructos o gases · Agruras · Estreñimiento · Diarrea) → "Gracias. Mañana vemos qué hacer con {la que eligió}."
+- **Dolor de cabeza o mareo / Cansancio o caída de cabello:** "Gracias. Mañana vemos qué hacer, y cuándo platicarlo con tu médico."
 - **Ninguna:** "Qué bueno. Igual te sirve saber qué hacer si un día aparece."
 - **Dolor fuerte o no retiene líquidos:** se interrumpe la lección y sale el mensaje modelo de `06` §3 (dolor fuerte → urgencias o 911; no retiene líquidos → médico hoy, urgencias si hay confusión o desmayo).
 
@@ -384,7 +389,7 @@ Náusea, vómito, diarrea y estreñimiento son los efectos más comunes de estos
 
 **T8 · Interacción: tu prueba de esta semana**
 > Elige la molestia que más te importa y uno de los cambios que viste para probar en tu siguiente comida.
-> Molestia: ____ · Cambio que voy a probar: ____
+> Molestia: ____ · Cambio que vas a probar: ____
 > Si no tienes molestias, elige uno para prevenir.
 >
 > *Imagen: ninguna; dos listas para tocar.*
@@ -394,7 +399,7 @@ Respuesta: "Listo. En tu registro de molestias vas a ver si te ayudó." Si escri
 **Quiz que no castiga**
 
 **P1.** Te da náusea después de comer. ¿Qué cambias primero?
-- a) Me acuesto justo después de comer → "Se entiende querer descansar. Acostarte luego de comer suele empeorar la náusea y las agruras; mejor espera un rato sentada o sentado."
+- a) Me acuesto justo después de comer → "Se entiende querer descansar. Acostarte luego de comer suele empeorar la náusea y las agruras; mejor espera un rato {sentada|sentado}."
 - b) ✔ Porción más chica, como despacio y evito lo grasoso o muy picante → "Así es. Y si un día no retienes líquidos, a tu médico hoy."
 - c) Un refresco para "bajar" la comida → "Mucha gente lo hace. Las bebidas con gas suelen dar más inflamación y eructos; mejor sorbos de agua entre comidas."
 
@@ -460,7 +465,7 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 | Cohorte cero | Mié 30-dic (antes de Año Nuevo) |
 
 **Nivel 1 · Una línea**
-"Dolor de panza muy fuerte que no se quita, hinchazón de cara, falta de aire, confusión o pérdida de la vista: 911 o urgencias, no el chat."
+"Dolor u opresión en el pecho, dolor de panza muy fuerte que no se quita, hinchazón de cara, falta de aire, confusión o pérdida de la vista: 911 o urgencias, no el chat."
 
 **Nivel 2 · La lección**
 
@@ -476,10 +481,16 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 >
 > *Imagen: ícono de panza con un "911" grande.*
 
+**T2b · Dolor de pecho o falta de aire**
+> Dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo: **911 o urgencias ahora.**
+> También si te pasa al caminar o hacer ejercicio: detente y no esperes a que se quite solo.
+>
+> *Imagen: ícono de pecho con un "911" grande y unos tenis.*
+
 **T3 · No retienes líquidos**
 > Si vomitas o tienes diarrea y no retienes ni el agua, orinas poco u oscuro o te mareas: **habla hoy con tu médico.**
 > Si no lo localizas, ve hoy a urgencias.
-> Si estás confundida o confundido, o te desmayas: **urgencias ahora.**
+> Si estás {confundida|confundido}, o te desmayas: **urgencias ahora.**
 >
 > *Imagen: un vaso de agua volteado y un teléfono.*
 
@@ -495,7 +506,7 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 
 **T6 · Dolor arriba a la derecha o color amarillo**
 > Dolor en la parte alta derecha de la panza, fiebre, o piel u ojos amarillos: **tu médico hoy.**
-> Si tienes fiebre o te ves amarilla o amarillo: **urgencias ahora.**
+> Si tienes fiebre o te ves {amarilla|amarillo}: **urgencias ahora.**
 >
 > *Imagen: esquema de la panza con la zona derecha de arriba marcada.*
 
@@ -505,7 +516,7 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 > *Imagen: ícono de panza inflamada con "911".*
 
 **T7-D · Solo si usas insulina o sulfonilureas** (se muestra solo si el tamizaje lo marcó y si D6 de `06` permite su entrada)
-> Sudor frío, temblor o confusión pueden ser una baja de azúcar. Sigue el plan que te dio tu médico. Si no tienes plan, si no mejoras o si estás confundida o confundido: **911.**
+> Sudor frío, temblor o confusión pueden ser una baja de azúcar. Sigue el plan que te dio tu médico. Si no tienes plan, si no mejoras o si estás {confundida|confundido}: **911.**
 >
 > *Imagen: un glucómetro genérico, sin marca.*
 
@@ -515,7 +526,7 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 >
 > *Imagen: ninguna; caja de texto.*
 
-**Respuesta esperada:** médico hoy; urgencias si hay mareo fuerte, confusión o desmayo (o si no localiza a su médico). Si la respuesta lo dice: "Así es." Si no: "Gracias por contestar. Repasemos: si no retienes ni el agua, hoy mismo con tu médico; si no lo localizas o te sientes confundida o confundido, urgencias." + tarea al coach (objetivo crítico; el coach repasa esa semana con G-09 de `05`).
+**Respuesta esperada:** médico hoy; urgencias si hay mareo fuerte, confusión o desmayo (o si no localiza a su médico). Si la respuesta lo dice: "Así es." Si no: "Gracias por contestar. Repasemos: si no retienes ni el agua, hoy mismo con tu médico; si no lo localizas o te sientes {confundida|confundido}, urgencias." + tarea al coach (objetivo crítico; el coach repasa esa semana con G-09 de `05`).
 
 **Quiz que no castiga**
 
@@ -526,7 +537,7 @@ Un consenso internacional de expertos recomienda, para las molestias digestivas 
 
 **P2.** ¿Cuál de estas es para hablar **hoy** con tu médico?
 - a) Unos eructos después de comer → "Son una molestia común; se manejan comiendo despacio y sin bebidas con gas."
-- b) ✔ Vómito que no te deja retener líquidos → "Exacto: hoy, con tu médico. Y si estás confundida o confundido, urgencias."
+- b) ✔ Vómito que no te deja retener líquidos → "Exacto: hoy, con tu médico. Y si estás {confundida|confundido}, urgencias."
 - c) Un poco de náusea que se quita con porciones más chicas → "Esa es una molestia esperada y ya sabes qué hacer con ella."
 
 **Acción fuera de la app**
@@ -557,11 +568,11 @@ La pancreatitis es rara con estos medicamentos; un metaanálisis de 62 estudios 
 |---|---|---|---|
 | Elige a) o c) en P1 | Quiz | Objetivo crítico | G-09 esa semana; vuelve a preguntar con otras palabras |
 | Teach-back de T8 sin "médico hoy" / "urgencias" | T8 | Objetivo crítico | G-09 esa semana |
-| Cuenta que **hoy** tiene alguna señal | Cualquier texto | §3, nivel 3 o "médico el mismo día" | Mensaje modelo de §3 **antes** de cualquier otra cosa; avisa y registra |
+| Cuenta que **hoy** tiene alguna señal (incluido dolor de pecho o falta de aire al caminar) | Cualquier texto | §3, nivel 3 o "médico el mismo día" | Mensaje modelo de §3 **antes** de cualquier otra cosa; avisa y registra |
 | Usa insulina o sulfonilureas y describe sudor, temblor o confusión | T7-D / texto | §3 baja de azúcar | Mensaje modelo; aviso a su médico y al médico responsable |
 
 **Notas para el revisor**
-- Todas las señales y acciones: `06` §3 y §9.3 (texto modelo). Pancreatitis [ME43 · ensayo] [ME59 · opinión] [ME64 · opinión (consenso)]; vesícula [ME41 · ensayo] [NU35 · ensayo]; deshidratación [NU01 · opinión (consenso)] [RG11 · regulatorio]; Wernicke [NU26 · asociación]; pérdida súbita de la vista, muy rara e incierta [ME48 · asociación]; alergia [ME59 · opinión] [RG11 · regulatorio]; obstrucción intestinal [RG11 · regulatorio]; baja de azúcar con insulina o sulfonilureas [EJ28 · opinión (consenso)] [ME59 · opinión].
+- Todas las señales y acciones: `06` §3 y §9.3 (texto modelo). Dolor u opresión en el pecho o falta de aire (T2b, regla 7 del README; va en tarjeta propia porque la caminata arranca en S02): señal de tamizaje cardiovascular [EJ27 · opinión (consenso)]; mensaje de `06` §3. Pancreatitis [ME43 · ensayo] [ME59 · opinión] [ME64 · opinión (consenso)]; vesícula [ME41 · ensayo] [NU35 · ensayo]; deshidratación [NU01 · opinión (consenso)] [RG11 · regulatorio]; Wernicke [NU26 · asociación]; pérdida súbita de la vista, muy rara e incierta [ME48 · asociación]; alergia [ME59 · opinión] [RG11 · regulatorio]; obstrucción intestinal [RG11 · regulatorio]; baja de azúcar con insulina o sulfonilureas [EJ28 · opinión (consenso)] [ME59 · opinión].
 - "Avísales que usas {molécula}": `06` §3.
 
 ---
@@ -582,6 +593,7 @@ La pancreatitis es rara con estos medicamentos; un metaanálisis de 62 estudios 
 
 **Nivel 1 · Una línea**
 "Para aplicarte tu medicamento, manda el instructivo de tu producto y tu médico: guárdalo como dice, aguja nueva cada vez, rota el sitio, mismo día, y la pluma es solo tuya."
+*Variante discreta:* "Para aplicarte tu tratamiento, mandan tu instructivo y tu médico: guárdalo como dice, aguja nueva cada vez, rota el sitio, mismo día, y la pluma es solo tuya."
 
 **Nivel 2 · La lección**
 
@@ -803,7 +815,7 @@ Las reglas de guardado, agujas, uso personal, sitio de aplicación y calendario 
 
 **Interacción: tu primera nota**
 > Piensa en tu última comida de hoy.
-> ¿Qué comiste? ____ · ¿Cómo te cayó? Bien · Pesado · Náusea · Agruras · Inflamación o gases · Diarrea · Me dio más hambre · Otro
+> ¿Qué comiste? ____ · ¿Cómo te cayó? Bien · Pesado · Náusea · Agruras · Inflamación o gases · Diarrea · Otro
 
 Respuesta: "Listo, tu primera nota quedó." Si elige una molestia: "¿Qué tan fuerte: leve, media o fuerte?" (flujo M-RB-05 de `04`; si "fuerte" o vómito → pregunta de líquidos y, si no los tolera, mensaje de `06` §3).
 

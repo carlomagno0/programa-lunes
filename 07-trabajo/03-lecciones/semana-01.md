@@ -31,15 +31,16 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | ID | S01-R |
 | Título | Tu lunes |
 | Verbos | Hacer · Volver |
-| Objetivos | PRO-1 (primer pesaje del ritual), EJE-3 (línea base), TRA-1 (plan SOS, renglones 1 y 3), TRA-2; repaso de MED-3 |
+| Objetivos | PRO-1 (primer pesaje del ritual), EJE-3 (línea base), TRA-1 (Mi plan de regreso, renglones 1 y 3), TRA-2; repaso de MED-3 |
 | Duración | ~12 min (el primero es un poco más largo) |
-| Revisa | Psicóloga (ánimo, plan SOS, tono) · médico (repaso de MED-3) |
+| Revisa | Psicóloga (ánimo, Mi plan de regreso, tono) · médico (repaso de MED-3) |
 | Estado | Pendiente de revisión profesional |
-| Pieza del programa | El ritual "Tu lunes", el registro semanal (`04` §2.6), las dos preguntas de la noche y el plan SOS (renglones 1 y 3) |
+| Pieza del programa | El ritual "Tu lunes", el registro semanal (`04` §2.6), las dos preguntas de la noche y Mi plan de regreso (renglones 1 y 3) |
 | Cohorte cero | Lun 21-dic, a la hora elegida en S00-C4 |
 
 **Nivel 1 · Una línea (mensaje que abre el ritual)**
 "Buenos días, {nombre}: hoy es tu primer lunes en Lunes; son 10 minutos para ver cómo te fue, elegir tu plan y saludar a {nombre del coach}."
+*Variante discreta:* "Buenos días, {nombre}: hoy es tu primer ritual del lunes; son 10 minutos para ver cómo te fue, elegir tu plan y saludar a {nombre del coach}."
 
 ### Paso 0 · Cómo funciona Tu lunes (solo en S01)
 
@@ -86,7 +87,7 @@ Si responde "nada": "Gracias por la honestidad. Que hoy estés aquí ya es algo.
 > - Sí (sensible → ruta)
 > - Prefiero platicarlo (sensible → ruta)
 
-Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contármelo. No estás {sola|solo} con esto. Hoy mismo alguien del equipo te escribe." + AYUDA-E versión corta.
+Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contárnoslo. No estás {sola|solo} con esto. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."
 
 **R1.4b · Tu medicamento esta semana (cada semana; RS-6 de `04`)**
 > Esta semana, ¿te aplicaste o tomaste tu medicamento según el plan de tu médico?
@@ -123,7 +124,7 @@ Si en S00-C4 eligió "pesarme me pone mal" o la psicóloga indicó otro esquema:
 
 **Criterio de aprobado:** dice **urgencias o 911**. "Con mi médico" cuenta solo si agrega "y si no lo localizo, a urgencias". No aprueba: escribirle primero al coach, esperar, tomar algo y ver cómo amanece.
 **Retro si aprueba:** "Así es: primero urgencias. Después nos cuentas."
-**Retro si no aprueba:** "Gracias por contestar. Repasemos, porque es la regla más importante: con un dolor así, primero 911 o urgencias, y después nos cuentas. Tu coach te escribe hoy para platicarlo." (Tarea al coach: repasar S00-C3 **esa misma semana** y volver a preguntar.)
+**Retro si no aprueba:** "Gracias por contestar. Repasemos, porque es la regla más importante: con un dolor así, primero 911 o urgencias, y después nos cuentas. Tu coach te va a escribir esta semana para repasarlo." (Tarea al coach: repasar S00-C3 **esa misma semana** y volver a preguntar.)
 
 ### COM-B · Si la acción de la semana pasada no salió
 
@@ -155,7 +156,7 @@ Regla: se anota la barrera para que el coach vea el patrón (motor de hábitos, 
 
 **R3.2 · Las dos preguntas de la noche (texto de `04` §2.3, RB-6 y RB-7)**
 > 1. Hoy, ¿hiciste algo por tu para qué? (Sí · Un poquito · Hoy no)
-> 2. ¿Cómo te trataste hoy? (Con paciencia · Normal · Muy duro conmigo)
+> 2. ¿Cómo te trataste hoy? (Con paciencia · Normal · {Muy dura|Muy duro} conmigo)
 > Tu para qué es lo que quieres para tu vida con este tratamiento. El viernes lo escribes con calma.
 >
 > *Imagen: un celular en el buró con dos filas de botones.*
@@ -166,19 +167,19 @@ Los mensajes de la noche, sus cierres y sus rutas son los de `04` §2.4 (M-RB-07
 > ¿Qué tamaño le queda a tu semana?
 > - Completa: preguntas cada noche + mirar pasos cada día
 > - Chica: preguntas 3 noches + pasos cuando me acuerde
-> **La chica cuenta igual.** Si haces tu acción al menos 3 días, en el tamaño que sea, tu semana es un **"Lunes que sí"**.
+> **La chica cuenta igual.** Si haces tu acción al menos 3 días, en el tamaño que sea, tu semana cuenta como **{nombre de constancia}**.
 >
 > *Imagen: dos tazas, una grande y una chica, las dos con la misma palomita.*
 
-Nota: "Lunes que sí" es el nombre propuesto en `04` §5.2 (decisión MH1). El contador solo sube; nada se reinicia ni se marca un hueco.
+Nota: {nombre de constancia} es variable; el nombre propuesto es "Lunes que sí" (`04` §5.2, decisión MH1). Internamente: "semanas con tu acción". El contador solo sube; nada se reinicia ni se marca un hueco.
 
-### Paso 3b · Tu plan SOS (renglones 1 y 3; se completa en S04, S08 y S12)
+### Paso 3b · Mi plan de regreso (renglones 1 y 3; se completa en S04, S08 y S12)
 
 La plantilla completa de 7 renglones está en `04` §6.2; aquí solo se llenan los dos de S01 (`04` §6.3).
 
 **R3b.1 · Para qué sirve**
 > Todos nos alejamos a veces de lo que nos hace bien. Un tropiezo no borra lo que llevas.
-> Lo que ayuda es notar pronto la señal. Hoy empiezas tu plan SOS con dos renglones. Toma un minuto.
+> Lo que ayuda es notar pronto la señal. Hoy empiezas **Mi plan de regreso** con dos renglones. Toma un minuto.
 >
 > *Imagen: una tarjeta con 7 renglones; solo el 1 y el 3 resaltados.*
 
@@ -198,12 +199,12 @@ La plantilla completa de 7 renglones está en `04` §6.2; aquí solo se llenan l
 
 **R3b.4 · Lo que acordamos**
 > Si dejas de contestar 3 días, tu coach te escribe. No es para regañarte: es para saber cómo estás.
-> Cuando quieras, escribe **SOS** y te llega tu plan.
+> Cuando quieras, escribe **REGRESO** y te llega tu plan.
 > Tu plan, por ahora: "Mi señal: ____. Le aviso a: ____."
 >
 > *Imagen: la tarjeta con los dos renglones llenos con las palabras de la persona.*
 
-Si elige "Me encierro y no quiero hablar con nadie": "Gracias por decirlo. Eso merece cuidado. Tu coach te escribe hoy para saber cómo estás." (Ruta nivel 1; sube a 2 si viene con ánimo bajo o desesperanza.) El acuerdo "si dejo de contestar 3 días, mi coach me escribe" es la regla RE-1 de `04` §5.5.
+Si elige "Me encierro y no quiero hablar con nadie": "Gracias por decirlo. Eso merece cuidado. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Ruta nivel 1; sube a 2 si viene con ánimo bajo o desesperanza.) El acuerdo "si dejo de contestar 3 días, mi coach me escribe" es la regla RE-1 de `04` §5.5.
 
 ### Paso 4 · Tu frase si-entonces
 
@@ -227,11 +228,11 @@ Si elige "Me encierro y no quiero hablar con nadie": "Gracias por decirlo. Eso m
 
 Reglas para que el sistema o el coach la revisen (sin corregir con dureza):
 - El "si" debe ser algo que pasa solo, todos los días (no "si me acuerdo", no "si tengo ganas"). Si escribe eso: "Buena idea. ¿Qué haces todos los días justo antes? Pongamos eso en el 'si'."
-- El "entonces" debe ser pequeño y concreto (no "voy a cambiar mi vida"). Si es muy grande: "Me encanta la intención. ¿Cuál sería el primer pasito de eso?"
+- El "entonces" debe ser pequeño y concreto (no "voy a cambiar mi vida"). Si es muy grande: "Qué buena intención. ¿Cuál sería el primer pasito de eso?"
 
 ### Paso 5 · Check-in con tu coach
 
-El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, prueba de dominio, barrera COM-B, tamaño elegido, plan SOS y frase si-entonces. El coach responde por WhatsApp, con su nombre, en el tiempo de `05` §1.7. **Usa las plantillas de `05` §4.2** (G-04 salió bien · G-05 a medias · G-06 no salió, con COM-B · G-07 segunda semana) y, para la prueba de dominio, `05` §4.3 (G-08 y G-09). Estructura: reflejo o afirmación concreta + una pregunta o un ajuste; máximo 5 líneas; preguntar antes de informar; sin juicio.
+El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, prueba de dominio, barrera COM-B, tamaño elegido, Mi plan de regreso y frase si-entonces. El coach responde por WhatsApp, con su nombre, en el tiempo de `05` §1.7. **Usa las plantillas de `05` §4.2** (G-04 salió bien · G-05 a medias · G-06 no salió, con COM-B · G-07 segunda semana) y, para la prueba de dominio, `05` §4.3 (G-08 y G-09). Estructura: reflejo o afirmación concreta + una pregunta o un ajuste; máximo 5 líneas; preguntar antes de informar; sin juicio.
 
 **Versión de S01 (primer ritual), ejemplo armado con G-04/G-05:**
 
@@ -261,7 +262,7 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 | "Me sentí mal" en COM-B con síntomas | R-COMB | §3 si es foco rojo; §4 si es esperado | Mensaje modelo de §3 si aplica; si no, plantilla "Mi pregunta para mi consulta" |
 | "Me encierro y no quiero hablar con nadie" | R3b.2 | §6.1, nivel 1 | Escribe ese día; explora ánimo |
 | RS-6 "No pude" o "Decidí dejarlo" | R1.4b | `04` §2.6 y `06` §5.2 (costo, abasto, olvido, molestias, dejarlo) | Según la tabla de `04` §2.6; nunca dónde conseguirlo ni dosis |
-| "Muy duro conmigo" 3 o más noches | Preguntas de la noche | `04` §2.4 y §9; `06` §6.1 Autoestima, nivel 1 | Lo retoma con G-04/G-05 y pregunta cómo se ha hablado |
+| "{Muy dura|Muy duro} conmigo" 3 o más noches | Preguntas de la noche | `04` §2.4 y §9; `06` §6.1 Autoestima, nivel 1 | Lo retoma con G-04/G-05 y pregunta cómo se ha hablado |
 | Texto libre con frases de §6.1 (p. ej. "no sirvo para nada") | Cualquier paso | Nivel de la frase | Sigue §6.2; nivel 3 → §7 |
 | Pregunta de dosis en el check-in | Paso 5 | §5.1–5.2 | Guion de 3 pasos |
 
@@ -271,7 +272,7 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 - Frase si-entonces: ayuda sobre todo a **agregar** conductas [CO45 · ensayo] [CO46 · ensayo]; atarla a una señal de rutina: [CO39 · ensayo].
 - Dos preguntas de la noche: texto de `04` §2.3 (RB-6, RB-7), redacción propia que sigue la técnica H11 [H11 · opinión]; la segunda se apoya en autocompasión y estigma interiorizado [CO42 · ensayo] [CO60 · asociación]. Que la recompensa llegue rápido: s/d en el índice (mapa §7.2).
 - "Lunes que sí" (constancia que solo sube; la versión chica cuenta igual): `04` §5.2 (propuesta MH1).
-- Plan SOS, renglones 1 y 3: `04` §6.2–6.3; plan de recaída [CO58 · asociación]; modelo de Marlatt: s/d. Reenganche a los 3 días: RE-1 de `04` §5.5.
+- Mi plan de regreso (plantilla del "plan SOS" de `04`), renglones 1 y 3: `04` §6.2–6.3; plan de recaída [CO58 · asociación]; modelo de Marlatt: s/d. Reenganche a los 3 días: RE-1 de `04` §5.5.
 - Ánimo 0–10 y pregunta de cuidado cada semana: `06` §6.4 (umbrales propuestos, s/d); indicación del revisor (2026-11-24).
 - Procedimiento de pesaje (al despertar, tras ir al baño, antes de desayunar, misma báscula): práctica habitual, s/d en el repo; lo valida el médico y lo fija `08`. Pesaje semanal: [CO48 · ensayo].
 - Estilo del coach: entrevista motivacional como estilo, sobre todo para apego [CO27 · ensayo]; formato preguntar-escuchar-resumir-informar (H9) [H9 · opinión].
@@ -294,6 +295,7 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 
 **Nivel 1 · Una línea**
 "La obesidad es una enfermedad en la que tu cuerpo defiende su peso: no es tu culpa, y hay cosas concretas que sí dependen de ti."
+*Variante discreta:* "Lo que vives es una enfermedad en la que tu cuerpo se defiende: no es tu culpa, y hay cosas concretas que sí dependen de ti."
 
 **Nivel 2 · La lección**
 
@@ -335,12 +337,12 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 > ¿Qué frase sobre tu peso has escuchado más? (Elige o escribe la tuya.)
 > - "Échale ganas"
 > - "Estás así porque comes mucho"
-> - "Con lo bonita/o que serías…"
+> - "Con lo {bonita|bonito} que serías…"
 > - Me lo digo yo (sensible → ruta)
 > - Otra: ____
 > Ahora, ¿qué le contestarías hoy, con lo que acabas de leer?
 >
-> *Imagen: ninguna; caja de texto.* (La opción 3 se muestra con el género del perfil.)
+> *Imagen: ninguna; caja de texto.*
 
 Respuestas:
 - A cualquier frase: "Gracias por compartirlo. Esa frase pesa. Lo que escribiste para contestarle es tuyo: lo guardamos para ti."
@@ -350,7 +352,7 @@ Respuestas:
 > Esta noche te llegan tus dos preguntas:
 > "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?".
 > Haber leído esto ya cuenta como algo.
-> Y si hoy te hablaste con dureza, puedes contestar "Muy duro conmigo". Sin juicio.
+> Y si hoy te hablaste con dureza, puedes contestar "{Muy dura|Muy duro} conmigo". Sin juicio.
 >
 > *Imagen: una luna y un celular en el buró.*
 
@@ -423,6 +425,7 @@ Una comisión internacional de expertos, con participación de pacientes, propus
 
 **Nivel 1 · Una línea**
 "Tu hambre tiene tres partes: el guardián, la costumbre y el volante; tu medicamento baja en parte las dos primeras y tus hábitos le dan un plan a la tercera."
+*Variante discreta:* "Tu hambre tiene tres partes: el guardián, la costumbre y el volante; tu tratamiento baja en parte las dos primeras y tus hábitos le dan un plan a la tercera."
 
 **Nivel 2 · La lección**
 
@@ -483,7 +486,7 @@ Respuestas:
 - **Costumbre:** "Muy común. En unas semanas vamos a hacer el mapa completo de tus momentos."
 - **Volante:** "Tiene sentido. Por eso cada lunes armamos un plan pequeño."
 - **Ninguna:** "Puede ser tu medicamento o tu momento. También es información."
-- **"Siento que como sin poder parar":** "Gracias por decirlo. Eso merece atención de una persona. Hoy te escribe alguien del equipo." + AYUDA-E versión corta. (Ruta nivel 2.)
+- **"Siento que como sin poder parar":** "Gracias por decirlo. Eso merece atención de una persona. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Ruta nivel 2.)
 
 **Quiz que no castiga**
 
@@ -551,11 +554,12 @@ Las hormonas que regulan el apetito siguen alteradas al menos un año después d
 
 **Nivel 1 · Una línea**
 "Tu medicamento baja el hambre y hace que te llenes antes mientras lo usas; no quema grasa, no te enseña a comer y la dosis la decide tu médico."
+*Variante discreta:* "Tu tratamiento baja el hambre y hace que te llenes antes mientras lo usas; no quema grasa, no te enseña a comer y los cambios los decide tu médico."
 
 **Nivel 2 · La lección**
 
 **T1 · Abre con lo tuyo**
-> Antes de explicarte, cuéntame:
+> Antes de explicarte, cuéntanos:
 > ¿Qué has notado desde que usas tu medicamento? O, si aún no empiezas, ¿qué esperas?
 > (Lo de esta tarjeta cambia según tu entrada; ver variantes.)
 >
@@ -644,10 +648,10 @@ Respuestas:
 Los medicamentos de tipo GLP-1 imitan una hormona intestinal que actúa en el cerebro sobre el apetito y vacía el estómago más despacio; la tirzepatida actúa además sobre el receptor de GIP [ME02 · opinión]. En ensayos, la semaglutida bajó el hambre y la cantidad que se come, y vació el estómago más lento [NU09 · ensayo] [NU10 · ensayo]. Con estos medicamentos se come bastante menos, y el riesgo principal pasa a ser comer de menos y perder músculo, no comer de más [NU08 · opinión] [NU01 · opinión (consenso)]. Al suspenderlos, el peso tiende a volver: en un metaanálisis de ensayos con retirada, la mayoría recuperó gran parte de lo perdido [ME36 · ensayo] [CO05 · ensayo].
 
 **Variantes por entrada**
-- `VAR-PI` · T1: "Antes de explicarte, cuéntame: ¿qué te dijo tu médico que va a hacer tu medicamento cuando empieces?" · T3 y T4 empiezan con "Cuando empieces…" · T6: "Mientras lo uses, ayuda…".
+- `VAR-PI` · T1: "Antes de explicarte, cuéntanos: ¿qué te dijo tu médico que va a hacer tu medicamento cuando empieces?" · T3 y T4 empiezan con "Cuando empieces…" · T6: "Mientras lo uses, ayuda…".
 - `VAR-YT` · T1 como está.
 - `VAR-LD` (depende de D5) · **la lección se cambia por "Qué pasa cuando el medicamento ya no está"** (adelanta MED-6). Se mantienen T2–T5 en pasado ("Mientras lo usabas…") y se cambian T1, T6 y T7:
-  - **T1-LD:** "Antes de explicarte, cuéntame: ¿cómo ha sido tu hambre desde que lo dejaste o lo pausaste?"
+  - **T1-LD:** "Antes de explicarte, cuéntanos: ¿cómo ha sido tu hambre desde que lo dejaste o lo pausaste?"
   - **T6-LD:** "Al dejarlo, el hambre suele regresar y el peso tiende a volver poco a poco. No es una falla tuya: es cómo funciona la enfermedad. Tus hábitos ahora pesan más, y aquí los vamos a construir."
   - **T7-LD:** "Si quieres reiniciar o cambiar de tratamiento, eso lo decides con tu médico. Lunes no te recomienda ni consigue medicamentos. Sí te ayudamos a preparar tu consulta."
   - **Retro P2-LD:** P2 se cambia por: "Tu hambre regresó. ¿Qué haces?" a) Lo consigo por mi cuenta → "Se entiende la prisa. Sin receta ni médico no es seguro." b) ✔ Lo platico con mi médico y sigo con mis hábitos → "Así es." c) Me aguanto sin comer → "Se entiende. Pero pasar muchas horas sin comer suele terminar en más antojo. Mejor comidas regulares con proteína."
@@ -687,6 +691,7 @@ Los medicamentos de tipo GLP-1 imitan una hormona intestinal que actúa en el ce
 
 **Nivel 1 · Una línea**
 "El peso no baja en línea recta: baja más al principio, luego se frena y se estabiliza; una semana sin cambio no quiere decir que algo falló."
+*Variante discreta:* "El camino no es en línea recta: baja más al principio, luego se frena y se estabiliza; una semana sin cambio no quiere decir que algo falló."
 
 **Nivel 2 · La lección**
 
@@ -781,13 +786,13 @@ Se inserta después de T3 como **T3-B1** y **T3-B2**. Si Carlo elige D4-A, no ap
 > *Imagen: una barra horizontal con un rango sombreado, sin kilos.*
 
 **T3-B2 · En la vida real, y para ti**
-> En la vida real el promedio suele ser menor: en un estudio con pacientes de consulta fue cerca de 8 %.
+> En la vida real suele ser menor: en personas que lo usaron en consulta y después lo dejaron, el promedio hasta dejarlo fue cerca de 8 %.
 > Es un promedio, no una promesa. No es tu meta.
 > Lo que esperar en tu caso lo platicas con tu médico.
 >
 > *Imagen: la misma barra, con un rango más corto y la etiqueta "vida real".*
 
-Fuente de la variante: STEP 1, alrededor de 15 % a 68 semanas [ME13 · ensayo]; SURMOUNT-1, alrededor de 15 % a 21 % a 72 semanas según el grupo [ME15 · ensayo]; vida real, alrededor de 8 % en una cohorte de 7,938 personas [CO11 · asociación] (cifras de `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md`). **No** se dice la cifra por medicamento ni por dosis, para no comparar productos ni hablar de dosis (`limites.md` §1). Nunca en kilos ni con fecha personal.
+Fuente de la variante: STEP 1, alrededor de 15 % a 68 semanas [ME13 · ensayo]; SURMOUNT-1, alrededor de 15 % a 21 % a 72 semanas según el grupo [ME15 · ensayo]; personas que lo usaron en consulta y después lo dejaron, alrededor de 8 % hasta dejarlo, en una cohorte de 7,938 personas [CO11 · asociación] (no es el promedio de quien lo sigue usando; regla 8 del README) (cifras de `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md`). **No** se dice la cifra por medicamento ni por dosis, para no comparar productos ni hablar de dosis (`limites.md` §1). Nunca en kilos ni con fecha personal.
 
 **Nivel 3 · A fondo**
 Un modelo matemático ajustado a datos de ensayos explica por qué toda intervención para bajar de peso llega a una meseta: conforme bajas, el apetito empuja de regreso y el gasto baja; el medicamento frena parte de ese empuje, por eso se baja durante más tiempo antes de estabilizarse [ME65 · opinión] [ME66 · ensayo]. En un programa digital, ajustar expectativas poco realistas se asoció con mejores resultados, aunque el estudio no tuvo grupo control [N24 · asociación]. En la práctica, los resultados suelen ser menores que en los ensayos [CO11 · asociación]. Pesarse con regularidad ayuda dentro de un programa [CO48 · ensayo] y en general no se asoció con más malestar [CO49 · asociación].
@@ -837,6 +842,7 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 
 **Nivel 1 · Una línea**
 "Hoy escribes tu para qué: no un número en la báscula, sino algo de tu vida que quieres recuperar o cuidar."
+*Variante discreta:* "Hoy escribes tu para qué: algo de tu vida que quieres recuperar o cuidar."
 
 **Nivel 2 · La lección**
 
@@ -847,10 +853,10 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 >
 > *Imagen: una brújula sobre una mesa de madera.*
 
-**T2 · Una dirección, no una meta**
-> Una meta se cumple y se acaba. Una dirección te acompaña.
-> "Llegar a un número" es una meta. "Cuidar mi salud para estar con los míos" es una dirección.
-> En Lunes trabajamos con direcciones.
+**T2 · Lo que te importa, no solo un número**
+> Un número se alcanza y ya. Lo que te importa te acompaña todos los días, suba o no la báscula.
+> "Cuidar mi salud para estar con los míos" sigue contigo en una semana sin cambios.
+> En Lunes trabajamos con lo que te importa.
 >
 > *Imagen: un camino que sigue más allá del horizonte.*
 
@@ -862,7 +868,6 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 > - Disfrutar: salir, bailar, viajar, comer con los míos
 > - Valerme por mí {misma|mismo}
 > - Mi fe o mi comunidad
-> - Cuidarme a mí
 > - Otra: ____
 >
 > *Imagen: ninguna; tarjetas para tocar.*
@@ -897,13 +902,13 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 Respuestas a T5:
 - Si la frase menciona un número de peso o una fecha ("bajar X para marzo"): "Gracias. Ese número es importante para ti. ¿Qué cambiaría en tu vida si llegaras ahí? Escribamos eso: es lo que te va a acompañar los días en que la báscula no se mueva." (Nivel 0.)
 - Si la frase es solo sobre otros ("para que ya no me critiquen", "para que no me deje mi pareja"): "Gracias por la confianza. Se entiende querer que eso cambie. ¿Hay algo para ti, solo para ti, que también quieras cuidar?" (Ruta nivel 1; si hay señales de violencia, `06` §6.1 Violencia.)
-- Si escribe algo como "no tengo para qué" o "ya no le veo caso": "Gracias por decirlo con honestidad. Me importa cómo estás. Hoy te escribe tu coach." (Ruta nivel 2, §6.3.)
+- Si escribe algo como "no tengo para qué" o "ya no le veo caso": "Gracias por decirlo con honestidad. Nos importa cómo estás. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Ruta nivel 2, §6.3.)
 - Cualquier otra: "Qué buena frase. La guardamos para ti."
 
 **Quiz que no castiga**
 
 **P1.** ¿Cuál de estos "para qué" te puede acompañar más tiempo?
-- a) Llegar a cierto número en la báscula para una fecha → "Se entiende querer un número. Pero cuando la báscula se frena, ese motivo se cae. Una dirección aguanta más."
+- a) Llegar a cierto número en la báscula para una fecha → "Se entiende querer un número. Pero cuando la báscula se frena, ese motivo se cae. Lo que te importa sigue ahí aunque la báscula no se mueva."
 - b) ✔ Poder jugar con mis sobrinos en el parque sin cansarme → "Así es: es algo de tu vida, no un número."
 - c) Que dejen de criticarme → "Se entiende muchísimo. Pero depende de otras personas. Busquemos algo que dependa de ti."
 
@@ -923,7 +928,7 @@ Respuestas a T5:
 **Cuándo pedir ayuda:** AYUDA-E versión corta.
 
 **Nivel 3 · A fondo**
-La motivación que nace de lo que a la persona le importa (motivación propia o autónoma) se asocia con mejor control del peso a largo plazo [CO65 · opinión] [CO56 · asociación], y las intervenciones que la cuidan mejoran la motivación y la conducta de salud [CO57 · ensayo]. La terapia de aceptación y compromiso trabaja con valores: direcciones que guían lo que haces, no metas que se cumplen y se terminan; en un ensayo, un tratamiento basado en aceptación logró más pérdida de peso que el estándar [CO41 · ensayo]. Incluir el disfrute (la comida de celebración) en lo que importa ayuda a que el cambio se sostenga sin culpa (técnica H10 [H10 · opinión]).
+La motivación que nace de lo que a la persona le importa (motivación propia o autónoma) se asocia con mejor control del peso a largo plazo [CO65 · opinión] [CO56 · asociación], y las intervenciones que la cuidan mejoran la motivación y la conducta de salud [CO57 · ensayo]. La terapia de aceptación y compromiso ayuda a actuar según lo que a cada quien le importa, aun con pensamientos o emociones difíciles; en un ensayo, un tratamiento basado en aceptación logró más pérdida de peso que el estándar [CO41 · ensayo]. Incluir el disfrute (la comida de celebración) en lo que importa ayuda a que el cambio se sostenga sin culpa (opinión de diseño; ver notas).
 
 **Variantes por entrada:** iguales para las tres. `VAR-LD`: T5 añade un ejemplo: "…cuidar lo que logré, con o sin medicamento".
 
@@ -934,10 +939,10 @@ La motivación que nace de lo que a la persona le importa (motivación propia o 
 | "No tengo para qué", "no le veo caso" | T3–T5 | §6.1 Desesperanza, nivel 2; §6.3 | Pregunta directo el mismo día |
 | Frase sobre odio al cuerpo o vergüenza intensa | T4–T5 | §6.1 Imagen corporal / Autoestima, nivel 1 | Escribe en la semana; psicóloga si se repite |
 | Frase con violencia o control de la pareja ("me controla lo que como") | T5 | §6.1 Violencia, nivel 2 (3 si hay peligro) | Sigue `06` §6.2 |
-| Número de peso o fecha | T5 | Nivel 0 | Ayuda a convertirlo en dirección; nunca valida una meta de kilos con fecha |
+| Número de peso o fecha | T5 | Nivel 0 | Ayuda a convertirlo en algo que le importa de su vida; nunca valida una meta de kilos con fecha |
 
 **Notas para el revisor**
-- Técnica: aclaración de valores (H10 [H10 · opinión]; ACT [CO41 · ensayo] [CO42 · ensayo]) y autodeterminación [CO65 · opinión] [CO56 · asociación] [CO57 · ensayo]. En el mapa, CO65 aparece como "marco"; su nivel en el índice es N5, por eso aquí va como opinión (ver nota al orquestador).
+- Técnica: aclaración de valores (Macklin H10 [H10 · opinión], con redacción propia: no se usa "una meta se cumple; una dirección te acompaña"; ACT [CO41 · ensayo] [CO42 · ensayo]) y autodeterminación [CO65 · opinión] [CO56 · asociación] [CO57 · ensayo]. En el mapa, CO65 aparece como "marco"; su nivel en el índice es N5, por eso aquí va como opinión (ver nota al orquestador).
 - **No se usa** la cadena "objetivo → ¿por qué? → ¿por qué?" de Noom ni el "¿y eso para qué?" repetido de Macklin: la técnica de Lunes es elegir lo que importa → imaginar una escena concreta → escribir "Lo hago para poder ___".
 - Ejemplos de frases: inventados como ejemplos de redacción, no son citas de pacientes.
 
@@ -985,9 +990,9 @@ El domingo en la noche, mensaje: "Mensaje automático de Lunes: Mañana es tu lu
 1. **S01-L2:** el título del currículo es "Tres fuerzas detrás de tu hambre". Se cambió a **"Tu hambre tiene tres partes"** para no usar la palabra "fuerza" (reservada al ejercicio) y para no usar "capas", que es el término del marco de Macklin. Las tres partes llevan nombres propios de Lunes: **el guardián, la costumbre y el volante**. La idea central se ajustó según el revisor: el volante "funciona mejor con un plan" (no "se cansa") y el medicamento baja las dos primeras "en parte".
 2. **Las dos preguntas de la noche:** el currículo usa una redacción muy cercana a la de Macklin. Se usan las de `04` §2.3 (unificación del orquestador): "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?". Como la persona escribe su para qué hasta el viernes (L5), R3.2 explica qué es mientras tanto.
 3. **S01-L5:** el currículo dice "pregúntate '¿y eso para qué?' hasta llegar a algo que te importe". Esa cadena se parece a un ejercicio con nombre de Noom y a la técnica de Macklin. Se cambió por: elegir lo que importa → imaginar una escena concreta → escribir "Lo hago para poder ___".
-4. **"Señal de alerta" de S01-R:** es el plan SOS de `04` §6 (7 renglones; en S01 se llenan el 1 y el 3), por unificación del orquestador. **Aviso:** "plan SOS" es también el nombre de un ejercicio de Noom (`04-benchmark-noom/…` §3.12 #3). La plantilla de Lunes es propia, pero conviene que Carlo decida si se cambia el nombre (p. ej. "Mi plan de regreso").
+4. **"Señal de alerta" de S01-R:** es la plantilla de 7 renglones de `04` §6 (en S01 se llenan el 1 y el 3). Para la persona se llama **"Mi plan de regreso"** y se pide escribiendo **REGRESO** (regla 1 del README; nombre propuesto por el orquestador, Carlo lo puede cambiar). "Plan SOS" no se usa con la persona porque es el nombre de un ejercicio de Noom.
 5. **Ánimo, pregunta de cuidado y medicamento en cada ritual:** RS-3, RS-7 y RS-6 de `04` §2.6 (indicación del revisor y `06` §6.4).
-6. **Constancia:** el tamaño de la acción tiene dos versiones (completa y chica) y la chica cuenta igual para "Lunes que sí" (`04` §5.2).
+6. **Constancia:** el tamaño de la acción tiene dos versiones (completa y chica) y la chica cuenta igual para {nombre de constancia} (`04` §5.2).
 
 ## Notas para el orquestador
 

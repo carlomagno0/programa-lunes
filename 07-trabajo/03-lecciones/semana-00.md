@@ -22,7 +22,16 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | Mié 16–vie 18 | **S00-M** Mapa de antojos corto (3 días) + contar pasos 3 días | WhatsApp |
 | Sáb 19–dom 20 | Sin piezas nuevas | — |
 
-**Regla:** si el tamizaje sale Amarillo o Rojo (`06` §2.4), la persona no recibe S00-C2 en adelante hasta que el profesional que corresponde lo autorice. S00-C1 y S00-C3 sí los ve todo el mundo.
+**Regla del orden (criterios de `06` §2.4 y §2.3 bloque E):** S00-C1 y S00-C3 los ve todo el mundo. Lo demás depende de la ruta de entrada:
+
+| Resultado del tamizaje | ¿Se detiene el contenido desde S00-C2? | Qué pasa |
+|---|---|---|
+| **Rojo** (embarazo o lactancia, conducta alimentaria activa o con compensación, desnutrición, enfermedad descompensada, ideas de daño actuales, sin médico tratante, producto no regulado…) | **Sí, todo** | No entra al protocolo general; ruta asistencial y mensaje modelo de `06` §2.4 |
+| **Amarillo por F o G positivo** (conducta alimentaria o ánimo; incluye ideas de daño en el pasado) | **Sí**, hasta que la psicóloga lo valore y autorice | Llamada con psicóloga (`06` §2.1); no se manda S00-C2 en adelante |
+| **Amarillo por búsqueda de embarazo con plan médico** | **Sí**, hasta que el médico responsable lo revise | Se confirma el plan con su médico tratante |
+| **Amarillo por no tener cita médica cercana** | **No** | Entra; condición: agendar consulta (`06` §2.3 B3); el coach ayuda |
+| **Amarillo por insulina o sulfonilureas con visto bueno pendiente** (si D6 de `06` permite su entrada) | **No el contenido**; **sí el movimiento** | Ruta M3: camina como ya lo hace, sin metas ni fuerza, hasta el visto bueno (`04` §4.0) |
+| **Otros Amarillo** (enfermedad renal o cardiaca, retinopatía, presión descontrolada, anticonceptivo oral con tirzepatida, comer muy poco algunos días, cirugía próxima) | **No** | Entra con su condición de `06` §2.4 (visto bueno, valoración de nutrióloga en semanas 0–2 o aviso al coach). Las condiciones del bloque E deciden la ruta de movimiento (M2 o M3) |
 
 **Acción de la semana 0:** contar sus pasos 3 días sin cambiar nada (S00-C5) y contestar el mapa de antojos corto (S00-M).
 
@@ -43,8 +52,8 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | Cohorte cero | Lun 14-dic |
 
 **Nivel 1 · Una línea**
-"Bienvenida a Lunes: te acompañamos a entender tu tratamiento y a crear hábitos que te funcionen; tu medicamento lo sigue llevando tu médico."
-*(Se envía con el género del perfil: "Bienvenida" / "Bienvenido".)*
+"{Bienvenida|Bienvenido} a Lunes: te acompañamos a entender tu tratamiento y a crear hábitos que te funcionen; tu medicamento lo sigue llevando tu médico."
+*Variante discreta:* "Te damos la bienvenida: te acompañamos a entender tu tratamiento y a crear hábitos que te funcionen; tu tratamiento lo sigue llevando tu médico."
 
 **Nivel 2 · La lección**
 
@@ -161,6 +170,7 @@ Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfer
 
 **Nivel 1 · Una línea**
 "Si algo grave pasa con tu salud, primero 911 o urgencias, y después nos cuentas: Lunes no es urgencias."
+*Variante discreta:* "Si algo grave pasa con tu salud, primero 911 o urgencias, y después nos cuentas: este chat no es de urgencias."
 
 **Nivel 2 · La lección**
 
@@ -185,6 +195,12 @@ Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfer
 > confusión, desmayo o pérdida de la vista de repente.
 >
 > *Imagen: tres íconos claros (panza, garganta, ojo) con un "911" grande.*
+
+**T3b · Pecho y aire**
+> También es urgencia: dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo.
+> **911 o urgencias ahora.** No esperes a que se quite solo.
+>
+> *Imagen: ícono de pecho con un "911" grande.*
 
 **T4 · Qué es para tu médico hoy**
 > Habla hoy con tu médico si vomitas o tienes diarrea y no retienes líquidos, u orinas poco u oscuro.
@@ -244,11 +260,11 @@ Los medicamentos de este tipo son seguros para la mayoría, pero tienen señales
 |---|---|---|---|
 | Elige a) o c) en P1 | Quiz | Objetivo crítico | Repasa T2–T3 en la llamada y repite el caso |
 | Teach-back de `06` §2.2 o de la llamada sin "urgencias / 911" (o "mi médico, y si no lo localizo, urgencias") | Formulario o llamada | `06` §2.2 | Explica otra vez y vuelve a preguntar; no avanza hasta que lo diga con sus palabras |
-| Escribe que **hoy** tiene alguno de los síntomas de T3–T5 | Cualquier campo libre | `06` §3 (foco rojo) o §7 (crisis), nivel 3 | Mensaje modelo de `06` §3 o §7 de inmediato; avisa y registra |
+| Escribe que **hoy** tiene alguno de los síntomas de T3, T3b, T4 o T5 | Cualquier campo libre | `06` §3 (foco rojo) o §7 (crisis), nivel 3 | Mensaje modelo de `06` §3 o §7 de inmediato; avisa y registra |
 
 **Notas para el revisor**
 - "Lunes no es urgencias" y dónde se dice: `06` §1.1; `limites.md` §3.
-- Síntomas de urgencia y de "médico hoy": lista de `06` §3 y §9.3 (pancreatitis [ME43 · ensayo] [ME59 · opinión]; alergia grave [ME59 · opinión] [RG11 · regulatorio]; deshidratación [NU01 · opinión (consenso)] [RG11 · regulatorio]; pérdida súbita de la vista [ME48 · asociación]; confusión [NU26 · asociación]).
+- Síntomas de urgencia y de "médico hoy": lista de `06` §3 y §9.3 (pancreatitis [ME43 · ensayo] [ME59 · opinión]; alergia grave [ME59 · opinión] [RG11 · regulatorio]; deshidratación [NU01 · opinión (consenso)] [RG11 · regulatorio]; pérdida súbita de la vista [ME48 · asociación]; confusión [NU26 · asociación]; dolor de pecho o falta de aire como señal de tamizaje cardiovascular [EJ27 · opinión (consenso)], `06` §3 y §9.3).
 - "Si no localizas a tu médico, urgencias o consulta hoy": definición de "médico el mismo día" en `06` §3.
 - Teach-back como prueba: [CO62 · asociación].
 - 911: dato general señalado en `06` §7.6 como "confirmar antes de publicar".
@@ -271,6 +287,7 @@ Los medicamentos de este tipo son seguros para la mayoría, pero tienen señales
 
 **Nivel 1 · Una línea**
 "Tu semana en Lunes: el lunes planeas con tu coach, de martes a viernes una lección de 5 minutos, y el fin de semana solo una acción."
+*Variante discreta:* "Tu semana: el lunes planeas con tu coach, de martes a viernes una lección de 5 minutos, y el fin de semana solo una acción."
 
 **Nivel 2 · La lección**
 
@@ -382,6 +399,7 @@ Lunes limita cuánto puedes adelantar y no castiga las faltas. Las dos reglas bu
 
 **Nivel 1 · Una línea**
 "Elige a qué hora te llega tu lección y cuándo te pesas: así Lunes cabe en tu día."
+*Variante discreta:* "Elige a qué hora te llega tu lección y qué día haces tu registro de la semana: así esto cabe en tu día."
 
 **Nivel 2 · La lección**
 
@@ -411,7 +429,7 @@ Lunes limita cuánto puedes adelantar y no castiga las faltas. Las dos reglas bu
 > *Imagen: calendario con el lunes resaltado.*
 
 **T4 · Tu día de pesaje**
-> Te propongo pesarte una vez por semana, el lunes, dentro de Tu lunes.
+> Te proponemos pesarte una vez por semana, el lunes, dentro de Tu lunes.
 > Si prefieres otro día o pesarte más seguido, también se vale.
 > Una sola pesada no dice nada: miramos cómo va en varias semanas.
 >
@@ -428,7 +446,7 @@ Lunes limita cuánto puedes adelantar y no castiga las faltas. Las dos reglas bu
 > *Imagen: ninguna; botones.*
 
 Respuestas:
-- **"Pesarme me pone mal":** "Gracias por decírmelo. No tienes que pesarte para estar en Lunes. Tu coach lo va a platicar contigo y, si quieres, con nuestra psicóloga." (Ruta nivel 1; si el tamizaje marcó conducta alimentaria, la psicóloga decide si se pesa y cómo: mapa §10.)
+- **"Pesarme me pone mal":** "Gracias por decírnoslo. No tienes que pesarte para estar en Lunes. Tu coach lo va a platicar contigo y, si quieres, con nuestra psicóloga. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Ruta nivel 1; si el tamizaje marcó conducta alimentaria, la psicóloga decide si se pesa y cómo: mapa §10.)
 - **"No tengo báscula":** "No pasa nada. Puedes pesarte en tu consulta o en una farmacia con báscula, y anotarlo. Lo vemos con tu coach."
 - **Las demás:** "Listo. Te recordamos ese día."
 
@@ -532,7 +550,7 @@ Planear una conducta con una señal de tu rutina diaria ayudó a que se volviera
 
 Respuestas:
 - **"Me da nervio ver mis números":** "Es muy común. Puedes pedir que no te mostremos el número de la báscula por ahora; tu coach lo guarda y lo ven juntos."
-- **"Me pone mal medirme o pesarme":** "Gracias por decirlo. Ninguna medición es obligatoria. Tu coach te escribe para ver qué sí te sirve." (Ruta nivel 1; nivel 2 si el tamizaje F salió positivo.)
+- **"Me pone mal medirme o pesarme":** "Gracias por decirlo. Ninguna medición es obligatoria. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Ruta nivel 1; nivel 2 si el tamizaje F salió positivo.)
 - **Las demás:** "Gracias. Vamos con calma."
 
 **Quiz:** no aplica (pieza de medición).
@@ -554,7 +572,7 @@ Respuestas:
 **Cuándo pedir ayuda:** versión corta de AYUDA-E al final (toca ánimo e imagen corporal).
 
 **Nivel 3 · A fondo**
-Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que la báscula no muestra (técnica "mejor peso", H6 [H6 · opinión]). Los instrumentos exactos de sueño, ánimo, calidad de vida y fuerza los define el equipo de evaluación (`08`). Contar pasos ayuda a fijar metas que suben poco a poco desde donde estás [EJ25 · asociación] [CO54 · ensayo].
+Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que la báscula no muestra y a pensar en tu peso de equilibrio: el que tu cuerpo sostiene con hábitos que sí puedes vivir. Los instrumentos exactos de sueño, ánimo, calidad de vida y fuerza los define el equipo de evaluación (`08`). Contar pasos ayuda a fijar metas que suben poco a poco desde donde estás [EJ25 · asociación] [CO54 · ensayo].
 
 **Variantes por entrada**
 - `VAR-PI` · T6: "Cuéntanos qué te dijo tu médico sobre cuándo empezar. Lunes no te va a sugerir empezar antes."
@@ -572,6 +590,7 @@ Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que
 | Escribe una dosis | T6 | `06` §10.2 (no se pide dosis por el canal) | Agradece y explica que no hace falta; no la registra |
 
 **Notas para el revisor**
+- "Peso de equilibrio": técnica "mejor peso" de Macklin, H6 [H6 · opinión]; nombre propio por la regla 4 del README.
 - Qué datos se toman y por qué: mapa §2.5 (PRO-1 a PRO-6) y §4.1 (semana 0). Instrumentos: s/d hasta `08`. Método casero de cintura: s/d (lo define el médico, mapa PRO-2).
 - No preguntar dosis: `06` §2.3 A5 y §10.2.
 - Línea base de pasos: S00 cuenta 3 días; S01 completa la semana (ver nota de coherencia en `semana-01.md`). [EJ25 · asociación] [CO54 · ensayo].
@@ -593,14 +612,14 @@ Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que
 | Cohorte cero | Mié 16 a vie 18-dic |
 
 **Nivel 1 · Una línea**
-"Estos 3 días te pregunto, cuando se te antoje algo, qué hora era, dónde estabas y con quién: solo para conocerte."
+"Estos 3 días te vamos a preguntar, cuando se te antoje algo, qué hora era, dónde estabas y qué estabas haciendo o sintiendo: solo para conocerte."
 
 **Antes de empezar:** la persona elige 2 o 3 horas al día para que le pregunten (p. ej. media mañana, 5 p. m. y 9 p. m.) (`04` §7.2).
 
 **Mensaje de arranque (WhatsApp, el miércoles a la primera hora elegida)**
 > Mensaje automático de Lunes: Hola, {nombre}. Estos 3 días vamos a conocer tus momentos de antojo.
 > Un antojo no es lo mismo que hambre: son ganas de algo en especial, en cierto momento o lugar.
-> Te voy a preguntar 2 o 3 veces al día. No tienes que dejar de comer nada. Solo notarlo.
+> Te vamos a preguntar 2 o 3 veces al día. No tienes que dejar de comer nada. Solo notarlo.
 
 **Las preguntas:** son las de `04` §7.2, versión corta de S00: **M-MAP-01** (¿tuviste algún antojo desde la última pregunta?), **M-MAP-02** (a qué hora), **M-MAP-03** (dónde estabas) y **M-MAP-05** (qué estabas haciendo o sintiendo). No se reescriben aquí. Cierre de cada respuesta: "Gracias. Un antojo no es un error: es información sobre tu día."
 

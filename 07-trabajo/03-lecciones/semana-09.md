@@ -1,4 +1,4 @@
-# Semana 9 · La meseta y tu mejor peso
+# Semana 9 · La meseta y tu peso de equilibrio
 
 Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S09-R pasos 1 y 2, L1, L2, L3, L5; nutrióloga: L2; psicóloga con cédula: S09-R ánimo, L3, L4) · Fecha: 2026-11-24
 
@@ -17,7 +17,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 - S09-R · Tu lunes (cintura, calidad de vida, tu tablero y tus 4 pruebas)
 - S09-L1 · Por qué el peso se frena
 - S09-L2 · Meseta no es fracaso
-- S09-L3 · Tu mejor peso (con la variante D4-B marcada)
+- S09-L3 · Tu peso de equilibrio (con la variante D4-B marcada)
 - S09-L4 · Más allá de la báscula
 - S09-L5 · Lleva tu meseta a tu consulta (sin pedir dosis)
 - Acción de fin de semana: prueba 1 de 4
@@ -49,7 +49,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 > Tu semana pasada:
 > Días con registro: {n} de 7.
 > Sesiones de fuerza: {n}. Pasos o minutos: promedio de {número}; tu meta era {meta}.
-> {Si cuenta:} Tu semana fue un **Lunes que sí**. Llevas {n}.
+> {Si cuenta:} Tu semana cuenta en **{nombre de constancia}**. Llevas {n}.
 >
 > *Imagen: tres barras sencillas (registro, fuerza, pasos), sin colores de juicio.*
 
@@ -70,8 +70,8 @@ Respuestas:
 - **Bien:** "Qué bien. ¿Qué parte de tu plan te sirvió más? Tu coach lo va a leer."
 - **Más o menos:** "Pasa, y es información. ¿Qué harías distinto la próxima?"
 - **No hubo reunión:** "Va. Tu plan queda guardado para la siguiente."
-- **Me siento muy mal conmigo:** "Gracias por contármelo. Un fin de semana no borra lo que llevas. Tu coach te escribe hoy." + AYUDA-E versión corta. (Nivel 1; sube a 2 si hay desesperanza.)
-- **Comí sin poder parar:** "Gracias por contármelo. No estás {sola|solo} con esto. Hoy mismo alguien del equipo te escribe." + AYUDA-E versión corta. (Nivel 2.)
+- **Me siento muy mal conmigo:** "Gracias por contármelo. Un fin de semana no borra lo que llevas. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 1; sube a 2 si hay desesperanza.)
+- **Comí sin poder parar:** "Gracias por contármelo. No estás {sola|solo} con esto. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
 
 **R1.4 · Tu ánimo (cada semana; RS-3)**
 > Del 0 al 10, ¿cómo estuvo tu ánimo esta semana? 0 es muy mal, 10 es muy bien.
@@ -125,7 +125,7 @@ Interacción (texto o audio, sin respuesta esperada). Respuesta: "Gracias. Esta 
 
 **Criterio de aprobado:** el pensamiento es suyo (no uno de los ejemplos de la lección) y la respuesta es realista y no castiga. No aprueba: copiar un ejemplo de la lección; una respuesta que castiga ("es que soy débil", "no tengo remedio").
 **Si aprueba:** G-08 de `05` §4.3.
-**Si falta algo:** G-08 con lo que se repasa; tarjeta "a fondo" de S08-L2; se vuelve a ver en S12-L4.
+**Si falta algo:** G-08 con lo que se repasa; tarjeta "Para saber más" de S08-L2; se vuelve a ver en S12-L4.
 **Si la respuesta trae vergüenza fuerte:** no es un tema de contenido; ruta `06` §6.1 Autoestima, nivel 1.
 
 **R2.3 · Prueba de dominio de S08 · EJE-1 y EJE-2 (registro; la calcula el sistema y la confirma el coach)**
@@ -168,7 +168,7 @@ Si la barrera fue "me sentí mal" con el ejercicio: se pregunta qué sintió; do
 **R3.2 · Elige el tamaño**
 > - Completa: mi cintura (hoy) + 3 preguntas y cómo es mi apetito
 > - Chica: mi cintura (hoy) + 1 pregunta para mi consulta
-> **La chica cuenta igual.** Si haces tu acción, tu semana es un **"Lunes que sí"**.
+> **La chica cuenta igual.** Si haces tu acción, tu semana cuenta en **{nombre de constancia}**.
 >
 > *Imagen: dos tazas, una grande y una chica, las dos con la misma palomita.*
 
@@ -187,17 +187,13 @@ Si no pudo medir la cintura hoy: la cintura se puede medir cualquier día de la 
 
 **R3b.2 · Elige hasta 4 (versión M1 y M2)**
 > ¿Cuáles te dan curiosidad? Elige hasta 4.
-> - Caminata en parque, alameda o deportivo
-> - Baile (cumbia, salsa, danzón)
-> - Baile en grupo o aeróbics en la plaza
+> - Caminata en parque, alameda o cerro
+> - Baile: salón, plaza o aeróbics en grupo
 > - Natación o aquaeróbics
-> - Bicicleta (fija o paseo)
-> - Futbol rápido, básquet o voleibol
-> - Frontón
+> - Bicicleta, fija o de paseo
+> - Juego en equipo: futbol rápido, básquet, voleibol o frontón
 > - Tai chi o yoga suave
-> - Senderismo
-> - Box, defensa personal o gimnasio
-> - Otra: ____
+> - Otra (box, gimnasio, la que quieras): ____
 >
 > *Imagen: una cuadrícula de íconos sencillos de cada actividad.*
 
@@ -304,6 +300,8 @@ Preguntas de esta semana (de `05` §2.2): "Si la báscula no se mueve, ¿qué te
 **Nivel 1 · Una línea**
 "Cuando bajas, tu cuerpo defiende su peso: pide más comida y gasta un poco menos; tu medicamento frena ese empuje solo en parte, y por eso tarde o temprano llegas a un nuevo equilibrio."
 
+*Variante discreta (vista previa):* "Tu cuerpo busca un nuevo equilibrio, y saber por qué ayuda a no asustarse: hoy lo vemos."
+
 **Nivel 2 · La lección**
 
 **T1 · Ya lo sabías**
@@ -361,9 +359,9 @@ Preguntas de esta semana (de `05` §2.2): "Si la báscula no se mueve, ¿qué te
 Esta pregunta **no tiene respuesta esperada** (`06` §6.4). Respuestas:
 - **Tranquilidad:** "Qué bien. Esa calma te va a ayudar mucho."
 - **Frustración:** "Tiene todo el sentido. Llevas semanas cuidándote. Mañana vemos qué sí hacer en esas semanas."
-- **Comer cada vez menos:** "Gracias por decirlo. Es una idea muy común, y comer cada vez menos suele terminar en más hambre y en perder músculo. Tu coach te escribe para verlo con calma." (Nivel 1; nutrióloga.)
+- **Comer cada vez menos:** "Gracias por decirlo. Es una idea muy común, y comer cada vez menos suele terminar en más hambre y en perder músculo. Tu coach te escribe {hoy|en cuanto abra su horario, el ___} para verlo con calma. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1; nutrióloga.)
 - **Cambiar mi medicamento o pedir más:** "Se entiende la idea. Esa decisión es de tu médico. El viernes te ayudamos a preparar cómo platicarlo con él." (Guion de `06` §5.2, "¿Ya subo la dosis?".)
-- **Dejarlo todo:** "Gracias por la honestidad. Que lo digas ya es un paso. Tu coach te escribe hoy." (Nivel 1–2; el coach pregunta con §6.3 si se refiere al programa, al tratamiento o a algo más.)
+- **Dejarlo todo:** "Gracias por la honestidad. Que lo digas ya es un paso. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1–2; el coach pregunta con §6.3 si se refiere al programa, al tratamiento o a algo más.)
 
 **Quiz que no castiga**
 
@@ -392,7 +390,7 @@ Esta pregunta **no tiene respuesta esperada** (`06` §6.4). Respuestas:
 
 **Cuándo pedir ayuda:** AYUDA-E versión corta (la báscula puede tocar emociones).
 
-**Nivel 3 · A fondo**
+**Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
 Un modelo matemático ajustado a datos de ensayos explica que toda intervención para bajar de peso llega a una meseta: al bajar, el apetito empuja de regreso más que la baja del gasto de energía, y el medicamento frena parte de ese empuje, por eso se baja más tiempo antes de estabilizarse [ME65 · opinión] [ME66 · ensayo]. En análisis de ensayos con tirzepatida, casi todas las personas llegaron a una meseta durante el tratamiento, y llegaba en momentos distintos según la persona [ME68 · ensayo]. A tres años, la mayoría de quienes siguieron el tratamiento sostuvo su peso después de llegar a la meseta [ME69 · ensayo]. La idea de que el metabolismo "se apaga" tiene menos respaldo: en dos estudios pequeños, el ahorro de energía fue chico y sobre todo mientras se seguía bajando [ME72 · asociación] [ME74 · asociación].
 
 **Variantes por entrada**
@@ -441,6 +439,8 @@ Un modelo matemático ajustado a datos de ensayos explica que toda intervención
 **Nivel 1 · Una línea**
 "Si llegaste a un nuevo equilibrio, no comas cada vez menos ni cambies tu medicamento por tu cuenta: revisa tu proteína, tu fuerza, tus pasos y tu sueño, y platícalo con tu médico."
 
+*Variante discreta (vista previa):* "Cuando las cosas se quedan quietas, revisa cuatro piezas: proteína, fuerza, pasos y sueño."
+
 **Nivel 2 · La lección**
 
 **T1 · Qué es una meseta**
@@ -482,7 +482,7 @@ Un modelo matemático ajustado a datos de ensayos explica que toda intervención
 
 **T6 · Interacción: tu revisión de 4**
 > Con tu tablero a la mano, contesta:
-> 1. ¿Hubo proteína en al menos 2 de tus comidas casi todos los días? (Sí · A veces · No)
+> 1. ¿Hubo proteína en 2 de tus comidas casi diario? (Sí · A veces · No)
 > 2. ¿Hiciste tu fuerza 2 veces por semana? (Sí · A veces · No · Todavía no me toca)
 > 3. ¿Estás cerca de tu meta de pasos o minutos? (Sí · A veces · No)
 > 4. ¿Has dormido bien casi todas las noches? (Sí · Más o menos · No)
@@ -523,13 +523,13 @@ Respuestas (el sistema arma una tarjeta con lo que la persona marcó):
 
 **T8 · Cierre**
 > Una meseta no se "rompe" a la fuerza: se cuida. Proteína, fuerza, pasos y sueño, y tu médico para lo demás.
-> Mañana: tu mejor peso.
+> Mañana: tu peso de equilibrio.
 >
 > *Imagen: las cuatro casillas con palomita.*
 
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`). La frustración por la meseta es esperable; si se vuelve desesperanza, hay ruta.
 
-**Nivel 3 · A fondo**
+**Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
 Con tirzepatida, después de llegar a la meseta, la mayoría de las personas sostuvo su peso a tres años mientras siguió el tratamiento [ME69 · ensayo]. Con estos medicamentos el reto suele ser comer suficiente, sobre todo proteína, y los consensos piden priorizarla y combinarla con ejercicio de fuerza para cuidar el músculo [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]. El ejercicio de fuerza evitó casi la mitad de la pérdida de masa libre de grasa durante la dieta en un metaanálisis [EJ23 · ensayo]. Las mesetas se explican sobre todo porque el apetito sube al bajar de peso [ME66 · ensayo]; por eso recortar más la comida no suele funcionar y sí sube el hambre [ME65 · opinión].
 
 **Variantes por entrada**
@@ -558,22 +558,24 @@ Con tirzepatida, después de llegar a la meseta, la mayoría de las personas sos
 
 ---
 
-## S09-L3 · Tu mejor peso
+## S09-L3 · Tu peso de equilibrio
 
 | Campo | Valor |
 |---|---|
 | ID | S09-L3 |
-| Título | Tu mejor peso |
+| Título | Tu peso de equilibrio |
 | Verbo | Querer |
 | Objetivos | MED-4 (que los promedios no son una promesa), PRO-6 |
 | Duración | ~5 min |
 | Revisa | Psicóloga (tono, imagen corporal) · médico (variante D4-B) |
 | Estado | Pendiente de revisión profesional · **la variante D4-B solo si Carlo aprueba D4-B** |
-| Pieza del programa | "Mi para qué" de S01, releído desde el mejor peso |
+| Pieza del programa | "Mi para qué" de S01, releído desde tu peso de equilibrio |
 | Cohorte cero | Mié 17-feb-2027 |
 
 **Nivel 1 · Una línea**
-"Tu mejor peso es el que tu cuerpo sostiene con hábitos que sí puedes vivir; vale más que un número que leíste en una tabla."
+"Tu peso de equilibrio es el que tu cuerpo sostiene con hábitos que sí puedes vivir; vale más que un número que leíste en una tabla."
+
+*Variante discreta (vista previa):* "Lo que vale es lo que tu cuerpo sostiene con hábitos que sí puedes vivir, no un número de una tabla."
 
 **Nivel 2 · La lección**
 
@@ -583,8 +585,8 @@ Con tirzepatida, después de llegar a la meseta, la mayoría de las personas sos
 >
 > *Imagen: un papelito arrugado con un número borroso, sin cifra legible.*
 
-**T2 · Tu mejor peso**
-> En Lunes hablamos de **tu mejor peso**: el peso que tu cuerpo sostiene con hábitos que sí puedes vivir.
+**T2 · Tu peso de equilibrio**
+> En Lunes hablamos de **tu peso de equilibrio**: el peso que tu cuerpo sostiene con hábitos que sí puedes vivir.
 > No es el más bajo posible. Es el que puedes cuidar sin sufrir.
 >
 > *Imagen: una casa con cimientos sólidos.*
@@ -598,7 +600,7 @@ Con tirzepatida, después de llegar a la meseta, la mayoría de las personas sos
 > *Imagen: tres palomitas en una lista corta.*
 
 **T4 · Se descubre, no se elige**
-> Tu mejor peso no se escoge en la báscula. Se va descubriendo viviendo tus hábitos.
+> Tu peso de equilibrio no se escoge en la báscula. Se va descubriendo viviendo tus hábitos.
 > Cuando tu cuerpo llega a un equilibrio con hábitos que sí puedes vivir, ahí está.
 > Y puede ser distinto al número que traías.
 >
@@ -631,7 +633,7 @@ Esta interacción **no tiene respuesta esperada**. Respuesta: "Gracias. El prime
 
 **Quiz que no castiga**
 
-**P1.** ¿Qué es "tu mejor peso" en Lunes?
+**P1.** ¿Qué es "tu peso de equilibrio" en Lunes?
 - a) El peso más bajo que puedas lograr → "Mucha gente lo piensa así. En Lunes es el que tu cuerpo sostiene con hábitos que sí puedes vivir, no el más bajo."
 - b) ✔ El peso que tu cuerpo sostiene con hábitos que sí puedes vivir → "Así es."
 - c) El que dice una tabla para tu estatura → "Se entiende: así nos lo enseñaron. Una tabla no conoce tu cuerpo ni tu vida."
@@ -649,7 +651,7 @@ Esta interacción **no tiene respuesta esperada**. Respuesta: "Gracias. El prime
 **Cierre**
 
 **T8 · Cierre**
-> Tu mejor peso no se persigue: se descubre cuidando hábitos que sí puedes vivir.
+> Tu peso de equilibrio no se persigue: se descubre cuidando hábitos que sí puedes vivir.
 > Mañana: todo lo que la báscula no ve.
 >
 > *Imagen: el mirador del camino, con un banco para sentarse.*
@@ -673,20 +675,20 @@ Se inserta después de T6 como **T6-B1** (una sola tarjeta, **la del medicamento
 > *Imagen: una barra horizontal con un rango sombreado, sin kilos ni fechas.*
 
 **T6-B2 · En la vida real, y para ti (va con cualquiera de las dos)**
-> En la vida real el promedio suele ser menor: en un estudio con pacientes de consulta fue cerca de 8 %.
-> Es un promedio, **no es una promesa**. No es tu meta ni tiene fecha para ti.
+> En la vida real suele ser menor: en personas que lo usaron en consulta y después lo dejaron, el promedio hasta dejarlo fue cerca de 8 %.
+> Es un promedio, **no es una promesa** ni tiene fecha para ti.
 > Qué esperar en tu caso lo platicas con tu médico.
 >
 > *Imagen: la misma barra, con un rango más corto y la etiqueta "vida real".*
 
-Fuente de la variante: semaglutida, STEP 1: −14.9 % a 68 semanas [ME13 · ensayo]; tirzepatida, SURMOUNT-1: −15.0 % a −20.9 % a 72 semanas [ME15 · ensayo]; vida real: −8.4 % en una cohorte de 7,938 personas [CO11 · asociación] (cifras de `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md`). **Ojo para el médico:** el rango de tirzepatida corresponde a los tres grupos de dosis del ensayo; la tarjeta no dice cuál es cuál para no hablar de dosis. El médico decide si se muestra el rango o solo el valor menor. Liraglutida, semaglutida en tableta y otras moléculas: sin tarjeta hasta que el médico valide la fuente (s/d aquí). Nunca en kilos, nunca con fecha personal, nunca dos moléculas en la misma pantalla.
+Fuente de la variante: semaglutida, STEP 1: −14.9 % a 68 semanas [ME13 · ensayo]; tirzepatida, SURMOUNT-1: −15.0 % a −20.9 % a 72 semanas [ME15 · ensayo]; vida real: −8.4 % **hasta dejarlo** en una cohorte de 7,938 personas que lo usaron en consulta y después lo dejaron [CO11 · asociación] (regla 8 del orquestador: no se presenta como el promedio de quien sigue usándolo) (cifras de `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md`). **Ojo para el médico:** el rango de tirzepatida corresponde a los tres grupos de dosis del ensayo; la tarjeta no dice cuál es cuál para no hablar de dosis. El médico decide si se muestra el rango o solo el valor menor. Liraglutida, semaglutida en tableta y otras moléculas: sin tarjeta hasta que el médico valide la fuente (s/d aquí). Nunca en kilos, nunca con fecha personal, nunca dos moléculas en la misma pantalla.
 
-**Nivel 3 · A fondo**
-La idea de "mejor peso" en lugar de una meta de kilos viene de los programas conductuales: lo que se busca es un peso que se pueda sostener con conductas que la persona puede mantener [H6 · opinión]. En un programa digital, ajustar expectativas poco realistas se asoció con mejores resultados, aunque el estudio no tuvo grupo control [N24 · asociación]. En la práctica, los resultados suelen ser menores que en los ensayos [CO11 · asociación]. Pesa más el tipo de motivación que la cantidad: lo que nace de lo que te importa sostiene mejor el control de peso [CO65 · opinión] [CO56 · asociación] [CO57 · ensayo].
+**Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
+Cambiar una meta de kilos por un peso que se pueda sostener con conductas que la persona puede mantener es una idea de los programas de acompañamiento conductual. En un programa digital, ajustar expectativas poco realistas se asoció con mejores resultados, aunque el estudio no tuvo grupo control [N24 · asociación]. En la práctica, los resultados suelen ser menores que en los ensayos [CO11 · asociación]. Pesa más el tipo de motivación que la cantidad: lo que nace de lo que te importa sostiene mejor el control de peso [CO65 · opinión] [CO56 · asociación] [CO57 · ensayo].
 
 **Variantes por entrada**
 - `VAR-YT` · T1 se agrega: "Si ya llevas tiempo en tratamiento, quizá tu número cambió en el camino. Vale la pena mirarlo otra vez."
-- `VAR-PI` · T4: "Cuando empieces, tu mejor peso se irá descubriendo con tus hábitos. No hace falta escoger un número hoy."
+- `VAR-PI` · T4: "Cuando empieces, tu peso de equilibrio se irá descubriendo con tus hábitos. No hace falta escoger un número hoy."
 - `VAR-LD` (depende de D5) · T5 se agrega: "Sin medicamento, tus hábitos siguen cuidando tu salud. Si quieres hablar de tu tratamiento, la ruta es tu médico." **No se muestra la variante D4-B.**
 
 **Rutas**
@@ -700,8 +702,8 @@ La idea de "mejor peso" en lugar de una meta de kilos viene de los programas con
 | Un número de meta muy bajo o "quiero bajar lo más que se pueda, cueste lo que cueste" | T7 o chat | Nivel 1; §6.1 Restricción por miedo (2) si hay miedo a comer | Pregunta con curiosidad; nutrióloga o psicóloga según el caso |
 
 **Notas para el revisor**
-- "Mejor peso" con palabras propias: decisión del orquestador; técnica H6 de Macklin [H6 · opinión], sin su texto.
-- Expectativas realistas: [N24 · asociación]. Vida real menor: [CO11 · asociación].
+- "Tu peso de equilibrio" ("el peso que tu cuerpo sostiene con hábitos que sí puedes vivir"): nombre fijado por el orquestador (regla sistémica 4); se parece en la idea a la técnica H6 de Macklin [H6 · opinión], sin su nombre ni su texto. El Nivel 3 no lleva el ID H.
+- Expectativas realistas: [N24 · asociación]. Vida real menor: [CO11 · asociación] (cohorte que usó el medicamento en consulta y después lo dejó; regla 8).
 - "Tu salud puede mejorar sin llegar a un número": formulado sin cifra y remitido al médico; afirmaciones específicas (presión, análisis) **s/d en esta lección**, las valida el médico. No se promete evitar enfermedades (`limites.md` §4).
 - Motivación propia: [CO65 · opinión] (en el índice es N5; el currículo lo cita como `marco`), [CO56 · asociación], [CO57 · ensayo].
 - Variante D4-B: [ME13 · ensayo] [ME15 · ensayo] [CO11 · asociación]; salvaguardas de D4-B del mapa §12.
@@ -812,8 +814,8 @@ Respuestas:
 
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`). Medirse y verse puede mover emociones.
 
-**Nivel 3 · A fondo**
-En un estudio de vida real con semaglutida, la masa magra bajó al inicio y luego se estabilizó, mientras la fuerza de prensión mejoró [NU31 · asociación] [ME77 · asociación]; en ensayos, estos medicamentos bajan sobre todo grasa, aunque también algo de masa magra [NU28 · ensayo]. El ejercicio mejora la calidad de vida y aspectos psicológicos en personas con obesidad, más allá del peso [EJ18 · ensayo]. Mirar resultados que no son kilos es parte de la técnica de "mejor peso" [H6 · opinión]. El procedimiento casero para medir la cintura no tiene fuente en el repo (s/d): lo define el médico.
+**Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
+En un estudio de vida real con semaglutida, la masa magra bajó al inicio y luego se estabilizó, mientras la fuerza de prensión mejoró [NU31 · asociación] [ME77 · asociación]; en ensayos, estos medicamentos bajan sobre todo grasa, aunque también algo de masa magra [NU28 · ensayo]. El ejercicio mejora la calidad de vida y aspectos psicológicos en personas con obesidad, más allá del peso [EJ18 · ensayo]. Mirar resultados que no son kilos ayuda a ver el progreso completo. El procedimiento casero para medir la cintura no tiene fuente en el repo (s/d): lo define el médico.
 
 **Variantes por entrada**
 - `VAR-YT`: sin cambios.
@@ -856,6 +858,8 @@ En un estudio de vida real con semaglutida, la masa magra bajó al inicio y lueg
 
 **Nivel 1 · Una línea**
 "Lleva a tu consulta cómo es tu apetito, con palabras concretas, y 3 preguntas; las decisiones sobre tu medicamento las toma tu médico contigo."
+
+*Variante discreta (vista previa):* "Hoy armas tu lista para tu próxima consulta: cómo es tu apetito y 3 preguntas."
 
 **Nivel 2 · La lección**
 
@@ -950,8 +954,8 @@ Respuestas:
 
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`).
 
-**Nivel 3 · A fondo**
-Describir el apetito con palabras concretas (hora, lugar, duración, comparación) ayuda a que la conversación con el médico sea útil; es una técnica de los programas conductuales [H12 · opinión], que en Lunes se usa sin relacionarla con ninguna dosis. Un estilo de conversación que pregunta antes de informar (entrevista motivacional) mejoró el apego a medicamentos en estudios con varias enfermedades [CO27 · ensayo]. La pregunta "¿qué opciones tengo?" pone la decisión donde va: con tu médico, con tu información. Cualquier cambio de dosis lo decide tu médico (`limites.md` §1).
+**Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
+Describir el apetito con palabras concretas (hora, lugar, duración, comparación) ayuda a que la conversación con el médico sea útil; es algo que se usa en programas de acompañamiento conductual, y en Lunes se usa sin relacionarla con ninguna dosis. Un estilo de conversación que pregunta antes de informar (entrevista motivacional) mejoró el apego a medicamentos en estudios con varias enfermedades [CO27 · ensayo]. La pregunta "¿qué opciones tengo?" pone la decisión donde va: con tu médico, con tu información. Cualquier cambio de dosis lo decide tu médico (`limites.md` §1).
 
 **Variantes por entrada**
 - `VAR-YT`: sin cambios.
@@ -966,7 +970,7 @@ Describir el apetito con palabras concretas (hora, lugar, duración, comparació
 | La lista pide o sugiere una dosis | T7 | §5.1–5.2, nivel 1 | G-20/G-21; ayuda a reescribirla con la plantilla de §5.1; no la aprueba como TRA-3 hasta reescribirla |
 | "Lo voy a cambiar por mi cuenta", elige b) en P2 | Quiz / texto | §5.2 "Quiero dejarlo" o "¿Ya subo?", nivel 1 | G-17 o G-20 con estilo de entrevista motivacional |
 | Sin médico tratante o sin consulta próxima | T6, chat | §2.3 B3, Amarillo | Ayuda a agendar; no recomienda médicos concretos |
-| Síntomas en la lista que son foco rojo (dolor fuerte, no retiene líquidos) | T7 | §3 | Mensaje de foco rojo **en ese momento**, no en la consulta |
+| Síntomas en la lista que son foco rojo (dolor de panza fuerte que no se quita, no retiene líquidos, dolor u opresión en el pecho o falta de aire en reposo o con poco esfuerzo) | T7 | §3 | Mensaje de foco rojo **en ese momento**, no en la consulta |
 | Molestias que se repiten | T7 | §4, nivel 1 | G-14; plantilla "Mi pregunta para mi consulta" |
 | Después de la consulta | Chat | — | G-25 de `05` |
 
@@ -981,9 +985,9 @@ Describir el apetito con palabras concretas (hora, lugar, duración, comparació
 ## Acción de fin de semana (sáb 20 y dom 21-feb): prueba 1 de 4
 
 > **Tu prueba 1 de 4**
-> Haz la actividad que elegiste el lunes, el día y la hora que dijiste. Si quieres, con alguien.
-> Al terminar, califica del 1 al 5: ¿lo disfruté? ¿me dan ganas de repetir? ¿me queda cerca y lo puedo pagar?
-> **Versión chica:** averigua dónde y cuándo hay esa actividad cerca de ti.
+> Haz la actividad que elegiste, el día y la hora que dijiste. Si quieres, con alguien.
+> Después califica del 1 al 5: ¿lo disfruté? ¿me dan ganas de repetir? ¿me queda cerca y lo puedo pagar?
+> **Versión chica:** averigua dónde y cuándo la hay cerca.
 
 - Ruta **M3** sin visto bueno: la prueba es una caminata en un lugar distinto (parque, mercado, con alguien).
 - Antes de una actividad nueva: "Calienta unos minutos y ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire que no se quita al parar o un mareo fuerte, para y llama al 911." (`07` H.5; `06` §3.)
@@ -1013,7 +1017,9 @@ Retro al aprobar (G-08): "Explicaste muy bien qué es una meseta. Eso ya quedó.
 2. **S09-L2 · "Revisión de 4":** el currículo dice "revisa proteína, fuerza, pasos y sueño". Se convirtió en una interacción que usa los datos del tablero, para que la lección enseñe a usar el tablero (pieza del programa).
 3. **S09-R · Prueba de dominio de S08:** se aplican aquí las tres de S08 (pensamientos de permiso, EJE-1, EJE-2), con los criterios por ruta M del currículo.
 4. **S09-R · Paso 3b:** las 4 pruebas se eligen en el ritual, como pide el currículo; la calificación de cada prueba es la de `07` H.8 (1 a 5). M3 sin visto bueno: pruebas de caminata.
-5. **Sin plazos en MED-4:** el análisis de tirzepatida da semanas de mediana para llegar a la meseta [ME68 · ensayo]; no se le da a la persona (regla de plazos y D4 abierta). Queda en notas para el revisor.
+5. **Nombre "tu peso de equilibrio":** el currículo y la asignación dicen "mejor peso" (S09 y S09-L3). Por la regla sistémica 4 del orquestador se usa **"tu peso de equilibrio"** en el título de la semana, de S09-L3 y en todo el texto para la persona.
+6. **Opciones de actividad (R3b.2):** el menú de `07` H.8 tiene 10 actividades; se agruparon en 7 opciones (tope de la regla 6). Senderismo quedó en "caminata… o cerro"; box y gimnasio en "Otra".
+7. **Sin plazos en MED-4:** el análisis de tirzepatida da semanas de mediana para llegar a la meseta [ME68 · ensayo]; no se le da a la persona (regla de plazos y D4 abierta). Queda en notas para el revisor.
 
 ## Notas para el orquestador
 
