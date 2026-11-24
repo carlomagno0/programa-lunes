@@ -1,6 +1,6 @@
 # Acompañamiento humano: el coach de Lunes
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional (psicóloga con cédula)` (lo de comida, también nutrióloga con cédula; lo de medicamento y síntomas, médico responsable) · Fecha: 2026-11-23 · Entregable 5 de `00-empieza-aqui/encargo.md`
+Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional (psicóloga con cédula)` (lo de comida, también nutrióloga con cédula; lo de medicamento y síntomas, médico responsable) · Fecha: 2026-11-23 (ajustado 2026-11-24: bienvenida de 15–20 min, coherencia con 06 y 04) · Entregable 5 de `00-empieza-aqui/encargo.md`
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo este documento es **PROPUESTA**. Ningún guion se usa con una persona hasta que lo apruebe la psicóloga con cédula (estilo, emociones, conducta alimentaria) y, en lo que toca medicamento o síntomas, el médico responsable de Lunes. No contiene dosis, ajustes, conversiones ni marcas. No promete kilos ni plazos.
 >
@@ -110,7 +110,7 @@ Horas propuestas: **opinión del diseño, s/d** (no hay estándar en el repo).
 | Mensajes entre semana (dudas, ánimo, recordar su si-entonces) | 5–10 |
 | Documentar | 3–5 |
 | **Subtotal** | **~20–30 min** |
-| Llamadas (S00 de 30 min; S04, S08 y S12 de 15–30 min), derivaciones, reenganche, alertas | variable; se concentra en ciertas semanas |
+| Llamadas (S00 de 15–20 min; S04 y S08 de 15–20 min; S12 de ~30 min), derivaciones, reenganche, alertas | variable; se concentra en ciertas semanas |
 
 Con ~25 min por persona, **30 personas en el núcleo ocupan unas 12–13 h a la semana** solo de contacto directo; con supervisión, llamadas, alertas y días pesados (los lunes), un coach de tiempo completo queda con margen razonable. Una persona en consolidación pesa como 1/3 (contacto quincenal); en mantenimiento, como 1/6.
 
@@ -151,7 +151,7 @@ Abreviaturas: **R** = ritual "Tu lunes"; **PD** = prueba de dominio; ⚠ = objet
 
 | Semana | Contacto (tipo, duración) | Qué revisa | Qué pregunta (ejemplos) | Qué decide | Qué documenta |
 |---|---|---|---|---|---|
-| **S00 · Tu punto de partida** | **Llamada de bienvenida** (video o teléfono, ~30 min, guion §2.3) + mensaje de bienvenida (G-01) | Tamizaje: ruta Verde/Amarillo y banderas (06 §2.4); línea base; entrada (por iniciar / ya en tratamiento / lo dejé); plan del médico en palabras de la persona; PD ⚠ MED-3 (caso de urgencias) | "¿Qué te trajo a Lunes?", "¿Qué te gustaría que fuera distinto en 3 meses?", "Cuando te sales del camino, ¿cómo prefieres que te busque?" | Tamaño de las primeras acciones (COM-B); hora de lección, día de pesaje y canal; **acuerdo de reenganche** (§5.2); si hace falta llamada de la psicóloga (amarillo en F o G, 06 §2.1); plan "a dónde voy si no localizo a mi médico" si B2 salió amarillo | Ficha de inicio (§2.4): ruta, banderas, entrada, para qué (si ya lo dijo), acuerdo de reenganche, PD MED-3 |
+| **S00 · Tu punto de partida** | **Llamada de bienvenida** (video o teléfono, 15–20 min, guion §2.3) + mensajes de bienvenida y de acuerdo de reenganche (G-01, G-01b) | Tamizaje: ruta Verde/Amarillo y banderas (06 §2.4); línea base; entrada (por iniciar / ya en tratamiento / lo dejé); plan del médico en palabras de la persona; PD ⚠ MED-3 (caso de urgencias) | "¿Qué te trajo a Lunes?", "¿Qué te gustaría que fuera distinto en 3 meses?", "Cuando te sales del camino, ¿cómo prefieres que te busque?" | Tamaño de las primeras acciones (COM-B); hora de lección, día de pesaje y canal; **acuerdo de reenganche** (§5.2); si hace falta llamada de la psicóloga (amarillo en F o G, 06 §2.1); plan "a dónde voy si no localizo a mi médico" si B2 salió amarillo | Ficha de inicio (§2.4): ruta, banderas, entrada, para qué (si ya lo dijo), acuerdo de reenganche, PD MED-3 |
 | **S01 · Es una enfermedad, y tienes un para qué** | Respuesta escrita al primer R (G-04 a G-07) + 1 mensaje a mitad de semana | Que el R funcione; primer pesaje (sin comentar número); 2 preguntas nocturnas; pasos sin meta; su **señal de alerta**; PD MED-5 (la tía que dice "nomás cierra la boca") | "¿Qué notaste esta semana en tu hambre?", "¿Para qué lo haces? ¿Y eso para qué?" | Si aparece lenguaje de vergüenza ("no sirvo") → nivel 1 de 06 §6.2; si sale desesperanza → 06 §6.3 | R hecho sí/no; PD; señal de alerta; "mi para qué" |
 | **S02 · Tu medicamento** | Respuesta al R + **revisión de todas las respuestas de la PD** (currículo C2) | Registro de síntomas con comidas; si tiene su instructivo; si su médico o personal de salud **ya revisó su técnica**; PD ⚠ MED-1/2/3 (3 casos) | "¿Cómo se ha sentido tu cuerpo esta semana?", "¿Alguien de tu equipo de salud ya vio cómo te aplicas?" | Corrige esa semana un error en (a) o (b) (G-09); si la técnica no la ha revisado nadie → preparar la pregunta para su consulta (G-24); cualquier foco rojo → 06 §3 | PD con resultado por caso; técnica revisada sí/no; derivaciones |
 | **S03 · Comer con poca hambre** | Respuesta al R + revisión de PD | Proteína en cada comida (sí/no), veces que come al día, agua; PD ⚠ NUT-6 (foto o descripción + caso de náusea) | "¿Cuántas veces comiste ayer? ¿Hubo proteína?", "¿Qué te costó más?" | Si come menos de 2 veces al día varios días o casi sin proteína → **derivación a nutrióloga** (§6); con mareo o debilidad → médico (06 §4) | PD; comidas/día promedio; bandera "come muy poco" |
@@ -173,21 +173,20 @@ Abreviaturas: **R** = ritual "Tu lunes"; **PD** = prueba de dominio; ⚠ = objet
 
 Las llamadas siguen el mismo esqueleto: **saludo y permiso → la persona cuenta → el coach resume → (con permiso) informa → acuerdan → cierre con "cuándo pedir ayuda"**. Son guías, no un texto para leer en voz alta.
 
-#### Llamada de bienvenida (S00, ~30 min)
+#### Llamada de bienvenida (S00, 15–20 min)
 
-> Nota de coherencia: 06 §2.1 punto 6 propone esta llamada de 15–20 min; el mapa y el currículo, de ~30 min. Aquí se propone **30 min** porque además del tamizaje se arma el acuerdo de reenganche y se eligen horarios. Si Carlo prefiere 15–20, se quitan los bloques 4 y 5 y se hacen por mensaje. Ver §11 A6.
+Duración alineada con 06 §2.1 punto 6. Va **después** del formulario de tamizaje (que empieza con el bloque M de consentimiento, canal, contacto de emergencia y ciudad, 06 §2.3) y de la revisión humana de banderas. Si hubo amarillo en F o G, la psicóloga hace además su propia llamada (06 §2.1). Lo que no cabe en la llamada (horarios finos, acuerdo de reenganche completo) se termina por mensaje (G-01, parte 2 y G-01b).
 
 | Bloque | Min | Qué se dice o se pregunta |
 |---|---|---|
-| 1. Presentarse | 2 | "Hola, [Nombre]. Soy [Nombre del coach], voy a ser tu coach en Lunes. Gracias por darte este tiempo. ¿Es buen momento para platicar unos 30 minutos? ¿Estás en un lugar donde puedas hablar con calma?" |
-| 2. Qué soy y qué no | 3 | "Te cuento rápido qué hago yo: te acompaño con tus hábitos de comida, movimiento y con tu semana. Lo que tiene que ver con tu medicamento y tu dosis lo decide tu médico; yo no lo cambio ni lo recomiendo. Tampoco doy terapia: si en algún momento la necesitas, te conecto con [psicóloga aliada — por confirmar]. ¿Te hace sentido?" |
-| 3. Su historia | 8 | "¿Qué te trajo a Lunes?" · "¿Qué has intentado antes? ¿Qué te ha funcionado aunque sea un poco?" · "¿Qué te dijo tu médico de tu tratamiento, con tus palabras?" · (Reflejar y resumir: "Entonces, si te entendí bien…") |
-| 4. Lo que le importa | 5 | "Si en tres meses algo fuera distinto en tu vida diaria, ¿qué te gustaría que fuera?" · "Del 0 al 10, ¿qué tan importante es para ti ahora? ¿Por qué un [número] y no un número más bajo?" (evoca sus razones, §3.3) |
-| 5. Cómo vivir el programa | 5 | Hora de la lección, día de pesaje, canal (texto o audio), si el celular es solo suyo y si quiere vista previa discreta (06 M1). **Acuerdo de reenganche** (§5.2): "Si dejas de entrar unos días, ¿cómo prefieres que te busque? ¿Hay algo que no te gustaría que te dijera?" |
-| 6. Seguridad | 4 | "Algo muy importante: Lunes no es un servicio de urgencias. Si un día tienes un dolor de panza muy fuerte que no se quita, o te pasa algo grave, ¿qué harías?" (teach-back de MED-3; si contesta "te escribo a ti", se explica otra vez y se repite la pregunta, 06 §2.2). "Mi horario es [horario]. Fuera de ese horario te llega un mensaje automático con el 911 y [línea de crisis — por confirmar]." Si hubo banderas en el tamizaje: "En tu cuestionario mencionaste [tema]. ¿Me cuentas un poco más?" → ruta de 06 |
-| 7. Primer paso y cierre | 3 | "Esta semana solo te pido dos cosas chiquitas: contar tus pasos 3 días sin cambiar nada y contestar unas preguntas cortas sobre tus antojos. ¿Te late?" · Resumen de lo acordado · "El lunes [fecha] es tu primer 'Tu lunes'. Ahí te leo. Gracias por la confianza." |
+| 1. Presentarse | 1 | "Hola, [Nombre]. Soy [Nombre del coach], voy a ser tu coach en Lunes. Gracias por darte este tiempo. ¿Es buen momento para platicar unos 15 o 20 minutos? ¿Estás en un lugar donde puedas hablar con calma?" |
+| 2. Qué soy y qué no | 2 | "Te cuento rápido qué hago yo: te acompaño con tus hábitos de comida, movimiento y con tu semana. Lo que tiene que ver con tu medicamento y tu dosis lo decide tu médico; yo no lo cambio ni lo recomiendo. Tampoco doy terapia: si en algún momento la necesitas, te conecto con [psicóloga aliada — por confirmar]. ¿Te hace sentido?" |
+| 3. Su historia y lo que le importa | 6 | "¿Qué te trajo a Lunes?" · "¿Qué te dijo tu médico de tu tratamiento, con tus palabras?" · "Si en tres meses algo fuera distinto en tu vida diaria, ¿qué te gustaría que fuera?" · (Reflejar y resumir: "Entonces, si te entendí bien…"). La escala del 0 al 10 (§3.3) queda para el primer "Tu lunes" si no da tiempo |
+| 4. Seguridad | 4 | "Algo muy importante: Lunes no es un servicio de urgencias. Si un día tienes un dolor de panza muy fuerte que no se quita, o te pasa algo grave, ¿qué harías?" (teach-back de MED-3; si contesta "te escribo a ti", se explica otra vez y se repite la pregunta, 06 §2.2). "Mi horario es [horario]. Si escribes fuera de horario te llega un mensaje automático con el 911 y [línea de crisis — por confirmar]. Si lo que escribes es que estás en peligro, el mensaje es otro y [si hay guardia: avisa a la persona de guardia de Lunes] [si no hay guardia: fuera de horario nadie de Lunes lo lee, por eso es tan importante llamar al 911]" (06 §1.1, §7.5, D3). Si hubo banderas en el tamizaje: "En tu cuestionario mencionaste [tema]. ¿Me cuentas un poco más?" → ruta de 06 |
+| 5. Cómo vivir el programa | 3 | Hora de la lección, día de pesaje y si prefiere texto o audio. "Si dejas de entrar unos días, ¿cómo prefieres que te busque?" (lo demás del acuerdo de reenganche, §5.2, por mensaje) |
+| 6. Primer paso y cierre | 2 | "Esta semana solo te pido dos cosas chiquitas: contar tus pasos 3 días sin cambiar nada y contestar unas preguntas cortas sobre tus antojos. ¿Te late?" · Resumen de lo acordado · "El lunes [fecha] es tu primer 'Tu lunes'. Ahí te leo. Gracias por la confianza." |
 
-**Después de la llamada:** mensaje con el resumen escrito (G-01, parte 2) y ficha de inicio (§2.4).
+**Después de la llamada:** mensaje con el resumen escrito (G-01, parte 2), el acuerdo de reenganche (G-01b) y ficha de inicio (§2.4).
 
 #### Llamadas de cierre de fase (S04 y S08, 15–20 min)
 
@@ -378,9 +377,9 @@ Parte 1, el día que entra:
 > Mi trabajo es acompañarte con tus hábitos de comida y movimiento y con tu semana. Tu medicamento y tu dosis los ve tu médico; yo no los cambio ni los recomiendo. Tampoco doy terapia: si la necesitas, te conecto con nuestra psicóloga."
 
 > "Te respondo en [horario]. Lunes no es un servicio de urgencias: si tienes una emergencia médica o piensas en hacerte daño, llama al 911 o ve a urgencias. Algunos mensajes de Lunes son automáticos (recordatorios, el aviso de fuera de horario); siempre dicen 'Mensaje automático de Lunes' para que sepas que no soy yo.
-> ¿Qué día y hora te acomoda para una llamada de 30 minutos para conocernos?"
+> ¿Qué día y hora te acomoda para una llamada de 15 a 20 minutos para conocernos?"
 
-*(El aviso de urgencias es el mensaje modelo de 06 §1.1; si Carlo decide no tener guardia, se agrega la frase de 06 §1.1 sobre que fuera de horario nadie lee los mensajes.)*
+*(El aviso de urgencias es el mensaje modelo de 06 §1.1. Si Carlo decide no tener guardia (06 D3), se agrega literal la frase de 06 §1.1: "Fuera de nuestro horario [por confirmar] nadie de Lunes lee los mensajes, ni siquiera si escribes que estás en peligro. En ese caso llama al 911 o a [línea de crisis — por confirmar]." Es la misma que ya aceptó en el consentimiento M3.)*
 
 Parte 2, después de la llamada:
 
@@ -390,6 +389,14 @@ Parte 2, después de la llamada:
 > - Esta semana: contar tus pasos 3 días sin cambiar nada y contestar las preguntas de antojos.
 > - Si dejas de entrar unos días, te escribo [como acordamos].
 > Nos leemos el lunes."
+
+**G-01b · Acuerdo de reenganche (por mensaje, después de la llamada)**
+
+> "Una última cosa para cuidarte bien, [Nombre]. Si un día dejas de entrar, ¿cómo prefieres que te busque?
+> 1. Mensaje de texto o audio
+> 2. Más directo o más suave
+> 3. ¿Hay algo que no te gustaría que te dijera?
+> Y para tu primer 'Tu lunes': piensa a quién le avisarías tú si notas que te estás alejando del programa."
 
 Variantes por entrada (una línea más en la parte 1):
 
@@ -801,10 +808,11 @@ Variante si la persona no quiere seguir en consolidación:
 
 ### 5.1 Principios
 
-1. **Lo hace una persona.** El reenganche lo escribe el coach con un mensaje humano, no una plantilla de "¡no te rindas!" (06 §6.4). Los recordatorios automáticos de lección **se apagan a los 3 días sin entrar** para que no se junten automáticos y coach (sería acoso).
+1. **Lo hace una persona.** El reenganche lo escribe el coach con un mensaje humano, no una plantilla de "¡no te rindas!" (06 §6.4). Lo único automático es la **tarjeta de regreso** del día 3 que define el motor de hábitos (`04-motor-de-habitos.md` §5.4, RE-1), y lleva la etiqueta "Mensaje automático de Lunes:" (§1.2). Después de eso, los recordatorios automáticos de lección **se apagan** para que no se junten automáticos y coach (sería acoso).
+1b. **Coherencia con el motor (04 §5.4–5.5).** Los días cuentan igual que en 04: días hábiles sin registro base **ni** mensaje de la persona, **sin** pausa avisada. Las reglas RE-1 a RE-8 de 04 son la versión del sistema; esta sección es la versión del coach (quién escribe y qué dice).
 2. **Nunca retención disfrazada de salud.** No se dice "si dejas el programa vas a recuperar el peso", "tu salud depende de que sigas", "no te rindas" ni "inténtalo un mes más" (`limites.md` §4; Noom lo hace el día de cobro, `04-benchmark-noom/…` §3.12 #9). Ningún mensaje de reenganche menciona pagos; si hay algo de cobro, va aparte y etiquetado.
 3. **Se ofrece pausar y salir, no solo volver.** Salir es una opción válida y se dice cómo.
-4. **Se detiene.** Máximo **4 mensajes en 30 días**. Si la persona dice "no", "después" o "ya no", se respeta en ese momento.
+4. **Se detiene.** Máximo **4 mensajes del coach en 30 días** (propuesta de este archivo; 04 propone seguir con un mensaje mensual de "puerta abierta": decisión de Carlo, §11 A8). Si la persona escribe **"ALTO"** (la palabra que usa 04) o dice "no", "después" o "ya no", se respeta en ese momento y se confirma una sola vez.
 5. **Primero, seguridad.** Si la persona dejó de entrar **después de un mensaje negativo**, con una alerta abierta o con un foco rojo reciente, **no es reenganche: es seguimiento de 06** (06 §6.4 "Registro y actividad", §7.1 paso 8 y §8.3 "no localizable"). La escalera de abajo es para inactividad sin señales de riesgo.
 6. **Faltar no se castiga.** La lección espera donde se quedó; no hay rachas que se pierden (mapa §4.4 reglas 2 y 3).
 
@@ -823,11 +831,16 @@ El coach adapta las palabras de abajo a ese acuerdo. El contenido (ofrecer retom
 
 | Días sin entrar ni contestar | Quién escribe | Canal | Qué dice (literal abajo) | Qué ofrece | Qué pasa después |
 |---|---|---|---|---|---|
-| **3 días** | Coach | WhatsApp, texto (o audio si lo acordó) | R-1 | Retomar donde se quedó | Se apagan los recordatorios automáticos de lección; el ritual del lunes sigue disponible |
+| **En S01–S02:** 2 días seguidos sin registro, o ≤3 días con registro en la semana | Coach | WhatsApp, texto + oferta de llamada de 10 min | R-0 | Registro "cortito" (04) y COM-B (G-06) | Alerta temprana RE-3 de 04: las primeras dos semanas son las más frágiles |
+| **3 días** | Sistema (tarjeta de regreso **etiquetada** como automática, texto de 04 §5.4) **+ coach** ≤24 h hábiles | WhatsApp, texto (o audio si lo acordó) | R-1 | Retomar donde se quedó | Se apagan los recordatorios automáticos de lección; el ritual del lunes sigue disponible |
 | **7 días** | Coach | WhatsApp, texto | R-2 | Retomar en chiquito, pausar o salir | Si elige pausa → R-P |
 | **14 días** | Coach | WhatsApp, texto + ofrecer llamada de 10 min (si lo acordó) | R-3 | Seguir desde donde se quedó, saltar a la semana de su grupo con resumen (módulo RR4), pausar o salir (mapa §4.4 regla 3) | Se avisa a supervisión en la reunión semanal |
-| **30 días** | Coach | WhatsApp, texto | R-4 (último) | Puerta abierta; cómo volver o darse de baja | **Se detiene.** No hay más mensajes de reenganche. Estado: "inactiva" |
+| **30 días** | Coach | WhatsApp, texto | R-4 (último) | Puerta abierta; cómo volver o darse de baja | **Se detiene** (opción B de §11 A8). No hay más mensajes de reenganche. Estado: "inactiva". *(04 RE-6 agrega un mensaje a los 21 días y uno mensual después de 30: si Carlo elige esa opción, se usa R-4 sin la frase "último mensaje" y el mensual de 04)* |
 | Después de 30 días | — | — | Nada, salvo que la persona escriba | — | Única excepción: la invitación a la medición de 6 o 12 meses, **solo** si dio el consentimiento de evaluación (06 §10.1, consentimiento 5), una vez, etiquetada como "Evaluación de Lunes", opcional |
+
+**R-0 · Alerta temprana (S01–S02)**
+
+> "Hola, [Nombre]. Soy [Nombre del coach]. Vi que estos días el registro se quedó a medias y es de lo más normal al empezar. ¿Qué se te ha complicado? Si te sirve, lo hacemos más cortito, o platicamos 10 minutos y lo acomodamos a tu día."
 
 **R-1 · 3 días**
 
@@ -853,7 +866,7 @@ Variante si hace 3 días tuvo una semana difícil: "Me quedé pensando en lo que
 **R-4 · 30 días (último)**
 
 > "Hola, [Nombre]. Este es mi último mensaje por ahora, para no llenarte el teléfono.
-> Si un día quieres volver, escribe 'volver' y retomamos desde donde tú quieras. Si prefieres darte de baja, escribe 'baja' y te explico qué pasa con tus datos.
+> Si un día quieres volver, escribe 'volver' y retomamos desde donde tú quieras. Si prefieres que no te escribamos más, escribe 'ALTO'; si quieres darte de baja, escribe 'baja' y te explico qué pasa con tus datos.
 > Gracias por el tiempo que compartimos. Te mando un abrazo."
 
 **R-P · Si elige pausa**
@@ -862,7 +875,10 @@ Variante si hace 3 días tuvo una semana difícil: "Me quedé pensando en lo que
 
 **R-S · Si quiere salir**
 
-> "Gracias por decírmelo, [Nombre]. Lo respeto. Te doy de baja de los mensajes y en [plazo] te llega cómo pedir que borremos o te entreguemos tus datos. Si un día quieres volver, aquí estamos. Que te vaya muy bien."
+> "Gracias por decírmelo, [Nombre]. Lo respeto. Te doy de baja de los mensajes y en [plazo] te llega cómo pedir que borremos o te entreguemos tus datos. Si un día quieres volver, aquí estamos.
+> Solo una cosa, por tu seguridad: tu tratamiento lo sigues viendo con tu médico, y si un día tienes un síntoma fuerte, ve a urgencias. Que te vaya muy bien."
+
+Opcional, una sola vez y sin insistir (04 RE-7): "Si quieres, ¿me cuentas qué no te funcionó? Nos ayuda a mejorar." Sin ofertas, descuentos ni "inténtalo un poco más".
 
 *(Lo que pasa con los datos lo define el aviso de privacidad, pendiente de abogado sanitario.)*
 
@@ -877,6 +893,7 @@ La primera pieza que ve es la tarjeta de regreso (verbo *Volver*, mapa §4.4 reg
 | Situación | Qué se hace en su lugar |
 |---|---|
 | Dejó de entrar después de expresar malestar, desesperanza o ideas de daño | 06 §6.3 y §7: el coach escribe el mismo día con cuidado; si no contesta y era nivel 2–3, **supervisión decide** (06 §8.3, "no localizable") |
+| Dejó de contestar después de una señal de salud o de ánimo en el registro (molestia fuerte, "No" en líquidos, ánimo ≤3, "me sentí mal de ánimo") | 04 RE-2: **no se espera a los 3 días**; el coach escribe al día hábil siguiente (≤4 h hábiles si la señal fue de nivel 2) y, si era de salud, pregunta directo si ya la vio su médico |
 | Tiene una alerta o derivación abierta | Seguimiento de 06; se pausan los mensajes automáticos de motivación y reenganche (06 §1.6) |
 | Reportó un foco rojo y no ha vuelto a escribir | Seguimiento a 24 h y 72 h de 06 §3 (G-15) |
 | Está hospitalizada o en recuperación (ella o su familia avisó) | Pausa acordada; un mensaje cálido sin pedir nada |
@@ -1004,7 +1021,7 @@ Regla de 06 §6.4: **responde breve y cálido en el grupo, y sigue por privado. 
 | Qué se publica | En el grupo (literal) | Por privado |
 |---|---|---|
 | Malestar emocional (nivel 1–2) | "Gracias por compartirlo, [Nombre]. Te escribo por privado ahorita." | Sigue 06 §6.2 |
-| Riesgo de vida (nivel 3) | "[Nombre], te escribo ya por privado. Si estás en peligro, llama al 911." | **06 §7** de inmediato. Se avisa a supervisión |
+| Riesgo de vida (nivel 3) | "[Nombre], te escribo ya por privado. Si estás en peligro, llama al 911." | **06 §7** de inmediato, incluido el **plan de seguridad mínimo** antes de cerrar la conversación (06 §7.1 paso 5). Se avisa a supervisión. Fuera de horario, un chat de grupo **no** dispara la respuesta automática de crisis de 06 §7.5: otra razón para la opción C de §11 A3 |
 | Foco rojo físico | "[Nombre], eso necesita revisión hoy. Por favor ve a urgencias o llama a tu médico. Te escribo por privado." | Mensaje modelo de 06 §3 |
 | Después de un caso de riesgo, para el resto | "Ya estoy en contacto con [Nombre]. Gracias por su cariño. Si a alguien le movió esto, escríbanme por privado." | Atender a quien escriba |
 
@@ -1108,9 +1125,9 @@ Rúbrica propia y sencilla. *Existen instrumentos validados para medir fidelidad
 | **A3** | **¿Hay grupos de pares?** | A: no en la cohorte cero · B: grupo de 8 por WhatsApp, moderado por el coach · C: **sesión grupal opcional por videollamada cada 15 días** (45–60 min, 8 personas, moderada por el coach; la primera con la psicóloga), sin chat de grupo | **C en la cohorte cero.** Se prueba si el grupo ayuda sin el riesgo de un chat abierto fuera de horario ni de exponer teléfonos. B se evalúa para la cohorte de pago si C funciona y el abogado aprueba la privacidad |
 | **A4** | **Quién supervisa al coach** | A: psicóloga aliada (semanal, estilo y emociones) + nutrióloga (cada 15 días) + médico responsable en la revisión de incidentes · B: tú supervisas todo · C: supervisión externa | **A.** Tú quedas como dueño de la operación y médico responsable si así lo decides (06 D1), pero la supervisión del estilo y de lo emocional es de psicología (`limites.md` §2) |
 | **A5** | **Perfil del coach** | A: licenciatura de salud o conducta (nutrición, psicología, enfermería, trabajo social), sin funciones clínicas en el papel de coach · B: coach de salud certificado sin licenciatura de salud · C: persona que vivió el tratamiento (par) como apoyo en grupos | **A para 2027.** Facilita reconocer lo que no le toca y derivar a tiempo. C puede sumarse después en grupos, con formación y sin dar testimonios de kilos (`limites.md` §4). La situación legal del coaching está pendiente de abogado (`decisiones.md`, abierta 8) |
-| **A6** | **Llamadas** (y duración de la bienvenida) | A: las 4 obligatorias, bienvenida de 30 min · B: bienvenida de 30 min obligatoria; S04, S08 y S12 se ofrecen siempre con opción de hacerlas por mensaje o audio · C: bienvenida de 15–20 min (como 06 §2.1) y las demás por mensaje | **B.** La bienvenida es donde se gana la confianza y se arma la seguridad; las de cierre se adaptan a la persona sin perder el contenido. Hay que alinear la duración con 06 §2.1 |
+| **A6** | **Llamadas** | A: las 4 obligatorias · B: bienvenida (15–20 min) obligatoria; S04, S08 y S12 se ofrecen siempre, con opción de hacerlas por mensaje o audio · C: solo la bienvenida; el resto por mensaje | **B.** La bienvenida es donde se gana la confianza y se arma la seguridad (06 §2.1 la fija en 15–20 min); las de cierre se adaptan a la persona sin perder el contenido. La de S12 se propone de ~30 min porque cierra el núcleo |
 | **A7** | **Revisión de conversaciones por supervisión** | A: incluida en el consentimiento de acompañamiento (la persona lo sabe desde S00) · B: consentimiento aparte, opcional · C: sin revisión | **A**, y uso para capacitación con consentimiento aparte. Sin revisión no hay control de calidad ni de seguridad. Pendiente de abogado |
-| **A8** | **Hasta cuándo dura la escalera de reenganche** | A: 14 días (2 mensajes) · B: **30 días (4 mensajes)** · C: 60 días (5 mensajes) | **B.** Respeta el mapa (§4.4: 3 días y 2 semanas), da tiempo a quien tuvo un mes difícil y se detiene antes de sentirse acoso |
+| **A8** | **Hasta cuándo dura la escalera de reenganche** | A: 14 días (3 mensajes del coach) · B: **30 días (4 mensajes) y se detiene** · C: la de `04-motor-de-habitos.md` §5.4: mensajes a 21 y 30 días y luego uno mensual de "puerta abierta" hasta que vuelva o escriba "ALTO" | **B.** Respeta el mapa (§4.4: 3 días y 2 semanas), da tiempo a quien tuvo un mes difícil y se detiene antes de sentirse acoso. C deja la puerta más abierta, pero un mensaje mensual sin fin a quien no contesta se puede sentir como retención. Hay que elegir una y alinear 04 y 05 |
 
 ---
 
@@ -1118,13 +1135,16 @@ Rúbrica propia y sencilla. *Existen instrumentos validados para medir fidelidad
 
 ### Coherencia con 06 (puntos a vigilar mientras 06 se ajusta)
 
-1. **Duración de la llamada de bienvenida:** 06 §2.1 punto 6 dice 15–20 min; el mapa §4.1 y el currículo S00 dicen ~30 min. Aquí se usa 30 min y se deja como decisión A6.
+1. **Duración de la llamada de bienvenida:** se alineó con 06 §2.1 punto 6 (15–20 min). **El mapa §4.1 y el currículo S00 todavía dicen ~30 min**: hay que corregirlos.
 2. **Estados de derivación:** el encargo de este archivo pedía abierta/aceptada/cerrada; se usan los 6 estados de 06 §8.3 (abierta, enviada, recibida, aceptada, cerrada, rechazada/no localizable) para no contradecir.
 3. **Reenganche y alertas:** este archivo depende de 06 §1.6 (se pausan automáticos y reenganche con alerta abierta) y de 06 §6.4 (el reenganche lo hace una persona). Si 06 cambia esas reglas, hay que revisar §5.
 4. **Guiones de dosis:** G-17 a G-21 abren con estilo motivacional y **reutilizan el texto de 06 §5.2 sin cambiarlo**. Si 06 cambia ese texto, G-19 (que lo copia literal) se actualiza.
 5. **Mensaje de bienvenida:** G-01 incluye el aviso de urgencias de 06 §1.1. Si Carlo elige no tener guardia (06 D3), hay que agregar la frase de 06 §1.1 y del consentimiento M3.
 6. **Umbrales de ánimo** (≤3/10 dos semanas, caída de 4 puntos) y **tiempos** (≤24 h hábiles, ≤4 h, ≤15 min) se toman de 06 §6.2, §6.4 y §8.1.
 7. **Derivaciones no urgentes:** las urgencias "programada / pronto / mismo día" de §6.1 son propuesta de este archivo; deben coincidir con lo que fije la psicóloga y el médico responsable en 06.
+8. **Crisis fuera de horario, guardia y plan de seguridad:** este archivo no repite 06 §7; remite a él. La llamada de bienvenida (§2.3 bloque 4) y G-01 explican la respuesta automática distinta para crisis (06 §7.5) y las dos variantes con o sin guardia (06 D3). El consentimiento M3 y el contacto de emergencia M2 se recaban antes de la llamada (bloque M al inicio del formulario, 06 §2.3).
+9. **Coherencia con `04-motor-de-habitos.md`:** la escalera de §5 usa los disparadores de 04 §5.4–5.5 (RE-1 a RE-8) y la palabra "ALTO". **Diferencia abierta:** 04 sigue con mensajes a 21 días y uno mensual de "puerta abierta"; aquí se propone detenerse a los 30 días (decisión §11 A8). Además, el texto del día 3 en 04 empieza con "Hola, [nombre]" y sale del sistema: debe llevar la etiqueta "Mensaje automático de Lunes:" (§1.2 de este archivo).
+10. **Nombre de la pieza de comida:** este archivo dice "proteína" en minúscula (no usa nombres de piezas). En 04 §2.9 (M-RD-04: "Tu Fuerza vino sobre todo…") y en la tabla del tablero del coach (04 §2.12, "escalón de Fuerza") queda el nombre viejo de la pieza; ahora es "Proteína".
 
 ### Fuentes
 

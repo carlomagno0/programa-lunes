@@ -16,6 +16,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 - **Qué hice:** diseñé el "motor" que corre debajo de las lecciones: qué registra la persona cada día (menos de 1 minuto, con botones por WhatsApp), qué registra cada lunes, cuándo hace el registro detallado de macros y kcal, qué acción hace cada semana en tres tamaños, cómo suben las metas de pasos, caminata, fuerza, proteína y agua, qué pasa si no se cumple, qué pasa si deja de contestar, su plan SOS, el mapa de antojos, cómo se celebra y qué señales mandan a una persona.
 - **Idea central:** registrar poco, que una persona lo lea y que la persona reciba algo útil al momento. **Nada se pierde ni se reinicia.** No hay rachas: contamos en positivo las **semanas con tu acción**, y la versión chica de un día difícil cuenta igual.
+- **Movimiento seguro primero:** cada persona tiene una ruta de movimiento del tamizaje (M1 todo · M2 adaptado, fuerza solo niveles 1–2 · M3 metas congeladas y sin fuerza hasta el visto bueno de su médico). Dolor u opresión en el pecho o falta de aire que no se quita al parar → urgencias o 911, siempre.
 - **Lo que cambia con GLP-1:** el registro vigila que la persona **coma suficiente y con proteína**, no que coma menos. Los síntomas se registran junto con la comida para aprender qué le cae bien. Un cambio o pausa que indicó su médico congela las metas, no las baja, y no cuenta como fallar.
 - **Te pido decidir 11 cosas (§11).** Las urgentes para el 14-dic: nombre de la mecánica de constancia, hora del registro, peso semanal o diario, cuándo empieza la meta de pasos y qué herramienta usamos para macros y kcal.
 
@@ -82,8 +83,8 @@ Para no cargar a la persona desde el día 1, el registro base se arma pieza por 
 | Semana | Se agrega al registro | Viene de |
 |---|---|---|
 | S00 | Pasos (3 días, sin cambiar nada) + mapa de antojos corto | Currículo S00 |
-| S01 | Pasos diarios (línea base de 7 días) + 2 preguntas nocturnas · Primer registro semanal (peso, ánimo, medicamento) | Currículo S01; `07` H.3 |
-| S02 | Molestias con comida (forma completa 4 días; luego cuando haya molestia) · **Primera meta de pasos o minutos** (si Carlo elige MH4-A) | Currículo S02; `07` F.8; `07` H.3–H.4 |
+| S01 | Pasos diarios (línea base con S00) + 2 preguntas nocturnas · Primer registro semanal (peso, **ánimo de 0 a 10, cada semana desde aquí**, medicamento) | Currículo S01; `07` H.3 |
+| S02 | Molestias con comida (forma completa 4 días; luego cuando haya molestia) · **Primera meta: +300 pasos o 10 min/día** (§4.1–4.2) | Currículo S02; `07` F.8; `07` H.3–H.4 |
 | S03 | Proteína por comida + agua | Currículo S03 |
 | S04 | Sesiones de fuerza (los días que la persona planeó) | Currículo S04; `07` H.5 |
 | S05 | Registro detallado 3 días | Currículo S05; mapa §10 |
@@ -102,7 +103,7 @@ Para no cargar a la persona desde el día 1, el registro base se arma pieza por 
 | RB-1 Proteína por comida | ¿En cuáles comidas de hoy hubo proteína? (equivale a "¿hubo proteína en esta comida?" para cada comida, en un solo toque) | Lista de 10 opciones (abajo) | S03 | Escalera de proteína (§4.4); señal "casi no comí" (§9) |
 | RB-2 Agua | ¿Cuántos vasos de agua o líquidos sin azúcar tomaste hoy? | Lista: 0–2 · 3–4 · 5–6 · 7–8 · 9 o más | S03 | Escalera de agua (§4.5) |
 | RB-3 Pasos **o** minutos (una sola métrica, la que eligió) | ¿Cuántos pasos marca tu celular hoy? / ¿Cuántos minutos caminaste o te moviste hoy? | Número escrito · o lista de minutos: 0 · 1–9 · 10–19 · 20–29 · 30–39 · 40 o más · botones "No lo vi" / "No uso contador" | S00 (pasos) | Metas de pasos o caminata (§4.1–4.2) |
-| RB-4 Molestias con comida (FUN-3) | ¿Tuviste alguna molestia hoy? | Botones: No · Sí · Ya te conté. Si "Sí": cuál, qué tan fuerte, con qué comida, y si tolera líquidos | S02 | Listas "me cae bien / con cuidado" (`07` F.8); rutas de `06` §3–§4 |
+| RB-4 Molestias con comida (FUN-3) | ¿Tuviste alguna molestia hoy? | Botones: No · Sí · Ya te conté. Si "Sí": cuál, qué tan fuerte, con qué comida, y si tolera líquidos | S02 | Listas "Me cae bien / Para probar distinto" (`07` F.8); rutas de `06` §3–§4 |
 | RB-5 Ejercicio de fuerza, solo los días que planeó | Hoy tocaba tu rutina de fuerza. ¿Cómo te fue? | Botones: La hice completa · Hice la versión chica · Hoy no | S04 | Reglas de fuerza (§4.3) |
 | RB-6 Pregunta nocturna 1 | Hoy, ¿hiciste algo por tu para qué? | Botones: Sí · Un poquito · Hoy no | S01 | Constancia (§5), señales SOS (§6) |
 | RB-7 Pregunta nocturna 2 | ¿Cómo te trataste hoy? | Botones: Con paciencia · Normal · Muy duro conmigo | S01 | Señales de ánimo y autocrítica (§9) |
@@ -131,7 +132,7 @@ Si elige 10: "¿En cuántas de tus comidas de hoy hubo proteína?" · botones: N
 
 **Hora:** la elige la persona en la llamada de bienvenida (S00) y la puede cambiar cuando quiera escribiendo "hora". Sugerencia por defecto: 9:00 p. m. (decisión MH2). Si elige una hora temprana (p. ej. 7 p. m.), los pasos se registran "hasta ahorita" y está bien.
 
-**Vista previa discreta:** la primera línea de cada mensaje no dice "peso", "medicamento", "obesidad" ni "Lunes" si la persona pidió vista previa discreta (`06` bloque M1).
+**Vista previa discreta:** la primera línea de cada mensaje no dice "peso", "medicamento", "obesidad" ni "Lunes" si la persona pidió vista previa discreta (`06` §2.3, bloque M, pregunta M1).
 
 **Flujo completo (S04 en adelante; antes, solo las piezas encendidas):**
 
@@ -165,7 +166,10 @@ Si elige 10: "¿En cuántas de tus comidas de hoy hubo proteína?" · botones: N
 > "Hoy tocaba tu rutina de fuerza. ¿Cómo te fue?"
 > Botones: **La hice completa** · **Hice la versión chica** · **Hoy no**
 > Si la hizo: "¿Llegaste al número más alto de repeticiones en todas las series?" **Sí** · **No** · **Me dolió algo**
-> Si "Me dolió algo" → (lista) Rodilla o cadera · Espalda · Hombro · Pecho o falta de aire · Mareo · Otro. "Pecho o falta de aire" o "Mareo" → mensaje de `06` §3 (dolor de pecho / desmayo).
+> Si "Me dolió algo" → (lista) Rodilla o cadera · Espalda · Hombro · Dolor u opresión en el pecho, o falta de aire · Mareo o desmayo · Otro.
+> - **"Dolor u opresión en el pecho, o falta de aire"** → se interrumpe el registro y sale de inmediato: **"Si el dolor u opresión en el pecho o la falta de aire no se quita al parar, ve a urgencias o llama al 911 ahora. No esperes a que te contestemos."** + alerta de nivel 3 al coach (`06` §3). Nunca "avísanos" o "coméntalo después".
+> - "Mareo o desmayo" → mensaje de `06` §3 (desmayo).
+> - Rodilla, cadera, espalda u hombro → coach ≤24 h hábiles; versión adaptada de `07` H.5 (R-FUE-6).
 
 > **M-RB-07 · Pregunta nocturna 1**
 > "Hoy, ¿hiciste algo por tu para qué?"
@@ -217,7 +221,7 @@ Ocupa unos 3 minutos al inicio del ritual (mapa §3.2, paso 1). Se hace por What
 |---|---|---|---|---|
 | RS-1 Peso | "Si hoy te pesaste, ¿cuánto marcó tu báscula? Escribe el número." | Número · botones **Hoy no me pesé** · **Prefiero no pesarme por ahora** | Cada semana desde S01 (día de pesaje que eligió; lunes por defecto) | Procedimiento: mismo día, al despertar, después de ir al baño, misma báscula, ropa ligera (opinión; lo valida el médico). Pesarse diario es opcional (MH3). **Si el tamizaje marcó conducta alimentaria (bloque F), la psicóloga decide si se pesa y cómo** (mapa §10). |
 | RS-2 Cintura | "Hoy toca medir tu cintura. ¿Cuántos centímetros marcó?" | Número · **Hoy no pude** | S00, S09, S12, S24 y a los 12 meses | Procedimiento casero: s/d, lo define el médico (mapa PRO-2) |
-| RS-3 Ánimo | "Del 0 al 10, ¿cómo estuvo tu ánimo esta semana? 0 es muy mal, 10 es muy bien. Escribe el número." | Número 0–10 | Cada semana | Umbrales de `06` §6.4 (§9). Instrumento completo en S04, S08 y S12: lo define psicología (formulario web, no WhatsApp) |
+| RS-3 Ánimo | "Del 0 al 10, ¿cómo estuvo tu ánimo esta semana? 0 es muy mal, 10 es muy bien. Escribe el número." | Número 0–10 | **Cada semana en "Tu lunes"**, desde S01 y también en consolidación y mantenimiento | Umbrales de `06` §6.4 (§9). Instrumento completo en S04, S08 y S12: lo define psicología (formulario web, no WhatsApp) |
 | RS-4 Sueño | "¿Cómo dormiste esta semana?" | Botones: **Bien casi todas las noches** · **Más o menos** · **Mal casi todas las noches** | Cada semana | En S10, registro de 7 días (horas y cómo despertó) |
 | RS-5 Ejercicio de fuerza de la semana | "Conté [n] sesiones de fuerza esta semana. ¿Es correcto?" | **Sí** · **Fueron más** · **Fueron menos** | Desde S04 | Se arma con RB-5; la persona corrige |
 | RS-6 Medicamento | "Esta semana, ¿te aplicaste o tomaste tu medicamento según el plan de tu médico?" | Lista: **Sí, como me indicó** · **Hubo un cambio que indicó mi médico** · **No pude** · **Estoy en pausa por indicación de mi médico** · **Todavía no empiezo** | Cada semana desde S01 | **Nunca se pregunta la dosis, la presentación ni la cantidad** (`06` §10.2) |
@@ -322,7 +326,7 @@ En la web (tablero) y como **resumen semanal** por WhatsApp cada lunes, antes de
 | Mis molestias | Molestias de la semana con su comida; listas "Me cae bien" y "Para probar distinto" | RB-4, `07` F.8 | S02 |
 | Mi peso | **Línea de tendencia** de varias semanas, sin flechas de color ni frases sobre una sola pesada | RS-1 | S01 (se muestra desde 3 pesajes) |
 | Mi cintura | Medidas S00, S09, S12 | RS-2 | S09 |
-| Mi ánimo y mi sueño | Línea de varias semanas | RS-3, RS-4 | S02 |
+| Mi ánimo y mi sueño | Línea de varias semanas | RS-3, RS-4 | S01 |
 | Mi plan SOS | Acceso directo a su plan (§6) | §6 | S01 |
 | Mi para qué | Su frase de S01 | Currículo S01 | S01 |
 | Mensaje de mi coach | El último mensaje semanal | Coach | S01 |
@@ -392,7 +396,7 @@ Una fila por persona; la vista de la cohorte se ordena por prioridad: **alertas 
 | **S01** | Contestar las 2 preguntas nocturnas 5 noches; mirar sus pasos (línea base) | Solo la pregunta 1, 3 noches | Anotar además, en una frase, qué le ayudó ese día | Guardar su "para qué" donde lo vea (fondo del celular, el refri); contárselo a alguien si quiere | RB-3, RB-6, RB-7 |
 | **S02** | Registrar molestias con la comida 4 días; tener a la mano el instructivo oficial de su presentación; marcar 2 dudas para su médico | Registrar solo cuando haya molestia; ubicar dónde está su instructivo | *(ya en tratamiento)* Empezar su lista "me cae bien" con lo que ya sabe | Revisar dónde guarda su medicamento y las fechas de su siguiente aplicación y su siguiente consulta (sin cantidades) | RB-4 (forma completa) |
 | **S03** | Proteína un escalón arriba de su punto de partida, 5 días (§4.4); botella de agua a la vista | Proteína solo en el desayuno; un vaso de agua al despertar | Proteína en las 3 comidas y, si su plan la incluye, colación con proteína | En la comida familiar del domingo, servirse primero la proteína y en plato chico | RB-1, RB-2 |
-| **S04** | 2 sesiones de fuerza nivel 1; meta de pasos o minutos ≥5 días | 1 sesión con 3 ejercicios × 1 serie; o 3 "snacks de ejercicio" en el día (`07` H.6) | 3 sesiones, o nivel 2 si ya entrenaba y su tamizaje lo permite | Una caminata con alguien (parque, mercado, plaza) | RB-3, RB-5 |
+| **S04** | 2 sesiones de fuerza nivel 1; meta de pasos o minutos ≥5 días | 1 sesión con 3 ejercicios × 1 serie; o 3 "snacks de ejercicio" en el día (`07` H.6; en M2 solo la versión suave) | 3 sesiones, o nivel 2 si ya entrenaba y su tamizaje lo permite. **En ruta M3:** sin fuerza ni snacks vigorosos; la acción es seguir caminando como ya lo hace y llevar a su consulta la pregunta del visto bueno (§4.0) | Una caminata con alguien (parque, mercado, plaza) | RB-3, RB-5 |
 | **S05** | 3 días de registro detallado; 2–3 sesiones de fuerza | 1 día de registro detallado solo con fotos; 1 sesión de fuerza | Leer su propio registro antes de que lo devuelva la nutrióloga; subir un escalón de fuerza (§4.3) | El tercer día de registro detallado | RD, RB-5 |
 | **S06** | Mapa de antojos 4 días; nombrar la ola al menos una vez | Mapa 2 días | Esperar a que baje la ola una vez, si quiere (nunca como primer paso; H3) | Incluir un día de fin de semana en el mapa | Mapa completo (§7) |
 | **S07** | Armar la despensa y comprar con lista; leer 3 etiquetas de cosas que sí compra; registrar el ejercicio de la semana | Lista con 5 cosas; 1 etiqueta; registrar 1 sesión | Preparar 2 cosas por adelantado (frijoles de olla, pollo cocido); comparar 3 pares de productos | Cocinar una receta del plan base, sola o con la familia | Registro de ejercicio (§2.10) |
@@ -429,18 +433,34 @@ Una conducta nueva por fase, atada a algo que **ya pasa** en el día. Las anclas
 
 **Reglas comunes a todas las metas:**
 
+- **Primero la ruta de movimiento** (§4.0): en M3 no sube ninguna meta de movimiento; en M2 la fuerza llega solo a nivel 2.
+
 - **Semana que cuenta:** de lunes a domingo; la regla se aplica en "Tu lunes" y el coach la confirma o ajusta.
 - **Días congelados** (no cuentan ni a favor ni en contra): vómito, diarrea o molestia "fuerte"; enfermedad; calor extremo; día de pausa (§5.3); días de un cambio que indicó su médico (`07` F.7).
 - **Días sin dato** (no contestó): tampoco cuentan en contra.
 - **Si en la semana hay 3 o más días congelados, de pausa o sin dato → la meta se queda igual.** Ni sube ni baja.
 - Con 1 o 2 días congelados o sin dato, "cumplir" es cumplir en todos los días válidos menos uno (p. ej. 6 días válidos → 5).
 
+### 4.0 Antes de cualquier meta: la ruta de movimiento del tamizaje (`06` §2.3, bloque E)
+
+El tamizaje de S00 da a cada persona una **ruta de movimiento** (independiente de la ruta de entrada). El motor la aplica antes que cualquier otra regla [EJ27 · opinión (consenso)] [EJ28 · opinión (consenso)]:
+
+| Ruta | Quién (resumen de `06`) | Pasos y minutos | Fuerza | "Snacks de ejercicio" (`07` H.6) |
+|---|---|---|---|---|
+| **M1 · Todo** | Sin limitaciones relevantes | Todas las reglas de §4.1–4.2 | Niveles 1, 2 y 3 (§4.3) | Sí, incluida la versión vigorosa |
+| **M2 · Adaptado** | Presión controlada, artrosis, neuropatía sin heridas, otras precauciones de `07` H.9 | Todas las reglas de §4.1–4.2, con las precauciones de su condición | **Solo niveles 1 y 2, en versión adaptada** (`07` H.5) | Solo la versión suave (pausas activas) |
+| **M3 · Visto bueno médico primero** | Enfermedad del corazón, síntomas al esfuerzo, inactividad con diabetes, enfermedad renal o cardiaca, presión descontrolada, retinopatía sin tratar, heridas en los pies | **Progresión congelada:** sigue caminando como ya lo hace; las metas no suben | **Sin fuerza** | **No** |
+
+- **Cambio de ruta:** M3 pasa a M2 o M1 solo cuando la persona confirma que su médico dio el visto bueno (y, si es posible, qué le indicó). El coach lo anota; desde ese lunes se aplica la línea base y R-PAS-2 / R-MIN-1.
+- **Bajar de ruta:** si durante el programa aparece una señal de esfuerzo (dolor u opresión en el pecho, falta de aire fuera de lo normal, mareo o desmayo), la persona pasa a **M3** tras la atención de urgencias o de su médico (R-FUE-8).
+- Mensaje literal para M3: "Por ahora tu meta es seguir moviéndote como ya lo haces. Cuando tu médico te dé el visto bueno, armamos tu plan para subir poco a poco. ¿Quieres que preparemos la pregunta para tu consulta?"
+
 ### 4.1 Pasos (`07` H.3)
 
 | Regla | Si… | Entonces… |
 |---|---|---|
-| R-PAS-1 Línea base | Es S01 | Se cuentan los pasos 7 días sin cambiar nada; línea base = promedio de los días con dato (mínimo 4; si hay menos, se alarga una semana). Los 3 días de S00 son práctica. |
-| R-PAS-2 Primera meta | Empieza S02 (o S04, según MH4) | Meta = línea base **+300 pasos/día** de promedio. |
+| R-PAS-1 Línea base | Es S00 o S01 | Se cuentan los pasos sin cambiar nada: 3 días en S00 y 7 en S01. Línea base = promedio de los días con dato de S00 y S01 (mínimo 4; si hay menos, se alarga una semana). |
+| R-PAS-2 Primera meta | Empieza **S02** | Meta = línea base **+300 pasos/día** de promedio. En S02–S03 se muestra solo como dato en el cierre del registro ("tu meta de esta semana: 3,500"); S04-L2 explica cómo leerla. |
 | R-PAS-3 Subir | Cumplió la meta ≥5 de 7 días | La meta de la semana siguiente sube **+300**. |
 | R-PAS-4 Mantener | Cumplió 3–4 días | La meta se queda igual. Mensaje: "Esta semana tu meta se queda igual. Vamos bien." |
 | R-PAS-5 Revisar | Cumplió ≤2 días en 1 semana | Se queda igual y en Tu lunes se hacen las 3 preguntas COM-B. |
@@ -456,7 +476,8 @@ Una conducta nueva por fase, atada a algo que **ya pasa** en el día. Las anclas
 
 | Regla | Si… | Entonces… |
 |---|---|---|
-| R-MIN-1 Inicio | Empieza S02 (o S04, según MH4) y su métrica es minutos | Meta: **10 min/día** (pueden ser 2 ratos de 5). |
+| R-MIN-0 Línea base | Es S00 o S01 y su métrica es minutos | Se anotan los minutos que ya camina, sin cambiar nada. |
+| R-MIN-1 Inicio | Empieza **S02** y su métrica es minutos | Meta: **10 min/día** (pueden ser 2 ratos de 5). Si ya camina 10 o más, empieza en su línea base +5. |
 | R-MIN-2 Subir | Cumplió ≥5 de 7 días | **+5 min/día** la semana siguiente. |
 | R-MIN-3 Meta del núcleo | Llega a **30 min/día, 5 días** (150 min/semana) | Se mantiene hasta S12 [EJ13 · ensayo (guía OMS)]. |
 | R-MIN-4 Meta de mantenimiento | Ya está en consolidación y mantiene 30 min | Sigue subiendo +5 por semana cumplida hasta **40 min/día** (~280 min/semana), la cifra que escribió Carlo. Más de 250 min/semana se asocia con mejor mantenimiento [EJ11 · opinión (consenso)]. |
@@ -471,7 +492,8 @@ Niveles: **1 · Arranque** (2 días/semana, 1–2 series de 8–12) · **2 · Co
 
 | Regla | Si… | Entonces… |
 |---|---|---|
-| R-FUE-0 Antes de empezar | Su tamizaje (bloque E de `06`) pide visto bueno de su médico | No hay rutina de fuerza hasta tener el visto bueno; mientras, solo caminata o la versión que indique su médico. |
+| R-FUE-0 Antes de empezar | Su ruta de movimiento es **M3** | **Sin rutina de fuerza ni "snacks de ejercicio" vigorosos** hasta el visto bueno de su médico; mientras, solo caminar como ya lo hace (§4.0). |
+| R-FUE-0b Ruta M2 | Su ruta de movimiento es **M2** | Solo **niveles 1 y 2**, en su versión adaptada (`07` H.5); el nivel 3 no se ofrece salvo que su médico lo autorice. |
 | R-FUE-1 Inicio | Es S04 | Nivel 1, 2 sesiones por semana, en los días que eligió. |
 | R-FUE-2 Subir dentro del nivel | Completó el número más alto de repeticiones en todas las series, con buena técnica, **2 sesiones seguidas** (RB-5: "Sí") | Sube **una sola cosa**: más repeticiones, una serie más, más carga (un litro de agua ≈ un kilo) o más lento. (`07` H.5) |
 | R-FUE-3 Subir de nivel | Ya hace el máximo de series y repeticiones de su nivel **y** cumplió sus sesiones 2 semanas seguidas **y** no reportó dolor | Se le **ofrece** el siguiente nivel. La persona decide. (opinión, s/d) |
@@ -479,12 +501,13 @@ Niveles: **1 · Arranque** (2 días/semana, 1–2 series de 8–12) · **2 · Co
 | R-FUE-5 Mantener | Hizo 1 sesión en la semana, o contestó "No" a las repeticiones, o dijo que le costó mucho | Se queda igual. |
 | R-FUE-6 Bajar | Dolor de articulación que no se quita; regreso después de ≥2 semanas sin fuerza; se enfermó | Baja una cosa o un nivel; la persona puede volver a subir con R-FUE-2. |
 | R-FUE-7 Pausa | Día con vómito o diarrea; semana de cambio indicado por su médico | No entrenar fuerte ese día; versión suave o se pospone (`07` F.7, H.5). |
-| R-FUE-8 Parar y ruta | Dolor de pecho, falta de aire fuera de lo normal, mareo o desmayo; con insulina o sulfonilureas: sudor, temblor o confusión | Para; mensaje de `06` §3 (y protocolo de baja de azúcar de su médico). |
+| R-FUE-8 Parar y ruta | **Dolor u opresión en el pecho o falta de aire que no se quita al parar** | Para y **urgencias o 911 de inmediato** (`06` §3). No es "avisa a tu coach". Después, ruta de movimiento M3 hasta que su médico dé el visto bueno. |
+| R-FUE-8b Parar y ruta | Mareo o desmayo; con insulina o sulfonilureas: sudor, temblor o confusión | Para; mensaje de `06` §3 (y protocolo de baja de azúcar de su médico). |
 | R-FUE-9 Revisar | 0 sesiones dos semanas seguidas | Coach con COM-B; se ofrece la versión chica o cambiar el momento del ancla. |
 
 **Criterio de EJE-1 (currículo S08):** ≥2 sesiones por semana en 3 de las 4 semanas S05–S08.
 
-### 4.4 Proteína: escalera de comidas con proteína
+### 4.4 Proteína: escalera de comidas
 
 > Pendiente de nutrióloga. El motor solo cuenta **sí/no por comida**; cuántas palmas van en cada comida lo define la nutrióloga (`07` C.3).
 
@@ -787,7 +810,7 @@ En 19 revisiones sistemáticas, el uso sostenido de apps de salud se relacionó 
 
 | # | Señal en el motor | Dónde se capta | Umbral propuesto | Qué recibe la persona | Ruta y nivel (`06`) | Quién · tiempo |
 |---|---|---|---|---|---|---|
-| S-1 | **Foco rojo en el registro**: dolor de panza fuerte; no retiene líquidos; vómito repetido; confusión; dolor de pecho o falta de aire al hacer ejercicio | RB-4, RB-5, chat | Una vez | El mensaje de foco rojo de `06` §3, **en ese momento**; se detiene el registro | §3: urgencias o médico el mismo día · nivel 3 o 2 | Coach ≤15 min en horario; médico responsable ≤1 h (`06` §8.1) |
+| S-1 | **Foco rojo en el registro**: dolor de panza fuerte; no retiene líquidos; vómito repetido; confusión; dolor u opresión en el pecho o falta de aire que no se quita al parar (siempre **urgencias o 911**, nunca "avísanos") | RB-4, RB-5, chat | Una vez | El mensaje de foco rojo de `06` §3, **en ese momento**; se detiene el registro | §3: urgencias o médico el mismo día · nivel 3 o 2 | Coach ≤15 min en horario; médico responsable ≤1 h (`06` §8.1) |
 | S-2 | Molestia **fuerte** (sin foco rojo) | RB-4 | Una vez | "Gracias por avisar. Tu coach te escribe hoy. Si empeora o no puedes tomar líquidos, habla hoy con tu médico." | §4 · nivel 1–2 | Coach ≤4 h hábiles |
 | S-3 | La **misma molestia** varios días o empeorando | RB-4 | 3 días o más en la semana | Plantilla "Mi pregunta para mi consulta" | §4 · nivel 1; nutrióloga ajusta comida; médico en próxima consulta | Coach en Tu lunes; nutrióloga ≤72 h hábiles |
 | S-4 | **Comer casi nada** | RB-1 opción 9, o "En ninguna" con "casi no comí" en el chat | 2 días seguidos o 3 en la semana (`07` F.1: 2–3 días) | "Me preocupa que estos días hayas comido muy poco. ¿Cómo te sientes? ¿Mareo o debilidad?" | §4 "poco apetito" · nutrióloga; **médico** si hay mareo, debilidad o baja muy rápida; **psicología** si es por miedo a subir; **urgencias** si hay confusión | Coach ≤24 h hábiles; nutrióloga ≤24 h |
@@ -842,7 +865,7 @@ Todo se guarda por **código de participante**, con permisos por rol (`06` §10.
 
 ### 10.3 Cuidados
 
-- Vista previa discreta si la persona la pidió (`06` M1): las primeras palabras de cada mensaje son neutras.
+- Vista previa discreta si la persona la pidió (`06` bloque M, pregunta M1): las primeras palabras de cada mensaje son neutras.
 - El coach usa la cuenta de trabajo de Lunes; no reenvía ni hace capturas.
 - Si la persona usa una app genérica de conteo (RD versión C), se le avisa que esos datos quedan en un tercero.
 
@@ -855,7 +878,7 @@ Todo se guarda por **código de participante**, con permisos por rol (`06` §10.
 | **MH1** | **Nombre de la mecánica de constancia** | A: "Semanas con tu acción" (claro; es el mismo nombre de la métrica de `08`) · B: "Lunes que sí" ("Llevas 6 lunes que sí": une la marca con "el lunes empiezo… y sí empezó") · C: "Mis semanas" | **B para lo que ve la persona y A como nombre interno de la métrica.** B convierte el nombre de la marca en algo que la persona va juntando sin poder perderlo. Si te parece que se confunde con el ritual "Tu lunes", **A**. |
 | **MH2** | **Hora del registro diario** | A: la elige la persona (sugerencia 9:00 p. m.) · B: hora fija para todos · C: dos momentos (mediodía y noche) | **A.** Autonomía y menos mensajes. C duplica interrupciones sin dato que lo justifique. |
 | **MH3** | **Peso semanal o diario** (mapa D9) | A: semanal en Tu lunes, diario opcional · B: diario para todos · C: cada 15 días | **A.** Pesarse diario o semanal dentro de un programa da resultados parecidos [CO48 · ensayo] y pesarse diario no causó daño psicológico [CO49 · asociación] [CO50 · ensayo]. En mantenimiento se puede ofrecer el pesaje diario a quien quiera: con un programa redujo el rebote [CO52 · ensayo]. Con conducta alimentaria alterada decide la psicóloga. |
-| **MH4** | **¿Cuándo empieza la meta de pasos o minutos?** | A: S02, como dice `07` H.3–H.4 (línea base en S01) · B: S04, cuando el currículo enseña movimiento | **A**, con un mensaje sencillo ("tu meta de esta semana: 3,500") y la explicación completa en S04-L2. Da 11 semanas de progresión en lugar de 9 y +300 es poco. Si prefieres no sumar nada en la semana de síntomas, **B**. |
+| **MH4** | **¿Cuándo empieza la meta de pasos o minutos?** (el orquestador ya lo dejó en S02 para que coincida con `07` H.3–H.4; falta tu visto bueno) | A: S02, línea base en S00–S01 (como está escrito) · B: S04, cuando el currículo enseña movimiento | **A**, con un mensaje sencillo ("tu meta de esta semana: 3,500") y la explicación completa en S04-L2. Da 11 semanas de progresión en lugar de 9 y +300 es poco. Si prefieres no sumar nada en la semana de síntomas, **B**. |
 | **MH5** | **Umbral de la alerta temprana (S01–S02)** | A: ≤3 días con registro en la semana · B: 2 días seguidos sin registro · C: cualquier día sin registro | **A o B, lo que pase primero.** C satura al coach y se siente como vigilancia. |
 | **MH6** | **Mensajes por inactividad** | A: como está en §5.4 (día 1 nada; 3 tarjeta + coach; 7 y 14 coach; luego mensual) · B: más suave (solo coach a los 7 y 14) · C: recordatorio diario | **A.** Detecta temprano sin perseguir. C es justo lo que no queremos. |
 | **MH7** | **Días de pausa** | A: la persona marca hasta 2 días por semana sola; semanas de pausa con su coach · B: sin límite · C: solo el coach los marca | **A.** Le da control sin que la pausa se vuelva la regla sin que nadie lo note. |
@@ -877,7 +900,7 @@ Todo se guarda por **código de participante**, con permisos por rol (`06` §10.
 Para el orquestador (registrar en `preguntas-y-decisiones.md`):
 
 1. **Registro detallado: semana distinta.** `07-nutricion-y-movimiento.md` G.4 pone la práctica de 3 días "en semana 3 o 4"; el mapa (§10) y el currículo (S05) la ponen en S05. Este motor sigue a S05.
-2. **Inicio de las metas de movimiento.** `07` H.3 y H.4 empiezan la meta de pasos y la escalera de caminata en "semana 2"; el currículo enseña la meta de pasos en S04-L2 y la caminata en S04. Queda como decisión MH4.
+2. **Inicio de las metas de movimiento.** `07` H.3 y H.4 empiezan la meta de pasos y la escalera de caminata en "semana 2"; el currículo enseña la meta de pasos en S04-L2 y la caminata en S04 (y S01 dice "sin meta todavía"). El orquestador fijó S02 con línea base en S00–S01; conviene ajustar el currículo (S02-R o S03-R mencionan la primera meta). Carlo confirma en MH4.
 3. **Las 2 preguntas nocturnas del currículo copian a Macklin.** `02-curriculo.md` S01 (acción de la semana) dice "¿hoy fui por el camino que quiero? ¿cómo me fue?", que es casi textual a Macklin H11 ("¿hoy fui por el camino que quiero? ¿cómo me fue con eso?"). Choca con la regla de no copiar textos de Macklin (`herramientas-macklin-2026-11-20.md`, encabezado; guía del equipo, regla 6). Este motor propone redacción propia (§2.3); conviene cambiar el currículo.
 4. **Alerta temprana sin ID.** `04-benchmark-noom/como-funciona-noom-y-como-replicarlo.md` §4.2 dice que "los datos de Noom muestran que la constancia en el registro de la semana 2 separa a quienes bajan de peso de quienes caen en efecto yoyo", sin citar artículo. El más cercano en la matriz es N18 (registro temprano y trayectorias a 16 semanas; solo cribado de resumen, asociación). El detalle "semana 2" y "efecto yoyo" no se pudo verificar en el repo.
 5. **"+300 pasos" citado como decisión de Carlo.** `07` H.3 cita la regla como `[Carlo 2026-11-19 · decisión de Carlo]`, pero las notas del 19-nov no mencionan +300: aparece como ejemplo ("p. ej.") en `00-empieza-aqui/encargo.md` y como ajuste de Noom en `lo-determinante.md` §5.7. Aquí se cita como opinión (ejemplo de Carlo).
@@ -885,4 +908,7 @@ Para el orquestador (registrar en `preguntas-y-decisiones.md`):
 7. **Agua: sí/no o vasos.** El mapa §10 dice "agua (sí/no)"; `07` F.3 y G.4 cuentan vasos. Decisión MH11.
 8. **Benchmark: rachas con días de descanso.** `04-benchmark-noom/…` §4.2 ("Motor diario") propone rachas con días de descanso y "1 punto" por tres acciones. Este motor no usa rachas ni puntos (`limites.md` §4); usa "semanas con tu acción" y días de pausa sin contador. Informativa.
 9. **Intensidad de síntomas.** `06` §4 usa una escala de 0 a 10; `07` F.8 usa categorías. El motor pregunta Leve / Media / Fuerte y lo traduce a 1–3, 4–6 y 7–10 (§2.4). Informativa.
-10. **Sin fuente en el repo (s/d):** precisión de las kcal de aparatos; umbral de pérdida de peso rápida; procedimiento casero de cintura; instrumento de automaticidad; tiempos de respuesta; modelo de Marlatt; principio de recompensa inmediata (solo Macklin H11, sin estudio en el índice); "puedes hablar pero no cantar".
+10. **Dolor de pecho en `07`.** `07-nutricion-y-movimiento.md` H.5 dice "dolor en el pecho o falta de aire desproporcionada → **para y avisa** (06)". Según el aviso del orquestador y `06` §3, dolor u opresión en el pecho o falta de aire que no se quita al parar va a **urgencias o 911**, nunca "avisa". Este motor usa la regla de urgencias; conviene corregir `07` H.5 (y su tabla H.9).
+11. **Mismos códigos para dos cosas en `06`.** `06` usa M1–M4 para las preguntas del bloque M (consentimiento, contacto de emergencia) y M1–M3 para las rutas de movimiento (bloque E). Se presta a confusión; sugerencia: renombrar las rutas (p. ej. MOV-1 a MOV-3). Aquí se escribe "ruta M1/M2/M3" para las de movimiento y "bloque M, pregunta M1" para la vista previa.
+12. **Nombre de la pieza de proteína.** `07` B sigue diciendo "Fuerza" y "Por ahora, con cuidado"; tras el aviso del orquestador son "Proteína" y "Para probar distinto". Este motor ya usa los nombres nuevos.
+13. **Sin fuente en el repo (s/d):** precisión de las kcal de aparatos; umbral de pérdida de peso rápida; procedimiento casero de cintura; instrumento de automaticidad; tiempos de respuesta; modelo de Marlatt; principio de recompensa inmediata (solo Macklin H11, sin estudio en el índice); "puedes hablar pero no cantar".
