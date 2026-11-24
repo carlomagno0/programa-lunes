@@ -880,7 +880,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 
 > Regla propuesta por Carlo como ejemplo (+300 al cumplir). Es compatible con la evidencia pero **no está probada como regla** → opinión [Carlo 2026-11-19 · decisión de Carlo]; [investigación PubMed §2.2 · opinión]. Debe coincidir con `04-motor-de-habitos.md`.
 
-1. **Línea base (S00–S01):** la persona usa el contador de pasos de su celular o un podómetro **sin cambiar nada** durante 7 días. Línea base = promedio diario.
+1. **Línea base (S00–S01):** la persona usa el contador de pasos de su celular o un podómetro **sin cambiar nada**: **7 días en S01, más los días que haya de S00**. Línea base = promedio diario de esos días.
 2. **Primera meta (desde S02, como acción chica):** línea base **+300 pasos/día** de promedio. La lección de caminata llega en S04.
 3. **Regla de subida:** si cumple la meta **≥5 de 7 días**, la meta de la semana siguiente sube **+300**.
 4. **Si cumple 3–4 días:** la meta se queda igual. Sin mensaje de fracaso.
@@ -919,7 +919,7 @@ Carlo escribió "caminar por al menos X min todos los días (40 min, por definir
 - Calienta 3–5 minutos (caminar en tu lugar, mover brazos y hombros).
 - **No aguantes la respiración:** saca el aire al hacer el esfuerzo (importante con presión alta, riñón o retinopatía [EJ28 · opinión (consenso)]).
 - Movimiento lento y controlado. Si sientes un dolor fuerte en una articulación → **para** y avísale a tu coach.
-- **Si sientes dolor u opresión en el pecho, falta de aire que no se quita al parar, o mareo fuerte: para y llama al 911 o ve a urgencias.** Después avisa a tu coach (`06-seguridad-clinica.md` §3).
+- **Si sientes dolor u opresión en el pecho o falta de aire que no se quita al parar, si te desmayas, o si tienes un mareo fuerte que no se quita al parar: para y llama al 911 o ve a urgencias.** Después avisa a tu coach (`06-seguridad-clinica.md` §3). Fuera del ejercicio, el mareo se maneja como dice `06-seguridad-clinica.md` §4.
 - Esfuerzo: termina cada serie sintiendo que podrías hacer 2–3 repeticiones más.
 - Descanso de 1 minuto entre series; al menos 1 día de descanso entre sesiones de los mismos músculos [NU04 · opinión (buena práctica de guía GRADE)].
 - **No entrenar fuerte** el día que hubo vómito o diarrea, ni justo después de comer si hay náusea [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
