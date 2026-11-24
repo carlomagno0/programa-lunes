@@ -287,7 +287,7 @@ De Macklin se toma **la técnica**, nunca textos, listas ni nombres de categorí
 | H4 | Atrapar y reescribir pensamientos de permiso | Sí, con catálogo **propio** a la mexicana | "Ni modo, es la posada", "el lunes empiezo" | S08 | [CO41 · ensayo] [CO16 · ensayo] |
 | H5 | Tres preguntas antes de decidir | Sí, con preguntas propias | Tarjeta fija y mensaje de WhatsApp | S06 | igual que H4 |
 | H6 | "Mejor peso" en vez de meta de kilos | Sí | Meseta como algo esperado | S09 | [ME65 · opinión] [ME66 · ensayo] [ME69 · ensayo] |
-| H7 | Reestructurar después de un tropiezo | Sí | Volver; si el fondo suena a desesperanza → ruta (ver 06) | S08, S12 | [CO16 · ensayo] |
+| H7 | Reestructurar después de un tropiezo | Sí, con preguntas propias de Lunes ("¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?"); no se usan la fórmula ni la "prueba de la amiga" de Macklin | Volver; si el fondo suena a desesperanza → ruta (ver 06) | S08, S12 | [CO16 · ensayo] |
 | H8 | Revisión de moduladores (estrés, sueño, ánimo, horas sin comer, alcohol) | Sí, como tamizaje y seguimiento | Lo que sale alto **se deriva o se atiende**, no se "arregla" con una lección | S00, S03, S10 | [EJ14 · ensayo (guía)] [CO20 · ensayo]; Spiegel, Luppino, Yau: no están en el índice → s/d |
 | H9 | Preguntar → escuchar → resumir → informar | Sí | Estilo del coach | Todo (05) | [CO27 · ensayo] |
 | H10 | Aclarar valores; comida de celebración vs de diario | Sí | "Mi para qué"; fiestas sin culpa | S01, S08 | [CO41 · ensayo] |

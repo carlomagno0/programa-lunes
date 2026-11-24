@@ -323,7 +323,7 @@ Pesa más **Hacer**. Al cerrar la fase la persona arma su Plato de 4, planea su 
 | S08-L2 | Los pensamientos de permiso | Frases automáticas que justifican salirte del plan ("ni modo, es la posada", "nomás un taquito", "ya pagué, hay que acabárselo", "el lunes empiezo"): atrápalas, pregúntate si son ciertas y escribe tu respuesta. [CO16 · ensayo] |
 | S08-L3 | "Sírvete más" y "no hagas el feo": responder sin pelear | Frases para servirte poco o decir que no sin ofender; pedir apoyo a alguien de tu familia si tú quieres; el alcohol en las fiestas, mejor poco. [NU02 · opinión (consenso)] |
 | S08-L4 | ¿Contar o no contar tu tratamiento? | Es tu decisión y tu privacidad; qué ganas y qué arriesgas al contarlo, y qué responder a los comentarios de otros. *(cierra con ayuda)* [CO15 · asociación] [CO60 · asociación] |
-| S08-L5 | Ya la regué: cómo volver al día siguiente | Un tropiezo no borra lo que llevas; atrapa el todo-o-nada, pregúntate qué estás pensando, qué evidencia hay y qué te ayuda a volver; "¿se lo dirías a tu mejor amiga?". *(cierra con ayuda)* [CO16 · ensayo] [N35 · ensayo] (TCC con psicóloga; aquí solo psicoeducación) |
+| S08-L5 | Ya la regué: cómo volver al día siguiente | Un tropiezo no borra lo que llevas; atrapa el todo-o-nada con las preguntas de Lunes: "¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?", y vuelve en la siguiente comida. *(cierra con ayuda)* [CO16 · ensayo] [N35 · ensayo] (TCC con psicóloga; aquí solo psicoeducación) |
 
 - **Acción principal:** escribir **una frase si-entonces** para la siguiente reunión o fiesta y **reescribir un pensamiento de permiso propio**.
 - **Si te da tiempo:** atrapar y reescribir un segundo pensamiento.
