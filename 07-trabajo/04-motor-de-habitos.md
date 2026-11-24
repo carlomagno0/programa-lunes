@@ -38,7 +38,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 **Cómo se cita:** `[ID · tipo]`. IDs verificados en `03-evidencia/papers/pubmed-2026-11-20/indice.tsv` (CO, EJ, NU, ME), `03-evidencia/noom/matriz-evidencia-papers-noom.tsv` (N) y `03-evidencia/macklin-method/herramientas-macklin-2026-11-20.md` (H). Sin fuente → **s/d**. Las reglas de progresión son **opinión** salvo que se diga otra cosa.
 
-**Nombres que uso:** "Fuerza" = la pieza de proteína del sistema "Plato de 4" (`07` B; nombre pendiente de I-1). Si Carlo cambia el nombre, solo cambia la palabra en los mensajes.
+**Nombres que uso (aviso del orquestador, 2026-11-24):** en el sistema "Plato de 4" (`07` B) la pieza de proteína se llama **"Proteína"**; las otras piezas son Fresco, Rendidor y Concentrado. La palabra **"fuerza" se usa solo para el ejercicio**. En el mini registro de molestias, las dos listas se llaman "Me cae bien" y "Para probar distinto".
 
 **Notas técnicas de WhatsApp (a confirmar con quien implemente):** los mensajes con botones admiten hasta 3 botones; los mensajes de lista, hasta 10 opciones de una sola elección; para escribir a alguien que no ha mandado mensaje en 24 horas hace falta una plantilla aprobada. El diseño respeta esos límites. Siempre se puede contestar con texto o audio en lugar de botones, y una persona lo lee.
 
@@ -54,7 +54,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | P4 | **El registro nunca es condición para recibir apoyo.** | El resumen semanal, el mensaje del coach, "Tu lunes" y la ayuda llegan **aunque no haya registrado nada**. (Noom condiciona su reporte semanal a registrar a diario; aquí no.) | `04-benchmark-noom/…` §3.12 #5 (lo que no se copia); decisión de diseño (opinión) |
 | P5 | **Carga percibida ≤3/10 (meta propuesta).** | El registro diario dura menos de 1 minuto. Se pregunta la carga en S02, S04, S08 y S12; si pasa de 3, se achica el registro, no se insiste. | [lo-determinante §9 · opinión]; tiempo real del registro: s/d, se mide en la cohorte cero |
 | P6 | **Hábito = misma conducta, mismo contexto.** | Una conducta ancla por fase, atada a algo que ya pasa en el día. Ligarla a una rutina o a una hora funciona parecido. | [CO39 · ensayo] (mediana de 59 días para la automaticidad); [CO35 · ensayo]; [CO30 · ensayo]; los hábitos viejos regresan con su contexto [CO37 · opinión] [CO38 · opinión] |
-| P7 | **Agregar antes que quitar.** | Las acciones piden **sumar** (Fuerza primero, un vaso más, 300 pasos más), casi nunca "deja de comer X". | Los planes si-entonces funcionan mejor para agregar comida sana que para quitar [CO45 · ensayo] |
+| P7 | **Agregar antes que quitar.** | Las acciones piden **sumar** (proteína primero, un vaso más, 300 pasos más), casi nunca "deja de comer X". | Los planes si-entonces funcionan mejor para agregar comida sana que para quitar [CO45 · ensayo] |
 | P8 | **Con GLP-1, suficiente antes que menos.** | El motor vigila que la persona coma y tome lo suficiente. "Casi no comí" no se celebra: abre una ruta. | [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]; `07` A1 |
 | P9 | **Seguridad antes que registro y que retención.** | Si hay una alerta abierta de nivel 2 o 3, se apagan los mensajes automáticos de registro y de regreso para esa persona hasta que un profesional lo autorice. | `06` §1.6 |
 | P10 | **La persona decide.** | Elige su hora, el tamaño de su acción, su conducta ancla, si mide pasos o minutos, cuándo pausar y qué no quiere contestar. | Autonomía como criterio de diseño [CO67 · asociación]; motivación autónoma [CO56 · asociación] [CO57 · ensayo] |
@@ -84,7 +84,7 @@ Para no cargar a la persona desde el día 1, el registro base se arma pieza por 
 | S00 | Pasos (3 días, sin cambiar nada) + mapa de antojos corto | Currículo S00 |
 | S01 | Pasos diarios (línea base de 7 días) + 2 preguntas nocturnas · Primer registro semanal (peso, ánimo, medicamento) | Currículo S01; `07` H.3 |
 | S02 | Molestias con comida (forma completa 4 días; luego cuando haya molestia) · **Primera meta de pasos o minutos** (si Carlo elige MH4-A) | Currículo S02; `07` F.8; `07` H.3–H.4 |
-| S03 | Fuerza por comida + agua | Currículo S03 |
+| S03 | Proteína por comida + agua | Currículo S03 |
 | S04 | Sesiones de fuerza (los días que la persona planeó) | Currículo S04; `07` H.5 |
 | S05 | Registro detallado 3 días | Currículo S05; mapa §10 |
 | S06 | Mapa de antojos completo 4 días | Currículo S06 |
@@ -99,11 +99,11 @@ Para no cargar a la persona desde el día 1, el registro base se arma pieza por 
 
 | Campo | Pregunta | Respuesta | Activo desde | Qué alimenta |
 |---|---|---|---|---|
-| RB-1 Fuerza por comida | ¿En cuáles comidas de hoy hubo Fuerza (proteína)? | Lista de 10 opciones (abajo) | S03 | Escalera de proteína (§4.4); señal "casi no comí" (§9) |
+| RB-1 Proteína por comida | ¿En cuáles comidas de hoy hubo proteína? (equivale a "¿hubo proteína en esta comida?" para cada comida, en un solo toque) | Lista de 10 opciones (abajo) | S03 | Escalera de proteína (§4.4); señal "casi no comí" (§9) |
 | RB-2 Agua | ¿Cuántos vasos de agua o líquidos sin azúcar tomaste hoy? | Lista: 0–2 · 3–4 · 5–6 · 7–8 · 9 o más | S03 | Escalera de agua (§4.5) |
 | RB-3 Pasos **o** minutos (una sola métrica, la que eligió) | ¿Cuántos pasos marca tu celular hoy? / ¿Cuántos minutos caminaste o te moviste hoy? | Número escrito · o lista de minutos: 0 · 1–9 · 10–19 · 20–29 · 30–39 · 40 o más · botones "No lo vi" / "No uso contador" | S00 (pasos) | Metas de pasos o caminata (§4.1–4.2) |
 | RB-4 Molestias con comida (FUN-3) | ¿Tuviste alguna molestia hoy? | Botones: No · Sí · Ya te conté. Si "Sí": cuál, qué tan fuerte, con qué comida, y si tolera líquidos | S02 | Listas "me cae bien / con cuidado" (`07` F.8); rutas de `06` §3–§4 |
-| RB-5 Fuerza (ejercicio), solo los días que planeó | Hoy tocaba tu rutina de fuerza. ¿Cómo te fue? | Botones: La hice completa · Hice la versión chica · Hoy no | S04 | Reglas de fuerza (§4.3) |
+| RB-5 Ejercicio de fuerza, solo los días que planeó | Hoy tocaba tu rutina de fuerza. ¿Cómo te fue? | Botones: La hice completa · Hice la versión chica · Hoy no | S04 | Reglas de fuerza (§4.3) |
 | RB-6 Pregunta nocturna 1 | Hoy, ¿hiciste algo por tu para qué? | Botones: Sí · Un poquito · Hoy no | S01 | Constancia (§5), señales SOS (§6) |
 | RB-7 Pregunta nocturna 2 | ¿Cómo te trataste hoy? | Botones: Con paciencia · Normal · Muy duro conmigo | S01 | Señales de ánimo y autocrítica (§9) |
 | RB-8 (opcional) | ¿Algo que quieras contarme? | Texto o audio, o "Así está bien" | S01 | Lo lee el coach |
@@ -121,7 +121,7 @@ Para no cargar a la persona desde el día 1, el registro base se arma pieza por 
 9. Hoy casi no comí
 10. Hoy comí en otros horarios
 
-Si elige 10: "¿En cuántas de tus comidas de hoy hubo Fuerza?" · botones: Ninguna · Una o dos · Tres o más.
+Si elige 10: "¿En cuántas de tus comidas de hoy hubo proteína?" · botones: Ninguna · Una o dos · Tres o más.
 
 *Por qué así:* una sola lista guarda el dato "por comida" (sí/no) con un solo toque. Las colaciones no se preguntan: cuentan si su plan las incluye y las revisa la nutrióloga (`07` C.1, F.5).
 
@@ -139,8 +139,8 @@ Si elige 10: "¿En cuántas de tus comidas de hoy hubo Fuerza?" · botones: Ning
 > "Hola, [nombre]. ¿Hacemos lo de hoy? Es menos de un minuto."
 > Botones: **Va** · **Hoy no puedo** · **Hoy fue un día difícil**
 
-> **M-RB-02 · Fuerza por comida** (lista RB-1)
-> "¿En cuáles comidas de hoy hubo Fuerza? (huevo, frijoles, pollo, queso, pescado, yogur…)"
+> **M-RB-02 · Proteína por comida** (lista RB-1)
+> "¿En cuáles comidas de hoy hubo proteína? (huevo, frijoles, pollo, queso, pescado, yogur…)"
 
 > **M-RB-03 · Agua** (lista RB-2)
 > "¿Cuántos vasos de agua o líquidos sin azúcar tomaste hoy?"
@@ -161,7 +161,7 @@ Si elige 10: "¿En cuántas de tus comidas de hoy hubo Fuerza?" · botones: Ning
 > → Si "Dolor de panza" + "Fuerte", o "No" en líquidos → se interrumpe el registro y sale **el mensaje de foco rojo de `06` §3** (urgencias o médico el mismo día) + alerta al coach (§9).
 > *(Leve = 1–3, Media = 4–6, Fuerte = 7–10 en la escala de `06` §4.)*
 
-> **M-RB-06 · Fuerza (ejercicio)**, solo en días planeados
+> **M-RB-06 · Ejercicio de fuerza**, solo en días planeados
 > "Hoy tocaba tu rutina de fuerza. ¿Cómo te fue?"
 > Botones: **La hice completa** · **Hice la versión chica** · **Hoy no**
 > Si la hizo: "¿Llegaste al número más alto de repeticiones en todas las series?" **Sí** · **No** · **Me dolió algo**
@@ -176,9 +176,9 @@ Si elige 10: "¿En cuántas de tus comidas de hoy hubo Fuerza?" · botones: Ning
 > Botones: **Con paciencia** · **Normal** · **Muy duro conmigo**
 
 > **M-RB-09 · Cierre con recompensa inmediata** (se arma con lo que contestó; ejemplos)
-> - "Listo. Hoy hubo Fuerza en 2 comidas y caminaste 4,850 pasos. Eso es cuidar tu músculo. Buenas noches."
+> - "Listo. Hoy hubo proteína en 2 comidas y caminaste 4,850 pasos. Eso es cuidar tu músculo. Buenas noches."
 > - "Listo. Hoy fue un día de 'un poquito', y un poquito cuenta. Buenas noches."
-> - "Listo. Con náusea y todo, comiste algo con Fuerza. Eso es lo más importante en un día así."
+> - "Listo. Con náusea y todo, comiste algo con proteína. Eso es lo más importante en un día así."
 > - Si contestó "Muy duro conmigo": "Gracias por decirlo. Mañana, cuando te escuches muy duro, prueba hablarte como le hablarías a alguien que quieres. Si quieres platicarlo, escríbeme." *(si se repite → §9)*
 > - Si contestó "Hoy no" en la pregunta 1: "Gracias por ser honesta/o. Un día así no borra lo que llevas. Mañana tu acción te espera, del tamaño que te quepa."
 >
@@ -191,7 +191,7 @@ Si elige 10: "¿En cuántas de tus comidas de hoy hubo Fuerza?" · botones: Ning
 > **"Hoy fue un día difícil"** → "Gracias por decírmelo. ¿Qué pasó?" (lista)
 > - **Molestias del cuerpo** → va directo a M-RB-05a.
 > - **Me sentí mal de ánimo** → "Siento que hoy haya pesado. ¿Quieres que tu coach te escriba mañana?" Botones: **Sí** · **No, gracias** · **Necesito hablar hoy**. Se crea tarea al coach aunque diga que no (`06` §6.2, nivel 1). "Necesito hablar hoy" → alerta prioritaria al coach y bloque "Cuándo pedir ayuda" de `06` §9.2.
-> - **Comí distinto a lo que quería** → tarjeta de regreso (§6.5): "Un día así es un tropiezo, no el final. ¿Cuál es tu acción chiquita de mañana?" Botones: **Fuerza en el desayuno** · **Caminar 10 minutos** · **Otra**
+> - **Comí distinto a lo que quería** → tarjeta de regreso (§6.5): "Un día así es un tropiezo, no el final. ¿Cuál es tu acción chiquita de mañana?" Botones: **Proteína en el desayuno** · **Caminar 10 minutos** · **Otra**
 > - **Pasó algo en mi casa o mi trabajo** → "Lo siento. ¿Quieres contarme? Puedes escribir o mandar audio." *(lo lee el coach; si menciona violencia o peligro → `06` §6.1)*
 > - **Prefiero no contar** → "Está bien. Aquí estoy. ¿Hacemos un registro cortito o lo dejamos para mañana?" Botones: **Cortito** · **Mañana**
 >
@@ -219,7 +219,7 @@ Ocupa unos 3 minutos al inicio del ritual (mapa §3.2, paso 1). Se hace por What
 | RS-2 Cintura | "Hoy toca medir tu cintura. ¿Cuántos centímetros marcó?" | Número · **Hoy no pude** | S00, S09, S12, S24 y a los 12 meses | Procedimiento casero: s/d, lo define el médico (mapa PRO-2) |
 | RS-3 Ánimo | "Del 0 al 10, ¿cómo estuvo tu ánimo esta semana? 0 es muy mal, 10 es muy bien. Escribe el número." | Número 0–10 | Cada semana | Umbrales de `06` §6.4 (§9). Instrumento completo en S04, S08 y S12: lo define psicología (formulario web, no WhatsApp) |
 | RS-4 Sueño | "¿Cómo dormiste esta semana?" | Botones: **Bien casi todas las noches** · **Más o menos** · **Mal casi todas las noches** | Cada semana | En S10, registro de 7 días (horas y cómo despertó) |
-| RS-5 Fuerza de la semana | "Conté [n] sesiones de fuerza esta semana. ¿Es correcto?" | **Sí** · **Fueron más** · **Fueron menos** | Desde S04 | Se arma con RB-5; la persona corrige |
+| RS-5 Ejercicio de fuerza de la semana | "Conté [n] sesiones de fuerza esta semana. ¿Es correcto?" | **Sí** · **Fueron más** · **Fueron menos** | Desde S04 | Se arma con RB-5; la persona corrige |
 | RS-6 Medicamento | "Esta semana, ¿te aplicaste o tomaste tu medicamento según el plan de tu médico?" | Lista: **Sí, como me indicó** · **Hubo un cambio que indicó mi médico** · **No pude** · **Estoy en pausa por indicación de mi médico** · **Todavía no empiezo** | Cada semana desde S01 | **Nunca se pregunta la dosis, la presentación ni la cantidad** (`06` §10.2) |
 | RS-6a Si "No pude" | "Gracias por contarme. ¿Qué pasó?" | Lista: **Se me olvidó** · **No lo encontré en la farmacia** · **No me alcanzó para comprarlo** · **Me sentí mal con las molestias** · **Decidí dejarlo** · **Otra razón** | — | Rutas abajo |
 | RS-7 Conducta alimentaria | "Esta semana, ¿hubo algún momento en que comiste sin poder parar, o dejaste de comer por miedo a subir?" | Botones: **No** · **Sí** · **Prefiero platicarlo** | Cada semana | Pregunta de `06` §6.4. "Sí" o "Prefiero platicarlo" → nivel 2 (§9) |
@@ -262,7 +262,7 @@ Ocupa unos 3 minutos al inicio del ritual (mapa §3.2, paso 1). Se hace por What
 
 > **Pendiente de revisión de nutrióloga con cédula.** Es la práctica de NUT-4 (mapa §10, opción B; `07` G.4). No es un contador diario.
 
-**Quién lo hace:** todas las personas, **salvo** quien tenga señales de conducta alimentaria alterada en el tamizaje (bloque F) o en el programa. Para ellas, la psicóloga decide; la alternativa es la **versión sin números**: foto del plato y palmas de Fuerza, sin kcal.
+**Quién lo hace:** todas las personas, **salvo** quien tenga señales de conducta alimentaria alterada en el tamizaje (bloque F) o en el programa. Para ellas, la psicóloga decide; la alternativa es la **versión sin números**: foto del plato y palmas de proteína, sin kcal.
 
 **Cuándo:** S05: 3 días (2 entre semana y 1 de fin de semana). S11: 1 día de repaso. Después: opcional, o cuando la nutrióloga lo pida por una razón.
 
@@ -284,7 +284,7 @@ Ocupa unos 3 minutos al inicio del ritual (mapa §3.2, paso 1). Se hace por What
 >
 > **M-RD-03 (en la noche):** "¿Ya está todo lo de hoy?" Botones: **Sí** · **Me faltó algo** · **Hoy no pude**
 >
-> **M-RD-04 (cuando vuelve la revisión):** "Ya revisó tu nutrióloga tus 3 días. Tres cosas: 1) Tu Fuerza vino sobre todo de [___] y te faltó en [___]. 2) Lo que más energía te dio fue [___]. 3) Un cambio chiquito que haría diferencia: [___]. Tus kcal fueron aproximadamente entre [___] y [___] al día: es un rango, no una calificación."
+> **M-RD-04 (cuando vuelve la revisión):** "Ya revisó tu nutrióloga tus 3 días. Tres cosas: 1) Tu proteína vino sobre todo de [___] y te faltó en [___]. 2) Lo que más energía te dio fue [___]. 3) Un cambio chiquito que haría diferencia: [___]. Tus kcal fueron aproximadamente entre [___] y [___] al día: es un rango, no una calificación."
 
 **Cómo se revisa:**
 
@@ -315,11 +315,11 @@ En la web (tablero) y como **resumen semanal** por WhatsApp cada lunes, antes de
 | Mi acción de esta semana | La acción y el tamaño que eligió | Tu lunes | S01 |
 | Semanas con tu acción | Número que solo sube ("Llevas 6 semanas con tu acción") | §5.2 | S01 |
 | Días con registro | "Esta semana contestaste 5 días" (sin días "rojos" ni huecos marcados) | RB | S01 |
-| Fuerza por comida | Promedio de comidas con Fuerza al día y su escalón actual | RB-1 | S03 |
+| Proteína por comida | Promedio de comidas con proteína al día y su escalón actual | RB-1 | S03 |
 | Agua | Vasos promedio frente a su meta | RB-2 | S03 |
 | Pasos o minutos | Promedio de la semana, meta actual y días en que la cumplió; la meta de la siguiente semana | RB-3, §4 | S01 |
-| Fuerza (ejercicio) | Sesiones de la semana frente a su plan; nivel actual | RB-5 | S04 |
-| Mis molestias | Molestias de la semana con su comida; listas "Me cae bien" y "Por ahora, con cuidado" | RB-4, `07` F.8 | S02 |
+| Ejercicio de fuerza | Sesiones de la semana frente a su plan; nivel actual | RB-5 | S04 |
+| Mis molestias | Molestias de la semana con su comida; listas "Me cae bien" y "Para probar distinto" | RB-4, `07` F.8 | S02 |
 | Mi peso | **Línea de tendencia** de varias semanas, sin flechas de color ni frases sobre una sola pesada | RS-1 | S01 (se muestra desde 3 pesajes) |
 | Mi cintura | Medidas S00, S09, S12 | RS-2 | S09 |
 | Mi ánimo y mi sueño | Línea de varias semanas | RS-3, RS-4 | S02 |
@@ -334,7 +334,7 @@ En la web (tablero) y como **resumen semanal** por WhatsApp cada lunes, antes de
 
 > "Tu semana del 4 al 10 de enero:
 > • Contestaste tu registro 5 días.
-> • Fuerza: en 2 comidas casi todos los días.
+> • Proteína: en 2 comidas casi todos los días.
 > • Pasos: promedio de 4,120; tu meta era 3,800 y la cumpliste 5 días. Tu meta de esta semana: 4,100.
 > • Molestias: náusea leve 2 veces, las dos después de cenas grandes.
 > • Llevas 3 semanas con tu acción.
@@ -355,7 +355,7 @@ Una fila por persona; la vista de la cohorte se ordena por prioridad: **alertas 
 | Días de pausa | Cuántos y por qué (fiesta, viaje, síntomas, cambio indicado, familia) | No confundir pausa con silencio |
 | Acción de la semana | Cuál, tamaño (chica / estándar / ya lo domina), ¿se hizo? | Constancia |
 | Semanas con su acción | Conteo acumulado | Métrica de `08` |
-| Metas y qué propone la regla | Pasos o minutos, escalón de Fuerza, agua, nivel de fuerza; **sugerencia automática: sube / se queda / achicar / congelada** con la regla que la dispara (§4) | El coach confirma o ajusta en Tu lunes |
+| Metas y qué propone la regla | Pasos o minutos, escalón de proteína, agua, nivel de fuerza; **sugerencia automática: sube / se queda / achicar / congelada** con la regla que la dispara (§4) | El coach confirma o ajusta en Tu lunes |
 | Molestias de la semana | Tipo, intensidad, comida, si toleró líquidos | Patrones y rutas |
 | "Casi no comí" | Días en la semana y si fueron seguidos | Señal S-4 |
 | Ánimo y sueño | Número de esta semana y cambio frente a la anterior | Señal S-5 |
@@ -391,7 +391,7 @@ Una fila por persona; la vista de la cohorte se ordena por prioridad: **alertas 
 | **S00** | Contar pasos 3 días sin cambiar nada; contestar el mapa de antojos corto | 1 día de pasos y 1 respuesta del mapa | — (solo es observar) | — | RB-3, mapa corto |
 | **S01** | Contestar las 2 preguntas nocturnas 5 noches; mirar sus pasos (línea base) | Solo la pregunta 1, 3 noches | Anotar además, en una frase, qué le ayudó ese día | Guardar su "para qué" donde lo vea (fondo del celular, el refri); contárselo a alguien si quiere | RB-3, RB-6, RB-7 |
 | **S02** | Registrar molestias con la comida 4 días; tener a la mano el instructivo oficial de su presentación; marcar 2 dudas para su médico | Registrar solo cuando haya molestia; ubicar dónde está su instructivo | *(ya en tratamiento)* Empezar su lista "me cae bien" con lo que ya sabe | Revisar dónde guarda su medicamento y las fechas de su siguiente aplicación y su siguiente consulta (sin cantidades) | RB-4 (forma completa) |
-| **S03** | Fuerza un escalón arriba de su punto de partida, 5 días (§4.4); botella de agua a la vista | Fuerza solo en el desayuno; un vaso de agua al despertar | Fuerza en las 3 comidas y, si su plan la incluye, colación con Fuerza chica | En la comida familiar del domingo, servirse primero la Fuerza y en plato chico | RB-1, RB-2 |
+| **S03** | Proteína un escalón arriba de su punto de partida, 5 días (§4.4); botella de agua a la vista | Proteína solo en el desayuno; un vaso de agua al despertar | Proteína en las 3 comidas y, si su plan la incluye, colación con proteína | En la comida familiar del domingo, servirse primero la proteína y en plato chico | RB-1, RB-2 |
 | **S04** | 2 sesiones de fuerza nivel 1; meta de pasos o minutos ≥5 días | 1 sesión con 3 ejercicios × 1 serie; o 3 "snacks de ejercicio" en el día (`07` H.6) | 3 sesiones, o nivel 2 si ya entrenaba y su tamizaje lo permite | Una caminata con alguien (parque, mercado, plaza) | RB-3, RB-5 |
 | **S05** | 3 días de registro detallado; 2–3 sesiones de fuerza | 1 día de registro detallado solo con fotos; 1 sesión de fuerza | Leer su propio registro antes de que lo devuelva la nutrióloga; subir un escalón de fuerza (§4.3) | El tercer día de registro detallado | RD, RB-5 |
 | **S06** | Mapa de antojos 4 días; nombrar la ola al menos una vez | Mapa 2 días | Esperar a que baje la ola una vez, si quiere (nunca como primer paso; H3) | Incluir un día de fin de semana en el mapa | Mapa completo (§7) |
@@ -412,7 +412,7 @@ Una conducta nueva por fase, atada a algo que **ya pasa** en el día. Las anclas
 | Fase | Conducta ancla | Momento que ya existe (ejemplos) | Frase si-entonces de ejemplo | Por qué esta |
 |---|---|---|---|---|
 | **Todo el programa (apoyo)** | Contestar el registro | Lavarse los dientes en la noche | "Si me lavo los dientes en la noche, entonces contesto mi registro." (currículo S01-R) | Sostiene el automonitoreo |
-| **Fase 1 · Arranque (S03–S04)** | **Fuerza primero** en el plato | Servirse el desayuno; sentarse a la mesa | "Si me sirvo de comer, entonces pongo primero la Fuerza." (currículo S03-R) | Con GLP-1, la proteína es lo que más se queda corto [NU01 · opinión (consenso)] [NU02 · opinión (consenso)] |
+| **Fase 1 · Arranque (S03–S04)** | **Proteína primero** en el plato | Servirse el desayuno; sentarse a la mesa | "Si me sirvo de comer, entonces pongo primero la proteína." (currículo S03-R) | Con GLP-1, la proteína es lo que más se queda corto [NU01 · opinión (consenso)] [NU02 · opinión (consenso)] |
 | **Fase 2 · Construir (S05–S08)** | **Rutina de fuerza** en días fijos | Llegar a casa del trabajo; después de dejar a los hijos en la escuela | "Si es lunes, miércoles o viernes y llego a casa, entonces hago mi rutina antes de cambiarme." | La fuerza conserva músculo [EJ23 · ensayo]; se comprueba en S08 (EJE-1) |
 | **Fase 3 · Sostener (S09–S12)** | **Caminata diaria atada a un momento fijo** | Después de la comida fuerte; al bajar del transporte; al sacar al perro | "Si termino de comer, entonces salgo a caminar." (currículo S04-R) | Quien mantiene suele seguir activo [CO59 · asociación]; ejercicio y mantenimiento tras suspender [EJ02 · ensayo] |
 | **Consolidación** | La que la persona elija | La que ella diga | La escribe ella | Autonomía [CO56 · asociación] |
@@ -465,7 +465,7 @@ Una conducta nueva por fase, atada a algo que **ya pasa** en el día. Las anclas
 
 **Una sola métrica:** la persona elige pasos **o** minutos; no se suman como dos metas (`07` H.4). Puede cambiar en Tu lunes.
 
-### 4.3 Fuerza (`07` H.5)
+### 4.3 Ejercicio de fuerza (`07` H.5)
 
 Niveles: **1 · Arranque** (2 días/semana, 1–2 series de 8–12) · **2 · Constancia** (2–3 días, 2–3 series de 10–15) · **3 · Avance** (3 días, 3 series de 8–15 con más carga o más lento). Con las versiones adaptadas de `07` H.5 según su tamizaje.
 
@@ -484,18 +484,18 @@ Niveles: **1 · Arranque** (2 días/semana, 1–2 series de 8–12) · **2 · Co
 
 **Criterio de EJE-1 (currículo S08):** ≥2 sesiones por semana en 3 de las 4 semanas S05–S08.
 
-### 4.4 Proteína: escalera de comidas con Fuerza
+### 4.4 Proteína: escalera de comidas con proteína
 
 > Pendiente de nutrióloga. El motor solo cuenta **sí/no por comida**; cuántas palmas van en cada comida lo define la nutrióloga (`07` C.3).
 
 | Regla | Si… | Entonces… |
 |---|---|---|
 | R-PRO-1 Punto de partida | Es S03 | Se toma el promedio de los primeros 3 días de RB-1 (o la respuesta I1 del tamizaje). |
-| R-PRO-2 Escalera | — | **Escalón 1:** Fuerza en 1 comida (su ancla, normalmente el desayuno) → **Escalón 2:** en 2 comidas → **Escalón 3:** en las 3 comidas principales. |
+| R-PRO-2 Escalera | — | **Escalón 1:** proteína en 1 comida (su ancla, normalmente el desayuno) → **Escalón 2:** en 2 comidas → **Escalón 3:** en las 3 comidas principales. |
 | R-PRO-3 Subir | Cumplió su escalón ≥5 de 7 días | Sube un escalón la semana siguiente. |
 | R-PRO-4 Mantener | Cumplió 3–4 días | Se queda en su escalón. |
-| R-PRO-5 Días de poca hambre | Náusea o poca hambre | **Plato chico cuenta** si tuvo Fuerza, aunque sea media palma (`07` B.7). |
-| R-PRO-6 Al llegar a 3 | Ya está en el escalón 3 | Se mantiene. "Si ya lo dominas": Fuerza en colaciones o palmas según su plan (regla de las 4 horas de `07` F.5, pendiente de nutrióloga). |
+| R-PRO-5 Días de poca hambre | Náusea o poca hambre | **Plato chico cuenta** si tuvo proteína, aunque sea media palma (`07` B.7). |
+| R-PRO-6 Al llegar a 3 | Ya está en el escalón 3 | Se mantiene. "Si ya lo dominas": proteína en colaciones o palmas según su plan (regla de las 4 horas de `07` F.5, pendiente de nutrióloga). |
 | R-PRO-7 Ruta | "Hoy casi no comí" 2 días seguidos, o 3 en la semana | Señal S-4 (§9): nutrióloga. No se sube ni se baja nada. |
 
 ### 4.5 Agua
@@ -633,7 +633,7 @@ Toda pausa por síntomas recuerda: "Si los síntomas no te dejan comer o beber, 
 | 3. **A quién aviso** | ¿A quién le aviso? | "A mi coach, escribiéndole 'SOS'. Y a mi hermana, que camina conmigo." |
 | 4. **Mi primera acción chiquita** | ¿Qué es lo más fácil que puedo hacer hoy mismo? | "Un huevo con salsa en el desayuno y caminar 10 minutos después de comer." |
 | 5. **Lo que me digo** (desde S08) | ¿Qué frase me ayuda a volver sin regañarme? | "Un mal fin de semana no borra tres meses." |
-| 6. **Si algo cambia** (desde S12) | Si el costo, el abasto, un viaje o un cambio que indique mi médico mueve mi tratamiento, ¿qué hago? | "Lo platico con mi médico antes de quedarme sin medicamento y sigo con mi Fuerza, mi caminata y mi lunes." |
+| 6. **Si algo cambia** (desde S12) | Si el costo, el abasto, un viaje o un cambio que indique mi médico mueve mi tratamiento, ¿qué hago? | "Lo platico con mi médico antes de quedarme sin medicamento y sigo con mi proteína, mi caminata y mi lunes." |
 | 7. **Cuándo es más que un tropiezo** | ¿Cuándo pido ayuda de una persona? | "Si llevo dos semanas triste o sin ganas, o siento que como sin poder parar: le digo a mi coach que quiero hablar con la psicóloga." |
 
 Cierre fijo de la plantilla: "Si un día piensas en hacerte daño o sientes que ya no puedes más, no esperes: llama al 911 o a [línea de crisis — por confirmar, `06` D4]."
@@ -752,7 +752,7 @@ Y cuando hay un mapa anterior: "En diciembre tuviste 9 momentos de antojo en 3 d
 | Pedir ayuda o usar su plan SOS | No tener antojos |
 | Seguir el plan de su médico, **incluido un cambio o pausa que él indicó** | Ganarle a otras personas |
 | Pruebas de dominio superadas (explicó con sus palabras, armó su plan) | Bajar de talla como meta |
-| Subir de nivel de fuerza o de escalón de Fuerza | — |
+| Subir de nivel de fuerza o de escalón de proteína | — |
 | Logros que no son kilos: subir escaleras sin cansarse, jugar con los hijos o nietos, la ropa, la energía | — |
 
 Si la persona celebra sus kilos, el coach reconoce la emoción y la lleva a la conducta: "¡Qué gusto que te sientas así! ¿Qué hiciste estas semanas que crees que te ayudó?" No se amplifica el número.
@@ -761,7 +761,7 @@ Si la persona celebra sus kilos, el coach reconoce la emoción y la lleva a la c
 
 | Cuándo | Cómo | Ejemplo literal |
 |---|---|---|
-| **Inmediato** (cada registro) | Cierre que nombra lo que sí hizo (M-RB-09). Banco de frases propias que rotan para no sonar a robot | "Hoy hubo Fuerza en las 3 comidas. Tu músculo te lo agradece." |
+| **Inmediato** (cada registro) | Cierre que nombra lo que sí hizo (M-RB-09). Banco de frases propias que rotan para no sonar a robot | "Hoy hubo proteína en las 3 comidas. Tu músculo te lo agradece." |
 | **Semanal** (Tu lunes) | Resumen con 3 cosas que sí hizo + mensaje del coach con algo **concreto** de su semana | "Me encantó que el domingo te sirvieras primero el pollo en la comida con tu familia. Eso es justo lo difícil." |
 | **Hitos** | 4, 8 y 12 semanas con su acción; cierre de fase; primera sesión de fuerza; primer regreso | "Ya son 8 semanas con tu acción. No seguidas, ni perfectas: tuyas." |
 | **Regreso** | Al volver tras una ausencia | "¡Qué gusto leerte! Volver es lo más importante que se aprende aquí." |
@@ -819,7 +819,7 @@ En 19 revisiones sistemáticas, el uso sostenido de apps de salud se relacionó 
 
 | Dato | Para qué (si no cambia una meta, una ruta o una conversación, no se pide) | Canal | Quién lo ve |
 |---|---|---|---|
-| Fuerza por comida, agua, pasos o minutos, fuerza | Metas y progresión | WhatsApp o web | Persona, coach, nutrióloga |
+| Proteína por comida, agua, pasos o minutos, ejercicio de fuerza | Metas y progresión | WhatsApp o web | Persona, coach, nutrióloga |
 | Molestias con comida | Listas "me cae bien" y rutas de `06` | WhatsApp o web | Persona, coach, nutrióloga; médico responsable si hay alerta |
 | Preguntas nocturnas, ánimo, sueño, conducta alimentaria (RS-7) | Constancia, SOS y rutas | WhatsApp o web | Persona, coach; psicóloga si hay ruta |
 | Peso y cintura | Tendencia y evaluación | WhatsApp o web (la persona elige; puede pedir **solo web**) | Persona, coach, médico responsable; nunca en grupo |

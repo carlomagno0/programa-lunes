@@ -16,7 +16,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | Lun 14 | **S00-C1** Qué es Lunes y qué no | Web (enlace por WhatsApp) |
 | Lun 14 | **S00-C3** Lunes no es urgencias (va justo antes del final del tamizaje) | Formulario web |
 | Lun 14–mar 15 | **Tamizaje** (`06` §2) y su teach-back (`06` §2.2) | Formulario web |
-| Mar 15–mié 16 | Llamada de bienvenida con el coach (revisa el tamizaje; repite el caso de S00-C3) | Llamada o videollamada |
+| Mar 15–mié 16 | Llamada de bienvenida con el coach, 15–20 min (revisa el tamizaje; repite el caso de S00-C3) | Llamada o videollamada |
 | Mié 16 | **S00-C2** Cómo funciona tu semana · **S00-C4** Tu hora y tu día | Web |
 | Mié 16 | **S00-C5** Tu punto de partida (línea base) | Web |
 | Mié 16–vie 18 | **S00-M** Mapa de antojos corto (3 días) + contar pasos 3 días | WhatsApp |
@@ -121,6 +121,8 @@ Respuestas a la interacción:
 >
 > *Imagen: una flecha suave hacia un botón "Seguir".*
 
+**Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`), visible antes del botón "Seguir". Se pone en la bienvenida por indicación del revisor (2026-11-24).
+
 **Nivel 3 · A fondo**
 Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfermedad y te ayuda a cambiar hábitos. La terapia psicológica la da una psicóloga con cédula y los planes de alimentación los firma una nutrióloga con cédula (`limites.md` §2). Lunes no receta ni vende medicamentos, y no da ni ajusta dosis (`limites.md` §1). Seguir tu tratamiento significa seguir el plan que acordaste con tu médico; si tu médico lo cambia o lo pausa, eso también es seguir tu plan (`limites.md` §1).
 
@@ -207,7 +209,7 @@ Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfer
 
 **Interacción (teach-back):** es la pregunta de `06` §2.2, que aparece al final del tamizaje. No se duplica aquí. En la llamada de bienvenida el coach hace la versión del currículo:
 > "Llevas horas con un dolor fuerte en el abdomen que no se quita y te llega a la espalda. ¿Qué haces?"
-**Aprobado (⚠ MED-3):** va a urgencias o al 911, o con su médico de inmediato; no espera a escribirle al coach. **Si no aprueba:** el coach repasa T2 y T3 en la misma llamada y vuelve a preguntar con otras palabras. No se dice "mal"; se dice "vamos a repasarlo juntos, es la regla más importante".
+**Aprobado (⚠ MED-3):** dice que va a **urgencias o llama al 911**. "Con mi médico" solo cuenta si agrega "y si no lo localizo, a urgencias". Escribirle al coach, esperar o tomar algo y ver cómo amanece no aprueba. **Si no aprueba:** el coach repasa T2 y T3 en la misma llamada y vuelve a preguntar con otras palabras. No se dice "mal"; se dice "vamos a repasarlo juntos, es la regla más importante".
 
 **Quiz que no castiga**
 
@@ -241,7 +243,7 @@ Los medicamentos de este tipo son seguros para la mayoría, pero tienen señales
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
 | Elige a) o c) en P1 | Quiz | Objetivo crítico | Repasa T2–T3 en la llamada y repite el caso |
-| Teach-back de `06` §2.2 o de la llamada sin "urgencias / 911 / médico ya" | Formulario o llamada | `06` §2.2 | Explica otra vez y vuelve a preguntar; no avanza hasta que lo diga con sus palabras |
+| Teach-back de `06` §2.2 o de la llamada sin "urgencias / 911" (o "mi médico, y si no lo localizo, urgencias") | Formulario o llamada | `06` §2.2 | Explica otra vez y vuelve a preguntar; no avanza hasta que lo diga con sus palabras |
 | Escribe que **hoy** tiene alguno de los síntomas de T3–T5 | Cualquier campo libre | `06` §3 (foco rojo) o §7 (crisis), nivel 3 | Mensaje modelo de `06` §3 o §7 de inmediato; avisa y registra |
 
 **Notas para el revisor**
@@ -520,13 +522,13 @@ Planear una conducta con una señal de tu rutina diaria ayudó a que se volviera
 
 **T7 · Interacción**
 > ¿Cómo te sientes al tomar tu punto de partida?
-> - Tranquila/o
+> - {Tranquila|Tranquilo}
 > - Con curiosidad
 > - Me da nervio ver mis números
 > - Me pone mal medirme o pesarme (sensible → ruta)
 > - Otra: ____
 >
-> *Imagen: ninguna; botones.* (El sistema muestra "Tranquila" o "Tranquilo" según el perfil.)
+> *Imagen: ninguna; botones.*
 
 Respuestas:
 - **"Me da nervio ver mis números":** "Es muy común. Puedes pedir que no te mostremos el número de la báscula por ahora; tu coach lo guarda y lo ven juntos."
@@ -633,6 +635,6 @@ Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que
 
 ## Notas de coherencia de la semana 0 (para el orquestador)
 
-1. **Duración de la llamada de bienvenida:** el mapa (§4.1) y el currículo (S00) dicen ~30 min; `06` §2.1 dice 15–20 min. Estas piezas no dependen de la duración; hay que unificarlo en `05`.
+1. **Duración de la llamada de bienvenida:** se usa 15–20 min (indicación del revisor, igual que `06` §2.1). El mapa (§4.1) todavía dice ~30 min; lo corrige el orquestador.
 2. **Orden S00-C3 y tamizaje:** propongo que S00-C3 vaya dentro del formulario, justo antes del teach-back de `06` §2.2, para que la persona aprenda la regla antes de que se le pregunte. El caso del currículo (dolor que llega a la espalda) se hace en la llamada.
 3. **Pasos:** S00 cuenta 3 días; `07` H.3 pide 7 días de línea base en la "semana 1". Ver nota en `semana-01.md`.
