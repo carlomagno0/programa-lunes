@@ -1,6 +1,6 @@
 # Acompañamiento humano: el coach de Lunes
 
-Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional (psicóloga con cédula)` (lo de comida, también nutrióloga con cédula; lo de medicamento y síntomas, médico responsable) · Fecha: 2026-11-23 (ajustado 2026-11-24: bienvenida de 15–20 min, coherencia con 06 y 04) · Entregable 5 de `00-empieza-aqui/encargo.md`
+Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional (psicóloga con cédula)` (lo de comida, también nutrióloga con cédula; lo de medicamento y síntomas, médico responsable) · Fecha: 2026-11-23 (ajustado 2026-11-24: bienvenida de 15–20 min, coherencia con 06 y 04) · Entregable 5 de `00-empieza-aqui/encargo.md`
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo este documento es **PROPUESTA**. Ningún guion se usa con una persona hasta que lo apruebe la psicóloga con cédula (estilo, emociones, conducta alimentaria) y, en lo que toca medicamento o síntomas, el médico responsable de Lunes. No contiene dosis, ajustes, conversiones ni marcas. No promete kilos ni plazos.
 >
@@ -42,14 +42,14 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | Deriva a nutrióloga, psicóloga o médico y da seguimiento hasta el cierre | Promete kilos, plazos, "para siempre" ni que "todo va a estar bien" |
 | Documenta lo mínimo necesario en el registro seguro | Guarda capturas, reenvía conversaciones o usa su WhatsApp personal (06 §10.1) |
 
-**Por qué un coach humano.** La revisión del registro por otra persona suma: pesarse funciona dentro de un programa y con alguien a quien rendir cuentas [CO48 · ensayo]; app + coach mejoró los resultados frente a la app sola [CO51 · ensayo]; registrar se asocia con bajar de peso [CO47 · asociación]. Para el **apego** al medicamento, las intervenciones basadas en conducta funcionan mejor que las que solo informan [CO23 · ensayo] y la entrevista motivacional mejora el apego a medicamentos [CO27 · ensayo]. Las personas entrevistadas por Lunes lo dicen de otro modo: una plataforma "suena al bot de Amazon que no resuelve nada" y "sentirse acompañado es lo que evita que se vayan" (lo-determinante §6; voces anonimizadas, no son evidencia). **Lo que no sabemos:** no hay estudios del valor que agrega un coach a personas con GLP-1 (s/d) [informe Noom §4 · opinión].
+**Por qué un coach humano.** La revisión del registro por otra persona suma: pesarse funciona dentro de un programa y con alguien a quien rendir cuentas [CO48 · ensayo]; combinar coaching con apps de automonitoreo se asoció a −2.2 kg [CO51 · ensayo] (comparador: s/d en la síntesis); registrar se asocia con bajar de peso [CO47 · asociación]. Para el **apego** al medicamento, las intervenciones basadas en conducta funcionan mejor que las que solo informan [CO23 · ensayo] y la entrevista motivacional mejora el apego a medicamentos [CO27 · ensayo]. Las personas entrevistadas por Lunes lo dicen de otro modo: una plataforma "suena al bot de Amazon que no resuelve nada" y "sentirse acompañado es lo que evita que se vayan" (lo-determinante §6; voces anonimizadas, no son evidencia). **Lo que no sabemos:** no hay estudios del valor que agrega un coach a personas con GLP-1 (s/d) [informe Noom §4 · opinión].
 
 ### 1.2 Transparencia: quién escribe cada mensaje
 
 Noom promete "coaches reales" y en 8 días solo mandó mensajes automáticos escritos en primera persona, como si fueran de alguien (`04-benchmark-noom/…` §3.12 #2). Lunes hace lo contrario:
 
 1. **El coach se presenta con su nombre real** y firma o queda identificado en cada conversación. Nunca se usan nombres inventados ni "personajes".
-2. **Todo mensaje automático empieza con la etiqueta** "Mensaje automático de Lunes:" y **nunca** habla en primera persona como si fuera el coach ("Hola, soy tu coach…" está prohibido en un automático).
+2. **Todo mensaje automático empieza con la etiqueta** "Mensaje automático de Lunes:" y **nunca** habla en primera persona como si fuera el coach ("Hola, soy tu coach…" está prohibido en un automático). **Si la persona pidió vista previa discreta** (06 §2.3 M1), la etiqueta es **"Mensaje automático:"** (sin "Lunes"); en el resto de este documento, donde dice "Mensaje automático de Lunes:", se usa esa versión para esas personas.
 3. **Si la persona pregunta "¿eres un bot?"**, se contesta con la verdad (G-02).
 4. **Si el coach falta** (vacaciones, enfermedad), se avisa a la persona quién lo cubre, con su nombre, antes de que pase. Nadie escribe "como si fuera" otro coach.
 5. **Lo que el coach promete, lo cumple:** si dice "te escribo el jueves", escribe el jueves. Si no va a poder, avisa antes.
@@ -152,9 +152,9 @@ Abreviaturas: **R** = ritual "Tu lunes"; **PD** = prueba de dominio; ⚠ = objet
 | Semana | Contacto (tipo, duración) | Qué revisa | Qué pregunta (ejemplos) | Qué decide | Qué documenta |
 |---|---|---|---|---|---|
 | **S00 · Tu punto de partida** | **Llamada de bienvenida** (video o teléfono, 15–20 min, guion §2.3) + mensajes de bienvenida y de acuerdo de reenganche (G-01, G-01b) | Tamizaje: ruta Verde/Amarillo y banderas (06 §2.4); línea base; entrada (por iniciar / ya en tratamiento / lo dejé); plan del médico en palabras de la persona; PD ⚠ MED-3 (caso de urgencias) | "¿Qué te trajo a Lunes?", "¿Qué te gustaría que fuera distinto en 3 meses?", "Cuando te sales del camino, ¿cómo prefieres que te busque?" | Tamaño de las primeras acciones (COM-B); hora de lección, día de pesaje y canal; **acuerdo de reenganche** (§5.2); si hace falta llamada de la psicóloga (amarillo en F o G, 06 §2.1); plan "a dónde voy si no localizo a mi médico" si B2 salió amarillo | Ficha de inicio (§2.4): ruta, banderas, entrada, para qué (si ya lo dijo), acuerdo de reenganche, PD MED-3 |
-| **S01 · Es una enfermedad, y tienes un para qué** | Respuesta escrita al primer R (G-04 a G-07) + 1 mensaje a mitad de semana | Que el R funcione; primer pesaje (sin comentar número); 2 preguntas nocturnas; pasos sin meta; su **señal de alerta**; PD MED-5 (la tía que dice "nomás cierra la boca") | "¿Qué notaste esta semana en tu hambre?", "¿Para qué lo haces? ¿Y eso para qué?" | Si aparece lenguaje de vergüenza ("no sirvo") → nivel 1 de 06 §6.2; si sale desesperanza → 06 §6.3 | R hecho sí/no; PD; señal de alerta; "mi para qué" |
+| **S01 · Es una enfermedad, y tienes un para qué** | Respuesta escrita al primer R (G-04 a G-07) + 1 mensaje a mitad de semana | Que el R funcione; primer pesaje (sin comentar número); 2 preguntas nocturnas; pasos sin meta; su **señal de alerta**; PD MED-5 (la tía que dice "nomás cierra la boca") | "¿Qué notaste esta semana en tu hambre?", "Completa la frase: 'Lo hago para poder ___'. ¿Cómo se vería eso un día cualquiera? Por ejemplo: subir al camión sin cansarme, sentarme en el piso a jugar con mi nieta, ir a la boda de mi sobrina con ganas de bailar." | Si aparece lenguaje de vergüenza ("no sirvo") → nivel 1 de 06 §6.2; si sale desesperanza → 06 §6.3 | R hecho sí/no; PD; señal de alerta; "mi para qué" |
 | **S02 · Tu medicamento** | Respuesta al R + **revisión de todas las respuestas de la PD** (currículo C2) | Registro de síntomas con comidas; si tiene su instructivo; si su médico o personal de salud **ya revisó su técnica**; PD ⚠ MED-1/2/3 (3 casos) | "¿Cómo se ha sentido tu cuerpo esta semana?", "¿Alguien de tu equipo de salud ya vio cómo te aplicas?" | Corrige esa semana un error en (a) o (b) (G-09); si la técnica no la ha revisado nadie → preparar la pregunta para su consulta (G-24); cualquier foco rojo → 06 §3 | PD con resultado por caso; técnica revisada sí/no; derivaciones |
-| **S03 · Comer con poca hambre** | Respuesta al R + revisión de PD | Proteína en cada comida (sí/no), veces que come al día, agua; PD ⚠ NUT-6 (foto o descripción + caso de náusea) | "¿Cuántas veces comiste ayer? ¿Hubo proteína?", "¿Qué te costó más?" | Si come menos de 2 veces al día varios días o casi sin proteína → **derivación a nutrióloga** (§6); con mareo o debilidad → médico (06 §4) | PD; comidas/día promedio; bandera "come muy poco" |
+| **S03 · Comer con poca hambre** | Respuesta al R + revisión de PD | Proteína en cada comida (sí/no), veces que come al día, agua; PD ⚠ NUT-6 (foto o descripción + caso de náusea) | "¿Cuántas veces comiste ayer? ¿Hubo proteína?", "¿Qué te costó más?" | Umbral de 06 §4 ("poco apetito"): come menos de 2 veces al día varios días o casi no come proteína → **derivación a nutrióloga** (§6); con debilidad, mareo o baja muy rápida → médico; si es por miedo a subir → psicóloga (06 §4, §6.1) | PD; comidas/día promedio; bandera "come muy poco" |
 | **S04 · Moverte desde donde estás · cierre de fase 1** | Respuesta al R + **llamada de cierre de fase** (15–20 min, guion §2.3) | Tendencia de 4 semanas (peso, pasos, proteína, molestias); PD EJE-3 y PRO-1; **rúbrica de fase ⚠** (4 escenarios); tamizaje breve de ánimo y conducta alimentaria de la semana 4 (06 §2.1 y §6.4); fecha de su siguiente consulta y de su siguiente pluma (TRA-4) | "Mirando estas 4 semanas, ¿qué te llevas?", "¿Cómo ves tu siguiente consulta y tu siguiente pluma?" | Meta de pasos siguiente (regla de 04); corrige errores en (2) o (3) de la rúbrica esa semana; si teme no poder pagar → G-21 y módulo RR2 | Rúbrica 4/4 sí/no; tamizaje semana 4; plan de consulta |
 | **S05 · Densidad, plato y números** | Respuesta al R + revisión de los 3 días de registro detallado **con la nutrióloga** | 3 días de macros y kcal; PD NUT-2 y NUT-4; sesiones de fuerza | "¿De dónde vino tu proteína?", "¿Cómo te sentiste registrando?" | Si registrar le da angustia o lo usa para comer cada vez menos → **se suspende el registro detallado** y se avisa a nutrióloga o psicóloga (mapa §10) | PD; reacción al registro; fuerza/semana |
 | **S06 · Hambre del cuerpo, hambre de la emoción** | Respuesta al R + revisión del mapa de antojos | Mapa de antojos de 4 días; PD NUT-1; respuestas a la pregunta del R sobre comer sin poder parar o dejar de comer por miedo (06 §6.4) | "¿En qué momento apareció más el antojo? ¿Qué estaba pasando?" | Sospecha de atracón, comer a escondidas o compensar → **nivel 2, psicóloga** (§6 y 06 §6) | PD; patrón principal del mapa; banderas |
@@ -301,7 +301,7 @@ El coach busca que **la persona** diga por qué quiere cambiar ("lo hago para po
 Tres herramientas sencillas:
 
 1. **La escala del 0 al 10:** "Del 0 al 10, ¿qué tan importante es para ti [la caminata]?" → "¿Por qué un 6 y no un 3?" (la respuesta son sus razones) → "¿Qué te haría pasar de 6 a 7?"
-2. **"¿Y eso para qué?"** hasta llegar a algo que le importe de verdad (mismo ejercicio de S01-L5).
+2. **"Lo hago para poder ___"**: la persona completa la frase y el coach le pide **una escena concreta** de su vida ("¿cómo se vería un sábado cualquiera?": jugar futbol con su hijo, aguantar la caminata a la iglesia, cargar las bolsas del mercado sin parar). La escena se guarda como su "mi para qué" (S01-L5).
 3. **Mirar adelante:** "Si dentro de un año siguieras igual que hoy, ¿cómo te sentirías? ¿Y si lo lograras?"
 
 | Malo (el coach da las razones) | Bueno (la persona las dice) |
@@ -376,7 +376,7 @@ Parte 1, el día que entra:
 > "Hola, [Nombre]. Soy [Nombre del coach] y voy a ser tu coach en Lunes. Soy una persona real y voy a leer lo que me escribas.
 > Mi trabajo es acompañarte con tus hábitos de comida y movimiento y con tu semana. Tu medicamento y tu dosis los ve tu médico; yo no los cambio ni los recomiendo. Tampoco doy terapia: si la necesitas, te conecto con nuestra psicóloga."
 
-> "Te respondo en [horario]. Lunes no es un servicio de urgencias: si tienes una emergencia médica o piensas en hacerte daño, llama al 911 o ve a urgencias. Algunos mensajes de Lunes son automáticos (recordatorios, el aviso de fuera de horario); siempre dicen 'Mensaje automático de Lunes' para que sepas que no soy yo.
+> "Te respondo en [horario]. Lunes no es un servicio de urgencias: si tienes una emergencia médica o piensas en hacerte daño, llama al 911 o ve a urgencias. Algunos mensajes de Lunes son automáticos (recordatorios, el aviso de fuera de horario); siempre empiezan con 'Mensaje automático de Lunes' [o 'Mensaje automático', si pediste vista previa discreta] para que sepas que no soy yo.
 > ¿Qué día y hora te acomoda para una llamada de 15 a 20 minutos para conocernos?"
 
 *(El aviso de urgencias es el mensaje modelo de 06 §1.1. Si Carlo decide no tener guardia (06 D3), se agrega literal la frase de 06 §1.1: "Fuera de nuestro horario [por confirmar] nadie de Lunes lee los mensajes, ni siquiera si escribes que estás en peligro. En ese caso llama al 911 o a [línea de crisis — por confirmar]." Es la misma que ya aceptó en el consentimiento M3.)*
@@ -406,11 +406,11 @@ Variantes por entrada (una línea más en la parte 1):
 
 **G-02 · "¿Eres un bot?" / "¿Hablo con una persona?"**
 
-> "Sí, soy una persona: [Nombre del coach]. Los mensajes que dicen 'Mensaje automático de Lunes' son los únicos automáticos, como los recordatorios. Lo demás lo escribo yo."
+> "Sí, soy una persona: [Nombre del coach]. Los mensajes que empiezan con 'Mensaje automático de Lunes' [o 'Mensaje automático', si pediste vista previa discreta] son los únicos automáticos, como los recordatorios. Lo demás lo escribo yo."
 
 Variante si fue un automático el que generó la duda:
 
-> "Ese mensaje fue automático, por eso decía 'Mensaje automático de Lunes'. Perdón si se sintió frío. Yo soy [Nombre del coach] y aquí estoy. ¿Qué necesitabas?"
+> "Ese mensaje fue automático, por eso empezaba con 'Mensaje automático'. Perdón si se sintió frío. Yo soy [Nombre del coach] y aquí estoy. ¿Qué necesitabas?"
 
 **G-03 · Cuando el coach se va a ausentar**
 
@@ -501,7 +501,9 @@ Si vuelve a fallar: el coach lo repasa por llamada esa semana y lo anota para su
 
 ### 4.4 Tropiezo y "ya la regué" (H7)
 
-Técnica (H7, reestructuración después de un tropiezo): tres preguntas —¿qué estoy pensando?, ¿qué evidencia hay?, ¿qué respuesta me ayuda a volver?—, bajar hasta la idea de fondo y la prueba de "¿se lo dirías a tu mejor amiga?". Respaldo: TCC en obesidad [CO16 · ensayo]; aquí es **psicoeducación**, no terapia (la TCC como tratamiento es de psicología [N35 · ensayo]).
+Técnica: reestructurar después de un tropiezo, con las **tres preguntas de Lunes**: **"¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?"** (redacción propia; de Macklin H7 solo se toma la idea general, no sus preguntas ni sus variantes). Respaldo: TCC en obesidad [CO16 · ensayo]; aquí es **psicoeducación**, no terapia. Que la TCC como tratamiento la dé psicología lo dice `limites.md` §2; N35 solo es **un ensayo pequeño** (70 mujeres, 8 semanas) con TCC aplicada por psicóloga [N35 · ensayo], no una regla.
+
+Si el tropiezo se alarga a varias semanas, el coach propone abrir **"Mi plan de regreso"** (el plan de recaída del motor de hábitos, 04 §6; ya no se llama "plan SOS").
 
 **G-10 · "Ya la regué"**
 
@@ -510,9 +512,11 @@ Técnica (H7, reestructuración después de un tropiezo): tres preguntas —¿qu
 
 Segundo mensaje, según lo que conteste:
 
-> "Te estás diciendo 'nunca voy a poder'. Si tu mejor amiga te contara que comió de más en una boda y te dijera 'nunca voy a poder', ¿qué le dirías?"
+> "Te estás diciendo 'nunca voy a poder'. ¿Es del todo cierto? ¿Qué parte de lo que llevas hecho dice otra cosa?"
 
-> "Eso mismo vale para ti. ¿Qué es lo primero que puedes hacer mañana para volver a tu camino? Algo chiquito basta."
+> "Y si alguien que te quiere te escuchara decir eso, ¿qué te diría?"
+
+> "Quédate con eso. ¿Qué es lo primero que puedes hacer mañana para volver a tu camino? Algo chiquito basta."
 
 Variantes:
 - *"Ya para qué sigo, ya lo eché a perder"* (todo-o-nada): "Suena a que sientes que todo o nada. ¿Qué parte de lo que llevas hecho sigue ahí, aunque este fin de semana haya sido distinto?"
@@ -555,6 +559,8 @@ Variantes:
 
 **G-13 · La persona cuenta una molestia**
 
+*Excepción de seguridad a la regla de una pregunta por mensaje (§3.2): aquí van varias preguntas juntas porque hay que descartar un foco rojo rápido.*
+
 > "Gracias por contarme, [Nombre]. Para entender bien: ¿qué sientes, desde cuándo, y del 0 al 10 qué tan fuerte es?"
 
 Y en el mismo mensaje o en el siguiente, el filtro rápido:
@@ -566,7 +572,7 @@ Y en el mismo mensaje o en el siguiente, el filtro rápido:
 
 **G-14 · Molestia esperada, sin foco rojo**
 
-> "Por lo que me cuentas, suena a una de las molestias que pueden pasar con el tratamiento, sobre todo al inicio o cuando tu médico hace un cambio. ¿Te comparto lo que a muchas personas les ayuda con la comida?"
+> "Lo que me cuentas está entre las molestias que el programa explica; quien confirma qué es, es tu médico. ¿Te comparto lo que a muchas personas les ayuda con la comida?"
 
 > "[Una o dos ideas de 06 §4 para ese síntoma, por ejemplo con náusea: porciones más chicas y más seguido, comer despacio y evitar lo frito o muy picante mientras dure.] Anótalo en tu registro con lo que comiste; así vemos si hay un patrón."
 
@@ -597,7 +603,9 @@ Variantes:
 
 Paso 1, abrir y escuchar (no informar todavía):
 
-> "Te escucho, [Nombre]. Es una decisión importante y me da gusto que la platiques. ¿Me cuentas qué te está haciendo pensar en dejarlo?"
+> "Te escucho. ¿Me cuentas qué te está haciendo pensar en dejarlo?"
+
+*(Texto literal de 06 §5.2.)*
 
 Paso 2, reflejar según lo que diga:
 
@@ -606,9 +614,11 @@ Paso 2, reflejar según lo que diga:
 - *"No veo resultados":* "Sientes que el esfuerzo no se nota." → G-11 (meseta).
 - *Miedo o "no le veo caso":* 06 §6.3 (preguntar si es por el tratamiento o por la vida).
 
-Paso 3, con permiso, la información de 06 §5.2:
+Paso 3, pedir permiso y dar la información con el **texto literal de 06 §5.2**:
 
-> "¿Te puedo compartir algo que conviene saber antes de decidir? Al suspenderlo, el cuerpo tiende a recuperar parte del peso; por eso vale la pena planearlo con tu médico, no dejarlo de golpe por tu cuenta. Si tu médico y tú deciden pausar o cambiar, no es un fracaso: es parte de tu plan, y Lunes sigue contigo."
+> "¿Te puedo compartir algo antes de que decidas?"
+
+> "Es una decisión que vale la pena tomar con tu médico. Lo que sabemos es que al suspenderlo el cuerpo tiende a recuperar parte del peso, por eso conviene planearlo. Si tu médico y tú deciden pausar o cambiar, no es un fracaso: es parte de tu plan, y Lunes sigue contigo."
 
 *(Base: [CO05 · ensayo] [ME36 · ensayo]; adherencia = plan acordado, `limites.md` §1.)*
 
@@ -643,6 +653,10 @@ Con estilo motivacional, después:
 > "¿Quieres que te ayude a encontrar la parte del instructivo donde viene eso?"
 
 > "Y para la próxima, ¿qué te ayudaría a acordarte? Algunas personas ponen una alarma el mismo día de cada semana. ¿Te pongo un recordatorio?"
+
+Variante para medicamento **diario** (tableta o inyección diaria):
+
+> "Y para la próxima, ¿qué te ayudaría a acordarte? Algunas personas ponen una alarma a la hora que te toca, o lo atan a algo que ya hacen todos los días. ¿Te pongo un recordatorio a esa hora?"
 
 Si es la segunda o tercera vez seguida: "Ya van [número] veces seguidas. Esto conviene platicarlo con tu médico antes de seguir. ¿Lo anotamos para tu consulta?" Si se aplicó de más tratando de reponer → **foco rojo de 06 §3** ("se aplicó de más").
 
@@ -809,10 +823,10 @@ Variante si la persona no quiere seguir en consolidación:
 ### 5.1 Principios
 
 1. **Lo hace una persona.** El reenganche lo escribe el coach con un mensaje humano, no una plantilla de "¡no te rindas!" (06 §6.4). Lo único automático es la **tarjeta de regreso** del día 3 que define el motor de hábitos (`04-motor-de-habitos.md` §5.4, RE-1), y lleva la etiqueta "Mensaje automático de Lunes:" (§1.2). Después de eso, los recordatorios automáticos de lección **se apagan** para que no se junten automáticos y coach (sería acoso).
-1b. **Coherencia con el motor (04 §5.4–5.5).** Los días cuentan igual que en 04: días hábiles sin registro base **ni** mensaje de la persona, **sin** pausa avisada. Las reglas RE-1 a RE-8 de 04 son la versión del sistema; esta sección es la versión del coach (quién escribe y qué dice).
+1b. **Cómo se cuentan los días (igual que 04 §5.4).** Se cuentan **días naturales** sin registro base **ni** mensaje de la persona, **sin** pausa avisada. Los mensajes **solo se envían en días hábiles** y en horario del coach: si el día 3 cae en sábado, R-1 sale el lunes. Las reglas RE-1 a RE-8 de 04 son la versión del sistema; esta sección es la versión del coach (quién escribe y qué dice).
 2. **Nunca retención disfrazada de salud.** No se dice "si dejas el programa vas a recuperar el peso", "tu salud depende de que sigas", "no te rindas" ni "inténtalo un mes más" (`limites.md` §4; Noom lo hace el día de cobro, `04-benchmark-noom/…` §3.12 #9). Ningún mensaje de reenganche menciona pagos; si hay algo de cobro, va aparte y etiquetado.
 3. **Se ofrece pausar y salir, no solo volver.** Salir es una opción válida y se dice cómo.
-4. **Se detiene.** Máximo **4 mensajes del coach en 30 días** (propuesta de este archivo; 04 propone seguir con un mensaje mensual de "puerta abierta": decisión de Carlo, §11 A8). Si la persona escribe **"ALTO"** (la palabra que usa 04) o dice "no", "después" o "ya no", se respeta en ese momento y se confirma una sola vez.
+4. **Se detiene.** Máximo **4 mensajes del coach en 30 días** (R-1 a R-4), igual que 04 §5.4. Si la persona escribe **"ALTO"** o dice "no", "después" o "ya no", se respeta en ese momento y se confirma una sola vez.
 5. **Primero, seguridad.** Si la persona dejó de entrar **después de un mensaje negativo**, con una alerta abierta o con un foco rojo reciente, **no es reenganche: es seguimiento de 06** (06 §6.4 "Registro y actividad", §7.1 paso 8 y §8.3 "no localizable"). La escalera de abajo es para inactividad sin señales de riesgo.
 6. **Faltar no se castiga.** La lección espera donde se quedó; no hay rachas que se pierden (mapa §4.4 reglas 2 y 3).
 
@@ -835,7 +849,7 @@ El coach adapta las palabras de abajo a ese acuerdo. El contenido (ofrecer retom
 | **3 días** | Sistema (tarjeta de regreso **etiquetada** como automática, texto de 04 §5.4) **+ coach** ≤24 h hábiles | WhatsApp, texto (o audio si lo acordó) | R-1 | Retomar donde se quedó | Se apagan los recordatorios automáticos de lección; el ritual del lunes sigue disponible |
 | **7 días** | Coach | WhatsApp, texto | R-2 | Retomar en chiquito, pausar o salir | Si elige pausa → R-P |
 | **14 días** | Coach | WhatsApp, texto + ofrecer llamada de 10 min (si lo acordó) | R-3 | Seguir desde donde se quedó, saltar a la semana de su grupo con resumen (módulo RR4), pausar o salir (mapa §4.4 regla 3) | Se avisa a supervisión en la reunión semanal |
-| **30 días** | Coach | WhatsApp, texto | R-4 (último) | Puerta abierta; cómo volver o darse de baja | **Se detiene** (opción B de §11 A8). No hay más mensajes de reenganche. Estado: "inactiva". *(04 RE-6 agrega un mensaje a los 21 días y uno mensual después de 30: si Carlo elige esa opción, se usa R-4 sin la frase "último mensaje" y el mensual de 04)* |
+| **30 días** | Coach | WhatsApp, texto | R-4 (último) | Puerta abierta; cómo volver, cómo pedir que no le escriban ("ALTO") o darse de baja | **Se detiene.** No hay más mensajes de reenganche. Estado: "inactiva". Igual que 04 §5.4 (RE-6) |
 | Después de 30 días | — | — | Nada, salvo que la persona escriba | — | Única excepción: la invitación a la medición de 6 o 12 meses, **solo** si dio el consentimiento de evaluación (06 §10.1, consentimiento 5), una vez, etiquetada como "Evaluación de Lunes", opcional |
 
 **R-0 · Alerta temprana (S01–S02)**
@@ -912,11 +926,11 @@ Urgencia: **"mismo día"** = derivación abierta hoy, profesional en ≤24 h (06
 | Situación | A quién | Urgencia | Mensaje a la persona (literal) | Fuente / base |
 |---|---|---|---|---|
 | **El plan de comida no le funciona** (no le gusta, no le alcanza el tiempo o el dinero, no le cae bien) | Nutrióloga | Programada | "Gracias por decirme que el plan no te está funcionando; eso nos sirve mucho. ¿Te parece si se lo paso a [nutrióloga — por confirmar] para que lo ajuste contigo? Le contaría qué parte no te acomoda: [lo que dijo]. ¿Estás de acuerdo?" | Nutrióloga ajusta planes (`limites.md` §2; 07) |
-| **Come muy poco**: menos de 2 veces al día varios días, o casi sin proteína | Nutrióloga | Pronto. **Mismo día** si además hay mareo, debilidad o baja muy rápida (y médico, 06 §4) | "Me contaste que hay días en que casi no comes. Con este tratamiento pasa mucho, y comer muy poco te puede quitar músculo y energía. Me gustaría que lo viera [nutrióloga — por confirmar] contigo esta semana. ¿Te parece?" | [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]; 06 §4 |
-| **Come poco por miedo a subir** | Psicóloga (+ nutrióloga) | Nivel 2: mismo día (06 §6.1 "restricción por miedo") | "Gracias por contármelo con tanta confianza. Lo que describes merece el apoyo de una especialista, no solo lecciones. Me gustaría conectarte hoy con [psicóloga aliada — por confirmar]. ¿Me das permiso?" | 06 §6.1–6.2 |
-| **Sospecha de atracón** (mucha comida en poco tiempo, sin poder parar; a escondidas) | Psicóloga | Nivel 2: coach mismo día; psicóloga ≤72 h hábiles (≤24 h si hay compensación) | "Gracias por decírmelo. Eso le pasa a más personas de las que crees y tiene tratamiento. Quien mejor te puede ayudar es [psicóloga aliada — por confirmar]. ¿Te parece si le paso tu caso hoy? Le contaría solo lo que me dijiste." | [CO19 · ensayo] [CO18 · ensayo]; 06 §6.1 |
+| **Come muy poco** (umbral de 06 §4, que manda): menos de 2 veces al día varios días, o casi no come proteína | Nutrióloga | Pronto. **Mismo día** si además hay mareo, debilidad o baja muy rápida (y médico, 06 §4) | "Me contaste que hay días en que casi no comes. Con este tratamiento pasa mucho, y comer muy poco te puede quitar músculo y energía. Me gustaría que lo viera [nutrióloga — por confirmar] contigo esta semana. ¿Te parece?" | [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]; 06 §4 |
+| **Come poco por miedo a subir** | Psicóloga (+ nutrióloga) | Nivel 2: mismo día (06 §6.1 "restricción por miedo") | "Gracias por contármelo con tanta confianza. Lo que describes merece el apoyo de una especialista, no solo lecciones. Si me das permiso, hoy le paso tu caso a [psicóloga aliada — por confirmar] y te escribe a más tardar el [día]." *(Plazo de 06 §6.2: ≤24 h hábiles en restricción severa; si no, ≤72 h hábiles.)* | 06 §6.1–6.2 |
+| **Sospecha de atracón** (mucha comida en poco tiempo, sin poder parar; a escondidas) | Psicóloga | Nivel 2: coach mismo día; psicóloga ≤72 h hábiles (≤24 h si hay compensación) | "Gracias por decírmelo. Eso le pasa a más personas de las que crees y tiene tratamiento. Quien mejor te puede ayudar es [psicóloga aliada — por confirmar]. Si te parece, hoy le paso tu caso, contándole solo lo que me dijiste, y te escribe a más tardar el [día]." *(06 §6.2: ≤72 h hábiles; ≤24 h si hay compensación.)* | [CO19 · ensayo] [CO18 · ensayo]; 06 §6.1 |
 | **Ánimo bajo persistente** (≤3/10 dos semanas, caída de 4 puntos, "ya no disfruto nada") | Psicóloga; su médico si empezó o cambió con el tratamiento | Nivel 1 → 2 según 06 §6.4. **Antes**, el coach pregunta directo por ideas de daño (06 §6.3) | "Veo que tu ánimo ha estado bajo estas semanas y me importa. ¿Cómo lo estás viviendo? … Me gustaría que lo platicaras con [psicóloga aliada — por confirmar]. Si quieres, te conecto. Y si en algún momento piensas en hacerte daño, llama al 911." | [CO20 · ensayo]; 06 §6.2–6.4 |
-| **Pide terapia o "hablar con alguien"** | Psicóloga | Nivel 2: mismo día | "Gracias por pedirlo; es una muy buena decisión. Yo no doy terapia, pero te conecto con [psicóloga aliada — por confirmar]. ¿Te escribe hoy o prefieres otro día?" | 06 §6.1; `limites.md` §2 |
+| **Pide terapia o "hablar con alguien"** | Psicóloga | Nivel 2: mismo día | "Gracias por pedirlo; es una muy buena decisión. Yo no doy terapia. Hoy le paso tu caso a [psicóloga aliada — por confirmar] y te escribe a más tardar el [día]. ¿Hay algún horario en que prefieras que te contacte?" *(06 §6.2: ≤72 h hábiles.)* | 06 §6.1; `limites.md` §2 |
 | **Registrar le da angustia** o lo usa para comer cada vez menos | Nutrióloga y psicóloga | Pronto | "Gracias por decírmelo. Vamos a pausar el registro detallado: no es para que te sientas así. Me gustaría que lo platicaras con [nutrióloga] o [psicóloga]. ¿Con quién te sentirías mejor?" | Mapa §10 (regla de seguridad) |
 | **Dudas o problemas con la técnica de aplicación** (no sabe si lo hace bien, nadie revisó su técnica) | Su médico o el personal de salud que lo indicó | Programada (próxima consulta). Si **se aplicó de más** → foco rojo de 06 §3 | "Lunes no puede revisar tu técnica, pero sí te ayudo a pedirlo. ¿Lo anotamos para tu próxima consulta: 'quiero que vea cómo me aplico'? Mientras, sigue lo que dice tu instructivo." | [ME93 · asociación] (capacitación reduce errores); 06 §5.3 |
 | **Dudas de dosis** ("¿subo?", "¿clics?") | Su médico tratante | Programada, con la plantilla de 06 §5.1 | G-20 / G-21 | 06 §5 |
@@ -1046,15 +1060,15 @@ Coherente con `limites.md` §3 (un chatbot puede apoyar, nunca ser el acompañam
 
 ### 9.1 Qué puede ser automático (cohorte cero)
 
-Solo **plantillas fijas aprobadas** (06 D11, opción a), todas con la etiqueta "Mensaje automático de Lunes:":
+Solo **plantillas fijas aprobadas** (06 D11, opción a), todas con la etiqueta "Mensaje automático de Lunes:" (o **"Mensaje automático:"**, sin "Lunes", para quien pidió vista previa discreta, §1.2):
 
 | Mensaje automático | Ejemplo | Regla |
 |---|---|---|
 | Recordatorio de lección | "Mensaje automático de Lunes: tu lección de hoy ya está lista. Son 5 minutos." | Se apaga a los 3 días sin entrar (§5.1) y cuando hay alerta abierta (06 §1.6) |
-| Recordatorio del ritual | "Mensaje automático de Lunes: hoy es tu 'Tu lunes'. Tu coach lo lee hoy." | Solo si la persona lo eligió |
+| Recordatorio del ritual | "Mensaje automático de Lunes: hoy es tu 'Tu lunes'. Tu coach lo lee [hoy / mañana temprano]." (según la hora a la que lo haga, §1.7) | Solo si la persona lo eligió |
 | Fuera de horario | Texto de 06 §7.5 | Siempre |
 | Crisis o foco rojo detectado | Textos de 06 §7.5 y §3 | Siempre crea una tarea para una persona; **nunca cierra la alerta** |
-| Preguntas del mapa de antojos (S00, S06) | "Mensaje automático de Lunes: ¿tienes antojo en este momento? Contesta 1 sí, 2 no." | Respuestas sensibles ramifican (06 §6.4) |
+| Preguntas del mapa de antojos (S00, S06) | M-MAP-01 de 04: "Mensaje automático de Lunes: ¿Tuviste algún antojo desde la última pregunta?" Botones: Sí · No · No me acuerdo | Respuestas sensibles ramifican (06 §6.1, 04) |
 
 **Ningún automático:** habla en primera persona como si fuera el coach; firma con el nombre del coach; felicita por kilos; dice "no te rindas"; trata síntomas, ánimo o medicamento; se manda a la vez que un reenganche humano.
 
@@ -1121,13 +1135,13 @@ Rúbrica propia y sencilla. *Existen instrumentos validados para medir fidelidad
 | # | Decisión | Opciones | Mi recomendación |
 |---|---|---|---|
 | **A1** | **Personas por coach** (en el núcleo, coach de tiempo completo) | A: hasta 30 · B: hasta 50 · C: 80 o más, con más automatización | **A durante 2027.** Cabe la cohorte cero + la de pago (unas 24 personas en enero–marzo) con margen. Es una estimación (opinión, s/d): se mide el tiempo real en la cohorte cero y se ajusta |
-| **A2** | **Horario del coach** | A: lunes a viernes 9:00–18:00 · B: lunes a viernes 9:00–19:00 y **lunes hasta las 21:00** (día del ritual) · C: lunes a sábado, horario extendido | **B.** Las personas de 30–55 años trabajan; muchas harán su ritual en la noche del lunes. El fin de semana sin rutina; la guardia de nivel 3 es aparte (06 D3) |
+| **A2** | **Horario del coach** | A: lunes a viernes 9:00–18:00 · B: lunes a viernes 9:00–19:00 y **lunes hasta las 21:00** (día del ritual) · C: lunes a sábado, horario extendido | **B.** Las personas de 30–55 años trabajan; muchas harán su ritual en la noche del lunes. El fin de semana sin rutina; la guardia de nivel 3 es aparte (06 D3). **Ojo:** 12 horas el lunes no las cubre una sola persona: hace falta un turno escalonado (p. ej. una persona de 9:00 a 17:00 y otra de 13:00 a 21:00) o una segunda persona ese día, por la jornada laboral. *Pendiente de abogado (laboral)* |
 | **A3** | **¿Hay grupos de pares?** | A: no en la cohorte cero · B: grupo de 8 por WhatsApp, moderado por el coach · C: **sesión grupal opcional por videollamada cada 15 días** (45–60 min, 8 personas, moderada por el coach; la primera con la psicóloga), sin chat de grupo | **C en la cohorte cero.** Se prueba si el grupo ayuda sin el riesgo de un chat abierto fuera de horario ni de exponer teléfonos. B se evalúa para la cohorte de pago si C funciona y el abogado aprueba la privacidad |
 | **A4** | **Quién supervisa al coach** | A: psicóloga aliada (semanal, estilo y emociones) + nutrióloga (cada 15 días) + médico responsable en la revisión de incidentes · B: tú supervisas todo · C: supervisión externa | **A.** Tú quedas como dueño de la operación y médico responsable si así lo decides (06 D1), pero la supervisión del estilo y de lo emocional es de psicología (`limites.md` §2) |
 | **A5** | **Perfil del coach** | A: licenciatura de salud o conducta (nutrición, psicología, enfermería, trabajo social), sin funciones clínicas en el papel de coach · B: coach de salud certificado sin licenciatura de salud · C: persona que vivió el tratamiento (par) como apoyo en grupos | **A para 2027.** Facilita reconocer lo que no le toca y derivar a tiempo. C puede sumarse después en grupos, con formación y sin dar testimonios de kilos (`limites.md` §4). La situación legal del coaching está pendiente de abogado (`decisiones.md`, abierta 8) |
 | **A6** | **Llamadas** | A: las 4 obligatorias · B: bienvenida (15–20 min) obligatoria; S04, S08 y S12 se ofrecen siempre, con opción de hacerlas por mensaje o audio · C: solo la bienvenida; el resto por mensaje | **B.** La bienvenida es donde se gana la confianza y se arma la seguridad (06 §2.1 la fija en 15–20 min); las de cierre se adaptan a la persona sin perder el contenido. La de S12 se propone de ~30 min porque cierra el núcleo |
 | **A7** | **Revisión de conversaciones por supervisión** | A: incluida en el consentimiento de acompañamiento (la persona lo sabe desde S00) · B: consentimiento aparte, opcional · C: sin revisión | **A**, y uso para capacitación con consentimiento aparte. Sin revisión no hay control de calidad ni de seguridad. Pendiente de abogado |
-| **A8** | **Hasta cuándo dura la escalera de reenganche** | A: 14 días (3 mensajes del coach) · B: **30 días (4 mensajes) y se detiene** · C: la de `04-motor-de-habitos.md` §5.4: mensajes a 21 y 30 días y luego uno mensual de "puerta abierta" hasta que vuelva o escriba "ALTO" | **B.** Respeta el mapa (§4.4: 3 días y 2 semanas), da tiempo a quien tuvo un mes difícil y se detiene antes de sentirse acoso. C deja la puerta más abierta, pero un mensaje mensual sin fin a quien no contesta se puede sentir como retención. Hay que elegir una y alinear 04 y 05 |
+| **A8** | **Hasta cuándo dura la escalera de reenganche** | **Alineada con 04** (`04-motor-de-habitos.md` §5.4): 4 mensajes del coach en 30 días y se detiene; después, solo la invitación única de evaluación si dio el consentimiento. Opciones si Carlo quiere otra cosa: A: 14 días (3 mensajes) · B: 30 días (la alineada) | **B**, ya alineada en 04 y 05. Respeta el mapa (§4.4: 3 días y 2 semanas) y se detiene antes de sentirse acoso |
 
 ---
 
@@ -1143,8 +1157,7 @@ Rúbrica propia y sencilla. *Existen instrumentos validados para medir fidelidad
 6. **Umbrales de ánimo** (≤3/10 dos semanas, caída de 4 puntos) y **tiempos** (≤24 h hábiles, ≤4 h, ≤15 min) se toman de 06 §6.2, §6.4 y §8.1.
 7. **Derivaciones no urgentes:** las urgencias "programada / pronto / mismo día" de §6.1 son propuesta de este archivo; deben coincidir con lo que fije la psicóloga y el médico responsable en 06.
 8. **Crisis fuera de horario, guardia y plan de seguridad:** este archivo no repite 06 §7; remite a él. La llamada de bienvenida (§2.3 bloque 4) y G-01 explican la respuesta automática distinta para crisis (06 §7.5) y las dos variantes con o sin guardia (06 D3). El consentimiento M3 y el contacto de emergencia M2 se recaban antes de la llamada (bloque M al inicio del formulario, 06 §2.3).
-9. **Coherencia con `04-motor-de-habitos.md`:** la escalera de §5 usa los disparadores de 04 §5.4–5.5 (RE-1 a RE-8) y la palabra "ALTO". **Diferencia abierta:** 04 sigue con mensajes a 21 días y uno mensual de "puerta abierta"; aquí se propone detenerse a los 30 días (decisión §11 A8). Además, el texto del día 3 en 04 empieza con "Hola, [nombre]" y sale del sistema: debe llevar la etiqueta "Mensaje automático de Lunes:" (§1.2 de este archivo).
-10. **Nombre de la pieza de comida:** este archivo dice "proteína" en minúscula (no usa nombres de piezas). En 04 §2.9 (M-RD-04: "Tu Fuerza vino sobre todo…") y en la tabla del tablero del coach (04 §2.12, "escalón de Fuerza") queda el nombre viejo de la pieza; ahora es "Proteína".
+9. **Coherencia con `04-motor-de-habitos.md`:** 04 §5.4–5.5 ya adoptó esta escalera (R-1 a R-4, se detiene a los 30 días, "ALTO", tarjeta del día 3 etiquetada). Ambos cuentan días naturales y envían solo en días hábiles.
 
 ### Fuentes
 
