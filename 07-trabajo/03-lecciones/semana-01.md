@@ -344,7 +344,7 @@ El sistema manda al coach un resumen: lo que salió bien, ánimo, RS-6, RS-7, pr
 
 Respuestas:
 - A cualquier frase: "Gracias por compartirlo. Esa frase pesa. Lo que escribiste para contestarle es tuyo: lo guardamos para ti."
-- **"Me lo digo yo":** "Gracias por la honestidad. Mucha gente se habla así, y se puede aprender a hablarse distinto. Si eso que te dices te lastima mucho, tu coach te puede conectar con nuestra psicóloga." + AYUDA-E versión corta. (Ruta nivel 1.)
+- **"Me lo digo yo":** "Gracias por la honestidad. Mucha gente se habla así, y se puede aprender a hablarse distinto. Tres preguntas ayudan: ¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere? Si eso que te dices te lastima mucho, tu coach te puede conectar con nuestra psicóloga." + AYUDA-E versión corta. (Ruta nivel 1.)
 
 **T7 · Hoy en la noche**
 > Esta noche te llegan tus dos preguntas:
@@ -468,13 +468,13 @@ Una comisión internacional de expertos, con participación de pacientes, propus
 > *Imagen: la pieza de rompecabezas "si / entonces" de Tu lunes.*
 
 **T7 · Interacción: ¿cuál suena más fuerte?**
-> En tu vida de hoy, ¿cuál de las tres se oye más fuerte?
+> Hoy, ¿cuál de las tres se oye más?
 > - El guardián: tengo hambre de verdad seguido
 > - La costumbre: se me antoja en ciertos momentos o lugares
 > - El volante: me cuesta decidir con prisa o cansancio
 > - Ninguna se oye mucho ahorita
 > - Siento que como sin poder parar (sensible → ruta)
-> Si quieres, cuéntame un momento de tu costumbre: hora y lugar.
+> Si quieres, escribe un momento de tu costumbre: hora y lugar.
 >
 > *Imagen: los tres íconos como botones.*
 
@@ -974,7 +974,7 @@ La motivación que nace de lo que a la persona le importa (motivación propia o 
 > Si quieres, cuéntasela a alguien de confianza.
 > **Versión chica:** léela una vez el domingo en la noche.
 
-El domingo en la noche, mensaje: "Mañana es tu lunes. Te espero a las {hora}." Sin recordatorios de "no lo olvides" ni de rachas.
+El domingo en la noche, mensaje: "Mensaje automático de Lunes: Mañana es tu lunes. Tu ritual estará listo a las {hora}." Sin recordatorios de "no lo olvides" ni de rachas.
 
 **Ruta:** si al contarla alguien se burla o la critica y eso le pesa → nivel 1 (coach en S02-R).
 

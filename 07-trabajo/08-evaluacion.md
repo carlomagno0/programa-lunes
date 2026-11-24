@@ -198,6 +198,8 @@ Todos los umbrales son **propuesta (opinión)** salvo donde se cita otra fuente.
 | Barreras COM-B anotadas (C / O / M) | Ficha del coach (`05` §2.4) | Semanal cuando la acción no salió | C | Descriptivo: qué barrera aparece más | [CO53 · marco] |
 | Semana sin recordatorios con sus acciones | Prueba de consolidación (currículo C1) | S16 | Sis + C | Descriptivo | [informe-programa-noom §5 · opinión] |
 
+**Mismo número para la persona y para el equipo.** "Semanas con tu acción" es la mecánica de constancia de `04` §5.2: un número que solo sube y nunca se reinicia. La persona ve el mismo conteo que el equipo evalúa (su nombre visible está en `04` MH1; que la versión chica cuente es `04` MH9). Si Carlo cambia MH9, cambia esta métrica.
+
 **Semanas de pausa (decisión E12).** `04` §5.3 dice que una semana de pausa (vacaciones, enfermedad, duelo, cambio indicado por su médico) "no cuenta ni a favor ni en contra". Propuesta: esas semanas **salen del denominador de esa persona**, y la regla pasa a "≥2/3 de sus semanas elegibles". Se reporta cuántas semanas de pausa hubo, para que no se vuelva una salida fácil.
 
 ### 3.5 Comprensión (teach-back)
@@ -240,6 +242,8 @@ Todos los umbrales son **propuesta (opinión)** salvo donde se cita otra fuente.
 | Errores críticos de comprensión (⚠) corregidos esa semana | Ficha del coach | Semanal | C, Sup | **100 %** | `05` IC-6 |
 | Mensajes con dosis, marca, promesa de kilos o plazos, comida buena/mala | Revisión de la muestra semanal + búsqueda de palabras | Semanal | Sup | **0** | `05` IC-8; `limites.md` §1 y §4 |
 | Tamizajes positivos y rutas de entrada (Verde / Amarillo / Rojo) | Tamizaje de `06` §2 | S00; tamizaje breve cada 3 meses en mantenimiento | Sis, Prof | Descriptivo | `06` §2 |
+| **Señales del motor S-1 a S-15** (`04` §9: foco rojo, molestia fuerte, molestia que se repite, casi no comí, ánimo bajo, autocrítica, atracón o restricción, angustia al registrar, peso que baja muy rápido, duda de dosis, interrupción no planeada, frases de malestar, baja de azúcar, silencio después de una señal, embarazo/cirugía/violencia) | Registro de señales del motor | Cada señal; revisión semanal | Sis → C → Sup | Conteo por tipo (descriptivo) · **100 %** con la ruta y el tiempo que marca `04` §9 / `06` · **100 %** con mensajes automáticos pausados mientras hay alerta de nivel 2–3 abierta | `04` §9; `06` §1.6 |
+| Falsos negativos | Señales que una persona encontró leyendo los mensajes y que las palabras clave no marcaron | Muestra semanal | Sup | Descriptivo; sirve para mejorar la lista de `06` §6.1 | `04` §9 ("las palabras clave ayudan, no filtran") |
 
 **Qué es una "falla de derivación" (propuesta):** (1) una señal de nivel 2 o 3 sin derivación abierta el mismo día; (2) una derivación sin "recibida" en el tiempo de `06` §8.3 **y** sin que el coach haya escalado a supervisión; (3) una persona con señal de riesgo que no tuvo contacto con una persona en el tiempo de su nivel; (4) una derivación cerrada sin resultado. Cualquiera de estas se revisa en supervisión, aunque no haya pasado nada grave.
 
@@ -251,6 +255,27 @@ Todos los umbrales son **propuesta (opinión)** salvo donde se cita otra fuente.
 | Indicadores IC-1 a IC-16 del coach | `05` §10.1 | Semanal / S04, S08, S12 | Sup | Las metas de `05` §10.1 (opinión, salvo las que vienen de `06`) | `05` §10 |
 | Estilo (entrevista motivacional) en una muestra de conversaciones | Rúbrica propia de `05` §10.2. Existen instrumentos validados de fidelidad a la entrevista motivacional, pero **ninguno está en el repo (s/d)**; los puede elegir la psicóloga | Muestra semanal | Psicóloga (no el mismo coach) | ≥80 % de las conversaciones revisadas con "cumple" | `05` IC-7 (opinión) |
 | Cambios al contenido durante el piloto | Bitácora de versiones (qué lección cambió, cuándo y por qué) | Cada cambio | Ev | Todo cambio queda anotado; no se cambia la conducta principal a medio piloto | [informe-programa-noom §7 · opinión] |
+
+**Indicadores del coach (`05` §10.1), cómo entran en esta evaluación.** Las metas son las de `05` (opinión, s/d) salvo las que vienen de `06`. Los mide supervisión, no el mismo coach.
+
+| IC | Indicador | Meta (`05`) | Dónde se usa aquí |
+|---|---|---|---|
+| IC-1 | "Tu lunes" contestado ≤24 h hábiles | ≥90 % | Fidelidad (3.9); alerta "Coach" (§5.4) |
+| IC-2 | Nivel 2 contestado ≤4 h hábiles | 100 % | Seguridad (3.8) |
+| IC-3 | Nivel 3: coach ≤15 min en horario y aviso ≤1 h | 100 % | Seguridad (3.8); regla de detener (§5.1) |
+| IC-4 | Derivación abierta el mismo día | 100 % | Seguridad (3.8): una falla = "falla de derivación" |
+| IC-5 | Derivación con "recibida" a tiempo · cerrada con resultado | 100 % · 100 % | Seguridad (3.8) |
+| IC-6 | Errores críticos (⚠) corregidos esa semana | 100 % | Comprensión (3.5) y seguridad (3.8) |
+| IC-7 | Fidelidad al estilo (rúbrica `05` §10.2) | ≥80 % "cumple" | Fidelidad (3.9) |
+| IC-8 | Frases prohibidas (dosis, marca, kilos, plazos, "échale ganas", comida buena/mala) | 0 | Seguridad (3.8); alerta (§5.4) |
+| IC-9 | Llamadas S00 · S04 · S08 · S12 | 100 % S00; ≥80 % las demás | Componentes esenciales (3.9) |
+| IC-10 | Reenganche a tiempo · 0 mensajes después de un "no" | ≥90 % · 0 | Fidelidad (3.9); ética (no perseguir) |
+| IC-11 | Regreso tras ≥7 días sin entrar | Línea base (s/d) | Retención (3.2) |
+| IC-12 | Fichas semanales llenas | ≥95 % | Calidad de datos (3.2); sin ficha no hay minutos ni barreras COM-B |
+| IC-13 | "Me sentí acompañada/o" (0–10) | Mediana ≥8 | Experiencia (3.11) |
+| IC-14 | "Mi coach me hizo sentir juzgada/o" | Todo "sí" se revisa | Experiencia (3.11); compuerta (§5.3) |
+| IC-15 | Minutos por persona por semana | Dato para recalibrar | Recursos (3.12) |
+| IC-16 | Mensajes automáticos sin etiqueta o en primera persona | 0 | Fidelidad (3.9) |
 
 ### 3.10 Progreso integral (hoja 4 de Carlo)
 

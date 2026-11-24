@@ -147,7 +147,7 @@ Reglas (de `04` §4.1–4.2, no se cambian aquí): la meta sube +300 si cumple 5
 **R4.1**
 > Tu frase de esta semana puede ser sobre tus molestias o sobre tu caminata. Por ejemplo:
 > - Si siento náusea después de comer, entonces lo anoto con lo que comí.
-> - Si termino de comer, entonces camino 5 minutos, aunque sea en el patio.
+> - Si termino de comer, entonces camino 5 minutos.
 > - Si recojo los platos de la cena, entonces contesto mi registro.
 >
 > *Imagen: las piezas "si / entonces" de S01.*
@@ -870,7 +870,7 @@ Registrar y que alguien revise el registro se asocia con mejores resultados en p
 >
 > *Imagen: una copa junto a un vaso de agua en una mesa de fiesta.*
 
-**Rutas de temporada:** vómito que no para o no retiene líquidos después de la fiesta → `06` §3. Toma más de lo que quiere o no puede parar → coach y médico (`07` F.4; `06` §6.1 si hay malestar). Culpa intensa tras la fiesta → G-27 de `05` y `06` §6.1. "El lunes empiezo" o propósitos de Año Nuevo de todo o nada → tarjeta de regreso (`04` §6.5, SOS-0).
+**Rutas de temporada:** vómito que no para o no retiene líquidos después de la fiesta → `06` §3. Toma más de lo que quiere o no puede parar → coach y médico (`07` F.4; `06` §6.1 si hay malestar). Culpa intensa tras la fiesta → G-27 de `05` y `06` §6.1. "El lunes empiezo" o propósitos de Año Nuevo de todo o nada → tarjeta de regreso (`04` §6.5, SOS-0) con las preguntas de Lunes: "¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?"
 
 **Notas para el revisor:** comida grasosa y molestias, plato chico, despacio: [NU02 · opinión (consenso)] [NU16 · opinión]; proteína primero: [NU01 · opinión (consenso)]; alcohol: minimizarlo, empeora molestias, no llena [NU02 · opinión (consenso)], hígado graso [NU07 · ensayo]; plan para la reunión: `07` F.4; "dudas con tu medicamento, tu médico": `06` §5.2.
 
