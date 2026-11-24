@@ -1062,7 +1062,7 @@ Cada una con opciones y mi recomendación. Lo marcado como **recomendada** sigue
 
 **I-1. Nombre del sistema de comida.**
 - Nombre del sistema: (a) **"Plato de 4"** — **recomendada**: corto, mexicano, dice cuántas piezas hay y se puede decir en una frase ("arma tu Plato de 4"); (b) "Mi Plato Lunes" (más de marca, menos descriptivo); (c) "Los Cuatro" (más corto, pero ambiguo fuera de contexto).
-- Nombre de la pieza de proteína (decisión del orquestador, pendiente de tu visto bueno): (a) **"Proteína"** — **recomendada**: dice lo que es y deja la palabra "fuerza" solo para el ejercicio; (b) "Proteína" (era la propuesta inicial; se confunde con el ejercicio de fuerza); (c) "Constructor"; (d) "Sostén".
+- Nombre de la pieza de proteína (decisión del orquestador, pendiente de tu visto bueno): (a) **"Proteína"** — **recomendada**: dice lo que es y deja la palabra "fuerza" solo para el ejercicio; (b) "Fuerza" (era la propuesta inicial; se confunde con el ejercicio de fuerza); (c) "Constructor"; (d) "Sostén".
 - Las otras piezas: Fresco, Rendidor y Concentrado. **"Concentrado" se prueba con la cohorte cero:** preguntar si se entiende como "mucha energía en poco bocado" y si alguien lo siente como regaño; si es así, se cambia antes de la cohorte de pago.
 
 **I-1b. Cómo se ven las piezas en la app.** Propuesta: las piezas **no se ordenan como escalera** de colores, niveles ni "de mejor a peor"; se muestran lado a lado, con **íconos que se distinguen por forma** (palma abierta, hoja, mazorca, gota), no por color. Esto también separa a Lunes del sistema de colores de Noom.
