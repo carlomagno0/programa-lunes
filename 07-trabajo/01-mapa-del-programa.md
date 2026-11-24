@@ -1,6 +1,6 @@
 # Mapa del programa Lunes
 
-Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-11-23
+Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-11-24 (versión 2, con cambios del revisor)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Este mapa decide la forma del programa. Todo lo que toca medicamento, síntomas y focos rojos lo revisa el médico; lo de comida, la nutrióloga con cédula; lo de emociones, hambre emocional y pensamientos, la psicóloga con cédula. No es contenido para pacientes.
 >
@@ -12,11 +12,11 @@ Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nut
 
 ## Resumen para Carlo (en corto)
 
-- **Qué hice:** convertí tu lista de "lo que la persona va a poder hacer" en **28 objetivos medibles** (7 de nutrición, 5 de ejercicio, 6 de medicamento y cuerpo, 6 de progreso, más 4 transversales que propongo). Cada uno dice cómo se comprueba, en qué semana se enseña y en cuál se comprueba, qué técnica lo sostiene y con qué evidencia.
+- **Qué hice:** convertí tu lista de "lo que la persona va a poder hacer" en **23 objetivos medibles** (7 de nutrición, 5 de ejercicio, 6 de medicamento y cuerpo, 5 de progreso) y propongo **5 más** (PRO-6, que une los de progreso, y 4 transversales). Cada uno dice cómo se comprueba, en qué semana se enseña y en cuál se comprueba, qué técnica lo sostiene y con qué evidencia.
 - **Forma que propongo:** Semana 0 de entrada + **núcleo de 12 semanas** en 3 fases de 4 (Arranque, Construir, Sostener) + Consolidación (semanas 13–24, coach cada 15 días) + Mantenimiento hasta los 12 meses (mensual).
 - **Ritmo que propongo:** cada lunes el ritual **"Tu lunes"** (cómo te fue, plan de la semana, una frase si-entonces, mensaje con tu coach) + lección; de martes a viernes una lección de ~5 min; el fin de semana solo una acción, sin lección nueva. **60 lecciones** en el núcleo.
-- **Registro:** propongo un registro diario **mínimo** (proteína sí/no por comida, agua sí/no, pasos, síntomas si hay, 2 preguntas en la noche) + peso semanal. **Macros y kcal se enseñan como habilidad** (3 días de práctica en la semana 5, repaso en la 11) y después quedan opcionales.
-- **Te pido decidir:** duración y ritmo, cuánto registro, minutos de caminata, cómo enseñamos "cuánto peso esperar", si aceptamos a quien dejó el medicamento y qué hacemos con la cohorte cero que arranca en plena temporada de posadas. Ver §12.
+- **Registro:** propongo un registro diario **mínimo** (proteína sí/no por comida, agua sí/no, pasos o minutos, "qué comí → cómo me cayó" si hay molestias, 2 preguntas en la noche) + peso y ánimo semanales. **Macros y kcal se enseñan como habilidad** (3 días de práctica en la semana 5, repaso en la 11) y después quedan opcionales.
+- **Te pido decidir:** duración y ritmo, cuánto registro, minutos de caminata, cómo enseñamos "cuánto peso esperar", si aceptamos a quien dejó el medicamento y qué hacemos con la cohorte cero que arranca en plena temporada de posadas. Ver §12. Las decisiones que también aparecen en 06 y 07 se unifican en `07-trabajo/09-decisiones-para-carlo.md`.
 
 ---
 

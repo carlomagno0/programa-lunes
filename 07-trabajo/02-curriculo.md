@@ -28,7 +28,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nut
 | **Objetivos** | `E` = se enseña · `C` = se comprueba (IDs del mapa) |
 | **Sxx-R "Tu lunes"** | Ritual del lunes: revisión de la semana, **ánimo de 0 a 10** (desde S01), repaso, plan, frase si-entonces y mensaje del coach. En S04-R, S08-R y S12-R lleva además el **tamizaje breve de ánimo y conducta alimentaria** (06 §2.1) |
 | **Sxx-L1…L5** | L1 = lunes (después del ritual); L2–L5 = martes a viernes. Cada una ~5 min, en 3 niveles (una línea / 2 min / a fondo) |
-| **Acción principal** | La única acción que cuenta para la semana. Si solo hace esto, la semana va bien |
+| **Acción principal** | La única acción que cuenta para la semana. Si solo hace esto, la semana va bien. La constancia se cuenta en positivo como "semanas con tu acción"; para la persona se llama **"Lunes que sí"** (propuesta MH1 de 04). No hay rachas que se pierden |
 | **Si te da tiempo** | Acciones extra, opcionales, sin consecuencia si no se hacen |
 | **Fin de semana** | Sábado y domingo no hay lección nueva; solo esta acción |
 | **Tiempo estimado** | Minutos aproximados en la semana: lecciones (~25) + ritual (~10) + acción principal. El registro base diario (≤1 min/día) va aparte. Estimación de diseño, s/d; se mide la carga real en 08 |
@@ -123,7 +123,7 @@ Pesa más **Entender**. Al cerrar la fase la persona entiende su enfermedad y su
 | S01-L4 | La curva real | El peso baja más al principio, luego se frena y se estabiliza; habrá semanas sin cambio y no significan que falló; lo que esperar en tu caso lo platicas con tu médico. [ME65 · opinión] [N24 · asociación] |
 | S01-L5 | Tu para qué | Pregúntate "¿y eso para qué?" hasta llegar a algo que de verdad te importe; escríbelo con tus palabras ("Lo hago para poder ___"). [CO65 · marco] [CO41 · ensayo] |
 
-- **Acción principal:** contestar cada noche las **dos preguntas de Lunes**: *"¿Qué hice hoy que me acercó a lo que quiero?"* y *"¿Qué me gustaría repetir o cambiar mañana?"*. Seguir la línea base de pasos (sin meta todavía).
+- **Acción principal:** contestar cada noche las **dos preguntas de la noche** del motor de hábitos (04): *"Hoy, ¿hiciste algo por tu para qué?"* y *"¿Cómo te trataste hoy?"*. Seguir la línea base de pasos (sin meta todavía).
 - **Si te da tiempo:** guardar su "para qué" donde lo vea (fondo del celular, el refri).
 - **Fin de semana:** si quiere, contarle su "para qué" a alguien de confianza.
 - **Tiempo estimado:** ~45 min (lecciones 25 + primer ritual 15 + preguntas nocturnas ~1 min/día).
