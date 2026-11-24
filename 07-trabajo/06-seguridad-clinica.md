@@ -618,7 +618,9 @@ Base: cada derivación con estado abierto/aceptado/cerrado y confirmación de re
 > Si piensas en hacerte daño, no esperes: llama al **911** o a [línea de crisis — por confirmar].
 > Lunes no es un servicio de urgencias.
 
-**Versión corta (WhatsApp):** "Si esto te pesa mucho, escríbeme y te conecto con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
+**Versión corta (WhatsApp), cuando la manda el coach:** "Si esto te pesa mucho, escríbeme y te conecto con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
+
+**Versión corta cuando va en una lección o mensaje automático** (voz "nosotros"; igual que `03-lecciones/README.md`): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
 
 ### 9.3 Bloque estándar para lecciones de síntomas y medicamento (texto modelo)
 
