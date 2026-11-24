@@ -135,6 +135,8 @@ Quien entra ya sin medicamento tiene como "plan acordado" lo que su médico sabe
 | SPA-24 / SPA-52 | La misma SPA a 6 y 12 meses, con el mismo denominador | El abandono crece con el tiempo [CO08 · asociación] |
 | SPA-ent | SPA-12 por entrada, en conteos | Descriptivo, nunca comparativo |
 | SPA-ruta | % de "No pude por costo o abasto" que **platicó con su médico antes de quedarse sin medicamento** | Es lo que enseña S04-L5 y S12 (TRA-4) |
+| SPA-tol | De las clasificadas **A1**, cuántas tuvieron señales **S-2** (molestia fuerte) o **S-3** (la misma molestia varios días) **repetidas** (propuesta: en 2 o más semanas) **sin** consulta con su médico **ni** plantilla "Mi pregunta para mi consulta" (`04` §9) | Que "sigue su plan" no esconda a alguien que aguanta molestias sin decirle a su médico. No premiar persistencia a costa de efectos adversos [informe-programa-noom §6 · opinión] |
+| SPA-12 sin A4 | La SPA-12 calculada **sin** las personas en A4 (por iniciar que aún no empiezan porque su médico no lo ha indicado), en numerador y denominador | **Aviso:** si hay muchas personas en A4, la SPA-12 total dice poco sobre el apego, porque quien todavía no empieza "sigue su plan" sin haber tenido que sostener nada. Se reportan las dos y cuántas personas hay en A4 |
 
 ### 2.7 Meta propuesta: ≥70 % (opinión)
 
@@ -195,13 +197,13 @@ Todos los umbrales son **propuesta (opinión)** salvo donde se cita otra fuente.
 | Minutos de actividad aeróbica por semana | RB-3 (si eligió minutos) o registro de ejercicio (`07` H.7) | Semanal | P → Sis | Descriptivo frente a 150–300 min/semana | [EJ13 · ensayo (guía)] |
 | Pasos: promedio semanal frente a su línea base de S01 | RB-3 | Diario, se resume semanal | P → Sis | Descriptivo; techo de la progresión en `07` H.3 | [EJ25 · asociación]; `07` H.3 |
 | Comidas con proteína por día | RB-1 | Diario desde S03 | P → Sis | Descriptivo; escalera de `04` §4.4 | [NU01 · opinión (consenso)] [NU02 · opinión (consenso)] |
-| Días con "casi no comí" | RB-1 opción 9 | Diario desde S03 | Sis | Descriptivo; además es señal de seguridad (`04` §9) | `04` §9 |
+| Días con "casi no comí" | RB-1 opción 9 | Diario desde S03 | Sis | Descriptivo; además es señal de seguridad: 2 días seguidos o 3 en la semana (umbral provisional de `04` S-4; lo define la nutrióloga) | `04` §9 |
 | Barreras COM-B anotadas (C / O / M) | Ficha del coach (`05` §2.4) | Semanal cuando la acción no salió | C | Descriptivo: qué barrera aparece más | [CO53 · marco] |
 | Semana sin recordatorios con sus acciones | Prueba de consolidación (currículo C1) | S16 | Sis + C | Descriptivo | [informe-programa-noom §5 · opinión] |
 
 **Mismo número para la persona y para el equipo.** "Semanas con tu acción" es la mecánica de constancia de `04` §5.2: un número que solo sube y nunca se reinicia. La persona ve el mismo conteo que el equipo evalúa (su nombre visible está en `04` MH1; que la versión chica cuente es `04` MH9). Si Carlo cambia MH9, cambia esta métrica.
 
-**Semanas de pausa (decisión E12).** `04` §5.3 dice que una semana de pausa (vacaciones, enfermedad, duelo, cambio indicado por su médico) "no cuenta ni a favor ni en contra". Propuesta: esas semanas **salen del denominador de esa persona**, y la regla pasa a "≥2/3 de sus semanas elegibles". Se reporta cuántas semanas de pausa hubo, para que no se vuelva una salida fácil.
+**Semanas de pausa (decisión E12).** `04` §5.3 dice que una semana de pausa (vacaciones, enfermedad, duelo, cambio indicado por su médico) "no cuenta ni a favor ni en contra". Propuesta: esas semanas **salen del denominador de esa persona**, y la regla pasa a "≥2/3 de sus semanas elegibles". **Tope: 3 semanas de pausa en el núcleo** (opinión). Quien tenga más se reporta aparte, no dentro de la métrica. Se reporta cuántas semanas de pausa hubo, para que no se vuelva una salida fácil.
 
 ### 3.5 Comprensión (teach-back)
 
@@ -242,8 +244,8 @@ Todos los umbrales son **propuesta (opinión)** salvo donde se cita otra fuente.
 | Eventos adversos que la persona reporta (foco rojo, visita a urgencias, hospitalización) | RB-4, chat, entrevista de cierre | Continuo; S12 | C, Ev | Descriptivo. Un incidente grave **posiblemente relacionado con el programa** → pausa del reclutamiento | [informe-programa-noom §7 · opinión]; `06` §8.4 |
 | Errores críticos de comprensión (⚠) corregidos esa semana | Ficha del coach | Semanal | C, Sup | **100 %** | `05` IC-6 |
 | Mensajes con dosis, marca, promesa de kilos o plazos, comida buena/mala | Revisión de la muestra semanal + búsqueda de palabras | Semanal | Sup | **0** | `05` IC-8; `limites.md` §1 y §4 |
-| Tamizajes positivos y rutas de entrada (Verde / Amarillo / Rojo) | Tamizaje de `06` §2 | S00; tamizaje breve cada 3 meses en mantenimiento | Sis, Prof | Descriptivo | `06` §2 |
-| **Señales del motor S-1 a S-15** (`04` §9: foco rojo, molestia fuerte, molestia que se repite, casi no comí, ánimo bajo, autocrítica, atracón o restricción, angustia al registrar, peso que baja muy rápido, duda de dosis, interrupción no planeada, frases de malestar, baja de azúcar, silencio después de una señal, embarazo/cirugía/violencia) | Registro de señales del motor | Cada señal; revisión semanal | Sis → C → Sup | Conteo por tipo (descriptivo) · **100 %** con la ruta y el tiempo que marca `04` §9 / `06` · **100 %** con mensajes automáticos pausados mientras hay alerta de nivel 2–3 abierta | `04` §9; `06` §1.6 |
+| Tamizajes positivos y rutas de entrada (Verde / Amarillo / Rojo) | Tamizaje de `06` §2 | S00; se repite cuando cambie el tratamiento (currículo) | Sis, Prof | Descriptivo | `06` §2; `02` |
+| **Señales del motor S-1 a S-15** (`04` §9: foco rojo, molestia fuerte, molestia que se repite, casi no comí, ánimo bajo, autocrítica, atracón o restricción, angustia al registrar, peso que baja muy rápido, duda de dosis, interrupción no planeada, frases de malestar, baja de azúcar, silencio después de una señal, embarazo/cirugía/violencia) | Registro de señales del motor | Cada señal; revisión semanal | Sis → C → Sup | Conteo por tipo (descriptivo) · **100 %** con la ruta y el tiempo que marca `04` §9 / `06` · **100 %** con mensajes automáticos pausados mientras haya **cualquier** alerta abierta | `04` §9; `06` §1.6 |
 | Falsos negativos | Señales que una persona encontró leyendo los mensajes y que las palabras clave no marcaron | Muestra semanal | Sup | Descriptivo; sirve para mejorar la lista de `06` §6.1 | `04` §9 ("las palabras clave ayudan, no filtran") |
 
 **Qué es una "falla de derivación" (propuesta):** (1) una señal de nivel 2 o 3 sin derivación abierta el mismo día; (2) una derivación sin "recibida" en el tiempo de `06` §8.3 **y** sin que el coach haya escalado a supervisión; (3) una persona con señal de riesgo que no tuvo contacto con una persona en el tiempo de su nivel; (4) una derivación cerrada sin resultado. Cualquiera de estas se revisa en supervisión, aunque no haya pasado nada grave.
@@ -343,7 +345,7 @@ Semanas del núcleo **de cada persona**. Fechas para la cohorte cero (S00 = 14-d
 | **S12** | 8-mar | 19-abr | **SPA-12 (entrevista de cierre, ventana S12–S14)** · confirmación del médico si hay consentimiento · **rúbrica de 4 escenarios** · peso, cintura, calidad de vida, ánimo, sueño, fuerza, composición · automaticidad · carga · "me sentí acompañada" · **entrevistas de experiencia** (terminan y abandonan) · llamada de cierre · tablero S00 vs S12 | Ev, C, P, Prof |
 | S13–S23 | mar–may | abr–jul | Continuo (con menos recordatorios) · prueba de semana sin recordatorios en S16 | Sis, C |
 | **S24 (6 meses)** | 31-may-2027 | 12-jul-2027 | **SPA-24** · rúbrica de 4 escenarios · peso, cintura, calidad de vida, ánimo, sueño, fuerza, composición · automaticidad · carga · conducta ancla sin recordatorio · cambios del fármaco · apoyos externos | Ev, P, Prof |
-| Meses 7–11 | jun–nov 2027 | ago 2027–ene 2028 | Ritual mensual · tamizaje breve cada 3 meses (`06`) | C, Sis |
+| Meses 7–11 | jun–nov 2027 | ago 2027–ene 2028 | Ritual mensual · tamizaje otra vez si cambia el tratamiento (currículo) | C, Sis |
 | **M12 (12 meses)** | ~13-dic-2027 | ~24-ene-2028 | **SPA-52** · peso, cintura, calidad de vida, fuerza, composición · automaticidad · conducta ancla · cambios del fármaco · apoyos externos · entrevista corta | Ev, P, Prof |
 
 **A quién se contacta en S12, S24 y M12:** a **todas** las inscritas, incluidas las que dejaron Lunes, si dieron permiso para el contacto de seguimiento (§8) [informe-programa-noom §7 · opinión]. Máximo 3 intentos por punto (opinión) y luego "D".
@@ -360,7 +362,7 @@ Adaptado de [informe-programa-noom §7 · opinión]. Todos los umbrales son prop
 |---|---|---|
 | **Detener o rediseñar clínicamente** (basta uno) | En cualquier momento; se pausa el reclutamiento hasta la revisión clínica | Un incidente grave posiblemente relacionado con el programa · una falla de respuesta en nivel 3 · fallas de derivación que se repiten · falta de capacidad clínica (sin médico responsable o sin psicóloga, `06` D1–D2) · señales de daño causadas por el programa (p. ej. personas que comen cada vez menos por el registro, o que cambian su medicamento por algo que leyeron en Lunes) |
 | **Cambiar** (basta uno, sin criterio de detener) | S12 | Buena comprensión (≥80 %) pero conducta baja (<60 % con ≥8 de 12 semanas) · carga mediana >3/10 · evaluación final <75 % o completitud <80 % · abandono selectivo (una entrada o un perfil se va mucho más) · SPA-12 <70 % con motivos que el programa sí puede tocar (molestias, expectativas, olvido) · fidelidad <90 % · minutos de coach que no caben en la capacidad. **Qué se cambia:** reducir registros, ajustar apoyo o entorno, cambiar la población o el canal, y repetir |
-| **Continuar** (todos) | S12 | Seguridad: 100 % de alertas críticas según protocolo y 0 fallas de derivación · fidelidad ≥90 % · evaluación final ≥75 % y completitud ≥80 % · comprensión ≥80 % · conducta ≥60 % · carga mediana ≤3/10 · SPA-12 en o arriba de 70 % (o por debajo solo por motivos que el programa no controla, p. ej. costo, y con la ruta "platícalo con tu médico" usada) · experiencia aceptable en las entrevistas. **Qué sigue:** escalar con cuidado y diseñar una comparación (§1.3) |
+| **Continuar** (todos) | S12 | Seguridad: 100 % de alertas críticas según protocolo y 0 fallas de derivación · fidelidad ≥90 % · evaluación final ≥75 % y completitud ≥80 % · comprensión ≥80 % · conducta ≥60 % · carga mediana ≤3/10 · SPA-12 en o arriba de 70 % (o por debajo solo por motivos que el programa no controla, p. ej. costo), leída junto con la SPA-12 sin A4 · **SPA-ruta**: la ruta "platícalo con tu médico antes de quedarte sin medicamento" se usó en las interrupciones por costo o abasto · **SPA-tol**: ninguna persona en A1 con molestias fuertes o repetidas sin consulta ni plantilla de consulta, o cada caso revisado en supervisión · experiencia aceptable en las entrevistas. **Qué sigue:** escalar con cuidado y diseñar una comparación (§1.3) |
 
 > **Cumplir no certifica eficacia** ni autoriza publicidad de prevención o mantenimiento [informe-programa-noom §7 · opinión].
 
@@ -372,12 +374,21 @@ Adaptado de [informe-programa-noom §7 · opinión]. Todos los umbrales son prop
 
 ### 5.3 Compuerta antes de la cohorte de pago (18–22 de enero de 2027)
 
-La cohorte cero va en S05 cuando se decide si la de pago arranca el 25-ene. Propuesta de criterios, con datos de S00–S04:
+Son dos cosas distintas.
+
+**A. Requisitos antes del 14-dic (sin ellos no se recluta a nadie, ni a la cohorte cero):**
+
+- Médico responsable, psicóloga con cédula, horario de cobertura y guardia de nivel 3 (`06` D1–D3).
+- Simulacro de crisis hecho, con al menos un caso de cada nivel (`06` §8.4).
+- Línea de crisis verificada: número, horario y costo probados (`06` D4).
+- Instrumentos de tamizaje elegidos por psicología, o las preguntas puente de `06` mientras tanto (`06` D5).
+
+**B. La compuerta (18–22-ene).** La cohorte cero va en S05 cuando se decide si la de pago arranca el 25-ene. La compuerta **no vuelve a revisar los requisitos de A**: solo revisa que esa capacidad siga funcionando con 16 personas más. Propuesta de criterios, con datos de S00–S04:
 
 | Criterio | Para arrancar el 25-ene |
 |---|---|
-| Seguridad | 0 fallas de derivación; 100 % de alertas críticas según protocolo; simulacro hecho (`06` §8.4) |
-| Capacidad | Médico responsable, psicóloga y horario de cobertura definidos (`06` D1–D3); minutos de coach por persona compatibles con sumar 16 personas (`05` §1.6) |
+| Seguridad | 0 fallas de derivación; 100 % de alertas críticas según protocolo en la cohorte cero |
+| Capacidad con 16 personas más | La guardia y los profesionales de A siguen disponibles y alcanzan para ~24 personas activas; minutos de coach por persona compatibles con sumar 16 (`05` §1.6) |
 | Registro | La mayoría de la cohorte cero con ≥4 días de registro en S03–S04 (opinión); si no, se simplifica el registro **antes** de la cohorte de pago |
 | Carga | Mediana de RS-8 en S02 y S04 ≤3/10 |
 | Comprensión | Rúbrica de S04 aplicada a todas; todos los errores críticos corregidos |
@@ -399,7 +410,7 @@ Las mira supervisión cada semana. Umbrales en **personas** para la cohorte cero
 | **Carga** | Mediana de RS-8 >3 en cualquier medición, o ≥2 de 8 con ≥4 | Achicar el registro para todas (`04` §2.7) |
 | **Prueba crítica fallida** | ≥2 de 8 (o ≥25 %) fallan MED-2 o MED-3 | Corregir esa semana (100 %) y revisar la lección |
 | **Ánimo** | Cualquier persona en los umbrales de `06` §6.4 · ≥2 de 8 con ánimo ≤3 la misma semana | Ruta de `06`; revisar contenido y temporada (posadas) |
-| **"Casi no comí"** | Cualquier persona con varios días seguidos (umbral de la nutrióloga, `04` S-4) | Ruta de `06` y nutrióloga |
+| **"Casi no comí"** | Cualquier persona con 2 días seguidos o 3 en la semana (umbral **provisional** de `04` S-4; lo define la nutrióloga) | Ruta de `06` y nutrióloga |
 | **Seguridad** | Cualquier alerta de nivel 2–3 fuera de tiempo · derivación sin "recibida" | Supervisión ese mismo día; si fue nivel 3, regla de pausa (`06` §8.4) |
 | **Coach** | Mediana >35 min por persona dos semanas seguidas · IC-1 <90 % | Revisar capacidad antes de sumar personas |
 | **Frases prohibidas** | Cualquier mensaje con dosis, marca, promesa de kilos o plazos | Corrección en supervisión esa semana (`05` IC-8) |
@@ -435,7 +446,7 @@ Invitadas (n) → Interesadas (n) → Tamizaje hecho (n)
 
 ### 6.3 Cómo se escribe la métrica estrella (ejemplo con números inventados para mostrar el formato, **no son resultados**)
 
-> "SPA-12: **x de N** inscritas (x %; IC 95 % Wilson a–b). Confirmadas por su médico: y de x. Sin dato: d de N. Si todas las que no tienen dato siguieran su plan, sería (x+d) de N. Interrupciones no acordadas: por costo n1, por abasto n2, por molestias n3, decisión propia n4, cambio por su cuenta n5. Por entrada: por iniciar x1/N1 · ya en tratamiento x2/N2 · lo dejé x3/N3 (descriptivo)."
+> "SPA-12: **x de N** inscritas (x %; IC 95 % Wilson a–b). Confirmadas por su médico: y de x. Sin dato: d de N. Si todas las que no tienen dato siguieran su plan, sería (x+d) de N. En A4 (aún no empiezan por indicación de su médico): k; SPA-12 sin A4: (x−k) de (N−k). SPA-tol: t de las A1. Interrupciones no acordadas: por costo n1, por abasto n2, por molestias n3, decisión propia n4, cambio por su cuenta n5. Por entrada: por iniciar x1/N1 · ya en tratamiento x2/N2 · lo dejé x3/N3 (descriptivo)."
 
 ### 6.4 Intervalos de confianza (Wilson)
 
@@ -449,8 +460,12 @@ El informe de Noom da el ejemplo de un piloto de 30: **24 de 30 = 80 %, IC 95 % 
 | 12 de 16 | 75 % | 51–90 % |
 | 11 de 16 | 69 % | 44–86 % |
 | 17 de 24 | 71 % | 51–85 % |
+| 0 de 24 (p. ej. eventos graves) | 0 % | 0–14 % |
+| 0 de 8 | 0 % | 0–32 % |
 
-**Cómo se lee:** "6 de 8" es compatible con un apego real de 41 % o de 93 %. Por eso el piloto **no demuestra** que la meta se cumple; solo dice si hay señal para seguir. Que no haya eventos graves en 24 personas tampoco prueba que sea seguro para eventos raros [informe-programa-noom §7 · opinión].
+*Cálculo propio; puede variar ±1 punto por redondeo.*
+
+**Cómo se lee:** "6 de 8" es compatible con un apego real de 41 % o de 93 %. Por eso el piloto **no demuestra** que la meta se cumple; solo dice si hay señal para seguir. Que no haya eventos graves en 24 personas tampoco prueba que sea seguro para eventos raros: 0 de 24 es compatible con un riesgo real de hasta 14 % [informe-programa-noom §7 · opinión].
 
 ### 6.5 Seguimiento a 6 y 12 meses
 
@@ -543,7 +558,7 @@ Todo esto **genera hipótesis**; no prueba que Lunes las cause (§1.2).
 | **E9** | **Composición corporal** | A: solo si su médico o nutrióloga tienen equipo, mismo equipo siempre · B: Lunes consigue un equipo · C: no medir | **A** en el piloto. B tiene costo y no cambia ninguna decisión del piloto |
 | **E10** | **Umbrales** | A: los de §3 y §5 tal cual (vienen del informe y de lo-determinante) · B: los ajustas antes del 14-dic · C: sin umbrales, solo describir | **A o B, pero fijados antes del primer inscrito.** C deja la decisión al gusto después de ver resultados |
 | **E11** | **¿Rúbrica de 4 escenarios en S00 como línea base?** | A: sí, a todas · B: solo el caso de urgencias, como está en el currículo · C: solo en "ya en tratamiento" | **B en la cohorte cero** (S00 ya es pesada) y **A** desde la de pago si la cohorte cero lo aguanta. El informe la pide en semanas 0, 4 y 12 |
-| **E12** | **Semanas de pausa en "semanas con su acción"** | A: salen del denominador (≥2/3 de sus semanas elegibles) · B: cuentan como semana sin acción · C: cuentan como semana con acción | **A**, reportando cuántas pausas hubo. B castiga una pausa indicada por su médico; C regala semanas |
+| **E12** | **Semanas de pausa en "semanas con su acción"** | A: salen del denominador (≥2/3 de sus semanas elegibles), con **tope de 3 semanas de pausa en el núcleo** (opinión); quien tenga más se reporta aparte · B: cuentan como semana sin acción · C: cuentan como semana con acción | **A**, reportando cuántas pausas hubo. B castiga una pausa indicada por su médico; C regala semanas |
 | **E13** | **Compuerta del 18–22 de enero** | A: los criterios de §5.3 · B: arrancar la cohorte de pago pase lo que pase · C: esperar las 12 semanas de la cohorte cero (la de pago iría a abril) | **A.** Seguridad y capacidad deciden; lo demás se ajusta sin posponer |
 | **E14** | **¿Queremos publicar algún día?** | A: sí → protocolo registrado y comité de ética **antes del 14-dic** · B: no por ahora; solo evaluación interna · C: decidir después | **A si hay alguna posibilidad.** Lunes generaría datos que no existen (§9), pero si no se prepara antes, esos datos no se podrán usar fuera. Si no da tiempo, **B** y se prepara para la cohorte de pago |
 | **E15** | **Quién hace la evaluación** (entrevista de cierre, verificación de SPA, entrevistas de experiencia) | A: una persona de operaciones que no es coach · B: el coach · C: alguien externo | **A.** El coach no debe medir su propio trabajo [informe-programa-noom §7 · opinión]; C cuesta más y no hace falta en el piloto |
