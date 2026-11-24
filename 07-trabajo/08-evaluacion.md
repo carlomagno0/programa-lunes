@@ -1,6 +1,6 @@
 # Evaluación del programa Lunes
 
-Estado: `borrador` · `listo para revisión de Carlo` · instrumentos clínicos y psicológicos `pendiente de revisión profesional` · Fecha: 2026-11-24 · Entregable 8 de `00-empieza-aqui/encargo.md`
+Estado: `listo para revisión de Carlo` · instrumentos `pendiente de revisión profesional` · Fecha: 2026-11-24 · Entregable 8 de `00-empieza-aqui/encargo.md`
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Los instrumentos de ánimo, sueño, calidad de vida, automaticidad, fuerza y composición corporal los elige el médico responsable o la psicóloga. Aquí solo se dice qué se quiere medir, cuándo y quién lo recoge. Ningún instrumento se llama "validado" si el repo no trae su validación en español de México.
 >
@@ -17,7 +17,8 @@ Estado: `borrador` · `listo para revisión de Carlo` · instrumentos clínicos 
 - **Lo que un piloto sin grupo de comparación NO puede decir:** que Lunes hace bajar de peso, que mejora el apego más que no tener Lunes, ni nada que sirva como publicidad de eficacia. Sí puede decir si el servicio se puede dar, si es seguro, si la gente lo entiende y lo sostiene, y cuánto cuesta en tiempo.
 - **Un hallazgo de calendario:** la cohorte de pago (25-ene) arranca cuando la cohorte cero va en su semana 6. No vamos a tener sus 12 semanas antes de decidir. Propongo una **compuerta el 18–22 de enero** con los datos de S00–S04 (seguridad, registro, carga, rúbrica de S04, minutos de coach).
 - **Los números serán chicos.** Con 8 personas, un 75 % tiene un margen de 41 % a 93 %. Por eso se reportan conteos ("6 de 8"), nunca solo porcentajes.
-- **Te pido decidir 15 cosas (§10).** Las urgentes antes del 14-dic: definición exacta de apego (E1–E5), quién mide el peso (E7), si medimos fuerza (E8) y los instrumentos que tiene que elegir la psicóloga (E6).
+- **Te pido decidir 15 cosas (§10).** Las urgentes antes del 14-dic: definición exacta de apego (E1–E5), quién mide el peso (E7), si medimos fuerza (E8), los instrumentos que tiene que elegir la psicóloga (E6) y si algún día vamos a publicar (E14), porque el comité de ética y el consentimiento tienen que estar antes del primer inscrito.
+- **Antes del 14-dic, sin excepción:** médico responsable, psicóloga, horario y guardia (`06` D1–D3), simulacro de crisis, línea de crisis verificada e instrumentos o preguntas puente. Sin eso no se recluta (§5.3).
 
 ---
 
@@ -113,10 +114,10 @@ Quien entra ya sin medicamento tiene como "plan acordado" lo que su médico sabe
 
 **Las 4 preguntas de cierre (redacción propuesta, sin dosis):**
 
-1. "Hoy, ¿estás usando tu medicamento como te lo indicó tu médico?" · Sí · Estoy en pausa porque mi médico lo indicó · Todavía no empiezo porque mi médico no lo ha indicado · No.
+1. "Hoy, ¿estás usando tu medicamento como te lo indicó tu médico?" · Sí · Sí, con el cambio que me indicó · Estoy en pausa porque mi médico lo indicó · Todavía no empiezo porque mi médico no lo ha indicado · No.
 2. "En estas 12 semanas, ¿tu médico te indicó algún cambio?" · Sí · No. (No se pregunta cuál.)
 3. Si contestó "No" en la 1: "¿Qué pasó?" · Costo · No lo encontré · Molestias · Lo decidí yo · Lo cambié por mi cuenta · Otra.
-4. "En estas 12 semanas, ¿hubo semanas en que no lo usaste y tu médico no lo sabía?" · No · Sí, ¿cuántas, más o menos?
+4. "En estas 12 semanas, ¿cuántas semanas no lo usaste sin que tu médico lo supiera?" · Botones: Ninguna · 1 · 2 o más.
 
 **Reglas:**
 
