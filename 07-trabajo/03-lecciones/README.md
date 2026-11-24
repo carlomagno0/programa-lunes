@@ -27,16 +27,36 @@ Un archivo por semana: `semana-XX.md`, con dos dígitos.
 ## Partes de cada lección (en este orden)
 
 1. **Encabezado** (tabla): ID, título, verbo(s), objetivos del mapa, duración, quién revisa, estado, pieza del programa que enseña, fecha en la cohorte cero.
-2. **Nivel 1 · Una línea:** el mensaje de WhatsApp de una frase (lo que recibe quien no abre la lección).
-3. **Nivel 2 · La lección:** 5 a 9 tarjetas, una idea por tarjeta, **máximo 50 palabras** de texto por tarjeta (sin contar la nota de imagen).
+2. **Nivel 1 · Una línea:** el mensaje de WhatsApp de una frase (lo que recibe quien no abre la lección). Si dice "Lunes", "peso", "medicamento" u "obesidad", lleva debajo su **variante discreta** (regla 3).
+3. **Nivel 2 · La lección:** 5 a 9 tarjetas, una idea por tarjeta, **máximo 50 palabras** de enunciado por tarjeta (sin contar la nota de imagen). En las tarjetas de interacción las opciones no cuentan para el tope, pero son **máximo 7**.
 4. **Interacción:** al menos una (elegir, escribir, mandar audio). Las opciones **sensibles** se marcan `(sensible → ruta)` y nunca llevan a la misma pantalla que las demás (`06` §6.4).
 5. **Quiz que no castiga:** 1–3 preguntas.
 6. **Acción fuera de la app:** qué, cuándo y dónde + **versión chica** para días difíciles.
 7. **Cierre:** 1–2 tarjetas. Si la lección es emocional o de síntomas, cierra con el bloque de ayuda (abajo).
-8. **Nivel 3 · A fondo:** 1–3 párrafos con citas visibles `[ID · tipo]`.
+8. **Nivel 3 · A fondo:** 1–3 párrafos con citas visibles `[ID · tipo]`. Para la persona, el botón se llama **"Para saber más"**; "Una línea" y "A fondo" son solo nombres internos.
 9. **Variantes por entrada** (cuando aplica).
 10. **Rutas:** qué respuesta dispara qué ruta de `06` y qué hace el coach.
 11. **Notas para el revisor:** la fuente de cada afirmación de efectividad o clínica.
+
+## Reglas sistémicas (obligatorias en todas las semanas; orquestador, 2026-11-24)
+
+1. **"Mi plan de regreso"** es el nombre del plan de recaída (plantilla de 7 renglones de `04` §6.2). "Plan SOS" no aparece en ningún texto para la persona. La palabra que la persona escribe para pedir su plan es **REGRESO**.
+2. **Promesas de contacto.** Nadie promete "hoy". En los niveles 1 y 2 se usa siempre esta frase fija:
+   > "Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."
+   El sistema elige "hoy" solo si la alerta llega dentro del horario del coach (`05` §1.7).
+3. **Voz del sistema.**
+   - Las lecciones y los mensajes automáticos hablan como "Lunes" o "nosotros". El "yo" es solo del coach. En una lección o mensaje automático nunca va "te voy a preguntar", "te propongo" ni "cuéntame": va "te vamos a preguntar", "te proponemos", "cuéntanos".
+   - Todo mensaje automático empieza con **"Mensaje automático de Lunes:"** (`05` §1.2). En los guiones se omite por espacio, pero siempre se envía.
+   - **Vista previa discreta** (si la persona la pidió, `06` §2.3 M1): la etiqueta es **"Mensaje automático:"** y la primera línea no dice "Lunes", "peso", "medicamento" ni "obesidad". Cada Nivel 1 que tenga una de esas palabras trae su variante discreta.
+4. **Nada de Macklin ni de Noom a la vista.**
+   - Los IDs `[H·]` y los nombres de técnicas de Macklin o de Noom van solo en "Notas para el revisor"; nunca en tarjetas ni en el Nivel 3.
+   - "Mejor peso" se dice **"tu peso de equilibrio"**: el peso que tu cuerpo sostiene con hábitos que sí puedes vivir.
+   - No se usa "una meta se cumple; una dirección te acompaña" ni variantes. Se dice algo como: "Un número se alcanza y ya. Lo que te importa te acompaña todos los días, suba o no la báscula."
+   - Después de un tropiezo, las preguntas son las de Lunes: **"¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?"**
+5. **Constancia.** El nombre que ve la persona va como variable **{nombre de constancia}** (propuesta MH1, "Lunes que sí", sin decidir). Internamente es "semanas con tu acción" (`04` §5.2). La versión chica de una acción cuenta igual. No hay rachas.
+6. **Formato.** Enunciado de tarjeta ≤50 palabras; en interacción, opciones aparte y máximo 7. Género: una sola forma con la variable del perfil, `{dura|duro}`, `{sentada|sentado}`, `{confundida|confundido}`. Nunca "confundida o confundido" ni "a/o".
+7. **Focos rojos.** Toda lista de focos rojos incluye **"dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo → 911 o urgencias"**.
+8. **Datos de vida real (CO11).** CO11 es una cohorte de personas que usaron el medicamento en consulta y después lo dejaron (−8.4 % hasta dejarlo). No se presenta como "el promedio de vida real" de quien lo sigue usando. En tarjetas: "en la vida real suele ser menor". Solo en la variante D4-B: "en personas que lo usaron en consulta y después lo dejaron, el promedio hasta dejarlo fue cerca de 8 %".
 
 ## Cómo se escribe una tarjeta
 
@@ -48,13 +68,12 @@ Un archivo por semana: `semana-XX.md`, con dos dígitos.
 ```
 
 - **Lenguaje:** español de México cotidiano; "tú"; frases de menos de 20 palabras; sin jerga. Si se nombra una técnica, se explica en la misma tarjeta.
-- **Género:** se escribe en neutro siempre que se pueda ("te sientes con energía" en vez de "estás cansada"). Cuando no se puede, se escribe `{lista|listo}` y el sistema elige según el perfil.
+- **Género:** se escribe en neutro siempre que se pueda ("te sientes con energía" en vez de "estás cansada"). Cuando no se puede, se escribe `{lista|listo}` y el sistema elige según el perfil (regla 6).
 - **Variables:** `{nombre}`, `{nombre del coach}`, `{molécula}` (semaglutida, tirzepatida, liraglutida; **nunca la marca**), `{día de lunes}`, `{hora de lección}`, `{día de pesaje}`.
-- **Mensajes automáticos:** todo mensaje que manda el sistema empieza con **"Mensaje automático de Lunes:"** y nunca habla como si fuera el coach (`05` §1.2). En los guiones se omite la etiqueta por espacio, pero siempre se envía. Los mensajes del coach van con su nombre y sin etiqueta.
-- **Registro y constancia:** las preguntas de registro (nocturnas, registro semanal, molestias) son las de `04` §2; las lecciones no las reescriben. La constancia se cuenta en positivo como "semanas con tu acción", que la persona ve como **"Lunes que sí"** (propuesta MH1 de `04` §5.2). La versión chica de una acción cuenta igual. No hay rachas.
+- **Mensajes automáticos:** ver regla 3. Los mensajes del coach van con su nombre y sin etiqueta.
+- **Registro y constancia:** las preguntas de registro (nocturnas, registro semanal, molestias) son las de `04` §2; las lecciones no las reescriben. La constancia sigue la regla 5.
 - **Pendientes que no se inventan:** `[psicóloga aliada — por confirmar]`, `[línea de crisis — por confirmar]`, `[horario — por confirmar]`. Se llenan antes de publicar (`06` §9.1).
 - **Palabras que no se usan con la persona:** incorrecto, error (para una respuesta), reprobaste, fallaste, fuerza de voluntad, comida buena/mala, chatarra, prohibido, trampa, "permitido", "pecado", "portarse bien/mal", racha, castigo (las tres últimas solo se usan negadas: "ninguna comida está prohibida", "no hay rachas", "sin castigo"), terapia (salvo para decir que la da psicología con cédula).
-- **Después de un tropiezo:** las preguntas de reestructuración son las de Lunes: **"¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?"**. No se usan las de Macklin.
 - **Sin números de peso:** ni kilos, ni plazos personales, ni porcentajes (la variante con porcentajes de S01-L4 solo se activa si Carlo aprueba D4-B).
 - **Sin marcas** de medicamentos, alimentos, suplementos, básculas ni apps. Se dice "la app de pasos o de salud que ya trae tu celular".
 
@@ -94,17 +113,18 @@ Las lecciones los nombran así; el texto que se publica es este, tal cual. Si `0
 > Si piensas en hacerte daño, no esperes: llama al **911** o a [línea de crisis — por confirmar].
 > Lunes no es un servicio de urgencias.
 
-Versión corta (WhatsApp): "Si esto te pesa mucho, escríbeme y te conecto con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
+Versión corta (WhatsApp), **cuando la manda el coach**: "Si esto te pesa mucho, escríbeme y te conecto con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
+Versión corta **cuando va en una lección o mensaje automático** (regla 3, voz "nosotros"; propuesta para que `06` la adopte): "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias."
 
 **AYUDA-S · lecciones de síntomas y medicamento** (`06` §9.3)
 
 > **Cuándo pedir ayuda**
-> **Ve a urgencias o llama al 911** si tienes: dolor de panza muy fuerte que no se quita (aunque se vaya a la espalda); hinchazón de cara o garganta o te cuesta respirar; confusión; pérdida de la vista de repente; te desmayas; o no evacúas ni sacas gases y tienes la panza muy inflamada, dolor o vómito.
+> **Ve a urgencias o llama al 911** si tienes: dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo; dolor de panza muy fuerte que no se quita (aunque se vaya a la espalda); hinchazón de cara o garganta o te cuesta respirar; confusión; pérdida de la vista de repente; te desmayas; o no evacúas ni sacas gases y tienes la panza muy inflamada, dolor o vómito.
 > **Habla hoy con tu médico** si: vomitas o tienes diarrea y no retienes líquidos; orinas poco u oscuro; tienes dolor en la parte alta derecha de la panza, fiebre o piel u ojos amarillos; o te aplicaste de más.
 > **Cuéntale a tu coach** todo lo demás: te ayudamos a preparar la pregunta para tu consulta.
 > Lunes no es un servicio de urgencias.
 
-Versión corta (WhatsApp): "Dolor de panza muy fuerte que no se quita, hinchazón de cara, falta de aire, confusión o pérdida de la vista: 911 o urgencias. Vómito que no para o no retienes líquidos: tu médico hoy."
+Versión corta (WhatsApp): "Dolor u opresión en el pecho, dolor de panza muy fuerte que no se quita, hinchazón de cara, falta de aire, confusión o pérdida de la vista: 911 o urgencias. Vómito que no para o no retienes líquidos: tu médico hoy."
 
 ## Variantes por entrada
 
@@ -124,10 +144,10 @@ Cada lección tiene una tabla: **disparador · dónde aparece · ruta y nivel de
 ## Citas
 
 - Formato `[ID · tipo]` del equipo (`../00-guia-del-equipo.md`). IDs verificados en `03-evidencia/papers/pubmed-2026-11-20/indice.tsv`, en la matriz de Noom (N) y en el archivo de herramientas Macklin (H).
-- Las tarjetas para pacientes no llevan cita visible; **cada afirmación de efectividad o clínica está respaldada en "Notas para el revisor"**. El nivel 3 sí lleva citas visibles.
+- Las tarjetas para pacientes no llevan cita visible; **cada afirmación de efectividad o clínica está respaldada en "Notas para el revisor"**. El nivel 3 sí lleva citas visibles, salvo los `[H·]` de Macklin, que van solo en las notas (regla 4).
 - Sin fuente → **s/d**. Nunca testimonios, citas de pacientes ni cifras inventadas.
 
 ## De dónde sale la mecánica (y qué no se tomó)
 
-- De Noom (`04-benchmark-noom/…` §3.3, §3.7): tarjetas cortas con quiz y una acción fuera de la app; lección que enseña una pieza del programa; tope de una lección por día. **No** se tomaron textos, botones, nombres de ejercicios, la cadena "objetivo → por qué → por qué", ni sus textos del "plan SOS". Lunes usa su propia plantilla de 7 renglones (`04` §6.2); el nombre "plan SOS" coincide con el de Noom y queda como decisión para Carlo.
+- De Noom (`04-benchmark-noom/…` §3.3, §3.7): tarjetas cortas con quiz y una acción fuera de la app; lección que enseña una pieza del programa; tope de una lección por día. **No** se tomaron textos, botones, nombres de ejercicios, la cadena "objetivo → por qué → por qué", ni su "plan SOS". El plan de recaída de Lunes se llama **"Mi plan de regreso"** (nombre propuesto por el orquestador; Carlo lo puede cambiar), usa la plantilla propia de 7 renglones de `04` §6.2 y se pide escribiendo **REGRESO**.
 - De Macklin (H1, H2, H6, H10, H11, H13): la técnica. **No** se tomaron los nombres de las tres capas (en Lunes son **el guardián, la costumbre y el volante**) ni el texto de sus dos preguntas de la noche (en Lunes son las de `04` §2.3: "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?").
