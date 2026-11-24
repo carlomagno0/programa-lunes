@@ -623,12 +623,12 @@ Base: cada derivación con estado abierto/aceptado/cerrado y confirmación de re
 ### 9.3 Bloque estándar para lecciones de síntomas y medicamento (texto modelo)
 
 > **Cuándo pedir ayuda**
-> **Ve a urgencias o llama al 911** si tienes: dolor de panza muy fuerte que no se quita (aunque se vaya a la espalda); hinchazón de cara o garganta o te cuesta respirar; confusión; pérdida de la vista de repente; te desmayas; o no evacúas ni sacas gases y tienes la panza muy inflamada, dolor o vómito.
+> **Ve a urgencias o llama al 911** si tienes: dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo; dolor de panza muy fuerte que no se quita (aunque se vaya a la espalda); hinchazón de cara o garganta o te cuesta respirar; confusión; pérdida de la vista de repente; te desmayas; o no evacúas ni sacas gases y tienes la panza muy inflamada, dolor o vómito.
 > **Habla hoy con tu médico** si: vomitas o tienes diarrea y no retienes líquidos; orinas poco u oscuro; tienes dolor en la parte alta derecha de la panza, fiebre o piel u ojos amarillos; o te aplicaste de más.
 > **Cuéntale a tu coach** todo lo demás: te ayudamos a preparar la pregunta para tu consulta.
 > Lunes no es un servicio de urgencias.
 
-**Versión corta (WhatsApp):** "Dolor de panza muy fuerte que no se quita, hinchazón de cara, falta de aire, confusión o pérdida de la vista: 911 o urgencias. Vómito que no para o no retienes líquidos: tu médico hoy."
+**Versión corta (WhatsApp):** "Dolor u opresión en el pecho, dolor de panza muy fuerte que no se quita, hinchazón de cara, falta de aire, confusión o pérdida de la vista: 911 o urgencias. Vómito que no para o no retienes líquidos: tu médico hoy."
 
 Fuentes de los síntomas del bloque: tabla 4.10 [ME43 · ensayo] [ME41 · ensayo] [NU01 · opinión (consenso)] [NU26 · asociación] [ME48 · asociación] [ME59 · opinión]; obstrucción intestinal [RG11 · regulatorio].
 
