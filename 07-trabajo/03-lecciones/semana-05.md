@@ -244,7 +244,7 @@ Preguntas fijas de esta semana (`05` §2.2): "¿De dónde vino tu proteína?" (c
 
 **T4 · Un ejemplo de cocina**
 > Uvas frescas y pasas son la misma fruta. A las pasas les quitaron el agua.
-> Con un puño de uvas te sientes satisfecha o satisfecho; con un puño de pasas comes mucha más energía.
+> Con un puño de uvas te sientes {satisfecha|satisfecho}; con un puño de pasas comes mucha más energía.
 >
 > *Imagen: un puño de uvas junto a un puño de pasas.*
 
@@ -532,7 +532,7 @@ Respuesta: "Gracias. Esta semana, en tu registro detallado, vas a ver cuánto ap
 
 **Quiz que no castiga**
 
-**P1.** ¿Por qué el refresco no te deja satisfecha o satisfecho aunque trae energía?
+**P1.** ¿Por qué el refresco no te deja {satisfecha|satisfecho} aunque trae energía?
 - a) Porque es dulce → "Lo dulce influye, pero lo principal es que es líquido: casi no se siente como comida."
 - b) ✔ Porque lo que se bebe casi no llena → "Así es."
 
@@ -879,7 +879,7 @@ Las guías piden ejercicio de fuerza que suba poco a poco [EJ13 · ensayo (guía
 **Versión sin números:** las partes 1 y 3 se hacen igual (con fotos y palmas); la parte 2 se cambia por "¿Qué comida te dejó {satisfecha|satisfecho} por más tiempo?".
 **Versión chica (1 día):** la prueba se hace con ese día.
 
-**Variantes:** `VAR-PI` y `VAR-YT` con poca hambre: el coach mira primero si **llegó** a su proteína; el cambio puede ser "sumar" algo. `VAR-LD`: el cambio puede ir sobre lo que la deja satisfecha o satisfecho con el hambre de regreso.
+**Variantes:** `VAR-PI` y `VAR-YT` con poca hambre: el coach mira primero si **llegó** a su proteína; el cambio puede ser "sumar" algo. `VAR-LD`: el cambio puede ir sobre lo que la deja {satisfecha|satisfecho} con el hambre de regreso.
 
 **Nunca:** no se califica con números, no se dice "reprobaste" ni "incorrecto", las kcal no son calificación, no se compara con otras personas.
 

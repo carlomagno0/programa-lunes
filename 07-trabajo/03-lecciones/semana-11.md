@@ -259,7 +259,7 @@ Plantillas G-04 a G-07 y G-08/G-09 de `05` §4.2–4.3. Preguntas de esta semana
 > ¿Qué cambiarías para las próximas dos? (otro horario, ir con alguien, algo más cerca, otra actividad)
 > ____
 
-Respuesta: "Gracias. Tu coach lo va a leer para ayudarte con la prueba 3." Si escribe "no me gustó nada" o "no soy de ejercicio": "Gracias por la honestidad. Muchas personas encuentran lo suyo en la tercera o cuarta. ¿Qué te gustaba hacer de niña o niño?" (Con variable: "de {niña|niño}".)
+Respuesta: "Gracias. Tu coach lo va a leer para ayudarte con la prueba 3." Si escribe "no me gustó nada" o "no soy de ejercicio": "Gracias por la honestidad. Muchas personas encuentran lo suyo en la tercera o cuarta. ¿Qué te gustaba hacer de {niña|niño}?"
 
 **T6 · Tus pruebas 3 y 4**
 > Para tus dos últimas pruebas puedes:
@@ -713,14 +713,12 @@ Al comparar muchos programas de dieta con nombre, las diferencias en el peso fue
 > *Imagen: una lupa sobre una libreta.*
 
 **T3 · Cuándo no**
-> - Si te angustia o te hace sentir {culpable|culpable}.
+> - Si te angustia o te hace sentir culpa.
 > - Si lo usas para comer cada vez menos.
 > - Si te quita el gusto por comer.
 > En esos casos, se deja, y lo platicas con tu nutrióloga o tu psicóloga.
 >
 > *Imagen: una libreta cerrada con un listón.*
-
-Nota: "culpable" no cambia con el género; en la versión final va sin variable: "Si te angustia o te hace sentir culpa."
 
 **T4 · Las kcal son una estimación**
 > Las kcal que salen de un registro o de un reloj son aproximadas.
@@ -795,14 +793,13 @@ Registrar lo que se come se asocia con mejores resultados en programas de peso, 
 - Automonitoreo: [CO47 · asociación]; registro como habilidad temporal con GLP-1: [CO03 · opinión]. Mapa §10 (opción B).
 - Kcal como estimación: s/d (`07` H.7); el ejercicio casi no cambia lo que se come: [EJ17 · ensayo].
 - Registro detallado de 1 día en S11, quién no lo hace y versión sin números: `04` §2.9.
-- T3: corregir en la versión final "sentir {culpable|culpable}" por "sentir culpa" (ver nota bajo la tarjeta).
 
 ---
 
 ## Acción de fin de semana (sáb 6 y dom 7-mar): prueba 3 de 4
 
 > **Tu prueba 3 de 4, con alguien**
-> Haz tu tercera actividad e invita a alguien: tu pareja, una amiga, tus hijos, un vecino.
+> Haz tu tercera actividad e invita a alguien: tu pareja, tus hijos, una amistad.
 > Después califica del 1 al 5: ¿lo disfruté? ¿me dan ganas de repetir? ¿me queda cerca y lo puedo pagar?
 > **Versión chica:** invita a alguien a caminar 15 minutos.
 

@@ -601,13 +601,11 @@ Respuestas:
 **P1.** En la comida del domingo tu suegra te dice: "No hagas el feo, sírvete más". Ya estás a gusto. ¿Qué haces?
 - a) Me sirvo para no ofenderla → "Se entiende muchísimo: no quieres que se sienta mal. Pero con tu medicamento comer de más puede caerte pesado. Hay formas de quedar bien sin servirte."
 - b) ✔ Le digo que estuvo riquísimo y le pido un taquito para llevar → "Así es: cariño y cuidado, las dos cosas."
-- c) Le explico todo mi tratamiento para que entienda → "Puedes hacerlo si quieres. No estás obligada ni obligado a explicar nada: mañana lo vemos."
+- c) Le explico todo mi tratamiento para que entienda → "Puedes hacerlo si quieres. No estás {obligada|obligado} a explicar nada: mañana lo vemos."
 
 **P2.** Decides tomar en la fiesta. ¿Qué te ayuda más?
 - a) Tomar sin haber comido, para que "no llene" → "Se entiende la idea. Tomar sin comer suele caer peor al estómago y subir más rápido. Mejor come antes."
 - b) ✔ Comer antes, decidir cuántas y alternar con agua → "Exacto."
-
-*(En P1 c), la retroalimentación usa el género del perfil: "No estás {obligada|obligado} a explicar nada".)*
 
 **Acción fuera de la app**
 - **Qué:** escribe tu frase "si… entonces…" para tu siguiente reunión o fiesta, con la respuesta que elegiste.
@@ -712,7 +710,7 @@ Los consensos de nutrición para personas que usan estos medicamentos recomienda
 > *Imagen: un escritorio de oficina con una agenda y una cita marcada.*
 
 **T7 · Cuando los comentarios lastiman**
-> "¿Estás enferma?", "ya no comes nada", "te ves acabado": a veces los comentarios sobre tu cuerpo pesan.
+> "¿Estás {enferma|enfermo}?", "ya no comes nada", "te ves {acabada|acabado}": a veces los comentarios sobre tu cuerpo pesan.
 > Lo que sientes importa. Si te lastiman mucho o te alejan de la gente, platícalo con tu coach.
 >
 > *Imagen: una persona sentada junto a una ventana, de espaldas.*
@@ -732,8 +730,6 @@ Los consensos de nutrición para personas que usan estos medicamentos recomienda
 Respuestas:
 - **Cualquiera de las cinco primeras:** "Gracias. Es tu decisión. Tu respuesta queda guardada para cuando la necesites." Si eligió "solo a una persona" o "a mi familia": "¿Quieres que sea quien aparece en tu plan de regreso, en 'a quién aviso'?"
 - **Me están lastimando mucho:** "Gracias por decírnoslo. Eso pesa, y no tienes que cargarlo {sola|solo}. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Imagen corporal / Autoestima, nivel 1; 2 si se aísla o angustia mucho.)
-
-*(T7 muestra los ejemplos con el género del perfil: "¿Estás {enferma|enfermo}?", "te ves {acabada|acabado}".)*
 
 **Quiz que no castiga**
 
