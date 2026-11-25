@@ -12,7 +12,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Rutas de movimiento:** **M1** sube de escalón con la regla de `07` H.5 y puede pasar al nivel 2; **M2** sube solo dentro de los niveles 1–2, con las versiones adaptadas; **M3** sin fuerza hasta el visto bueno: S05-L5 se lee como "lo que vas a poder hacer". **Criterio alterno M3:** tiene cita para el visto bueno y camina como ya lo hacía.
 >
-> **Reglas sistémicas del orquestador (2026-11-24):** las lecciones y los mensajes automáticos hablan como "Lunes" o "nosotros" (el "yo" es solo del coach); todo mensaje automático empieza con "Mensaje automático de Lunes:" (se omite en los guiones por espacio); con vista previa discreta la etiqueta es "Mensaje automático:" y se usa la variante discreta del Nivel 1; el botón del Nivel 3 se llama **"Para saber más"**; la constancia se muestra como **{nombre de constancia}**; el plan de recaída es **"Mi plan de regreso"** (palabra clave **REGRESO**); toda promesa de contacto de nivel 1 o 2 usa la frase fija: "Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."
+> **Reglas sistémicas del orquestador (2026-11-24):** las lecciones y los mensajes automáticos hablan como "Lunes" o "nosotros" (el "yo" es solo del coach); todo mensaje automático empieza con "Mensaje automático de Lunes:" (se omite en los guiones por espacio); con vista previa discreta la etiqueta es "Mensaje automático:" y se usa la variante discreta del Nivel 1; el botón del Nivel 3 se llama **"Para saber más"**; la constancia se muestra como **{nombre de constancia}**; el plan de recaída es **"Mi plan de regreso"** (palabra clave **REGRESO**); toda promesa de contacto de nivel 1 o 2 usa la frase fija: "Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."
 >
 > **Cohorte cero:** S05-R y L1 lun 18-ene · L2 mar 19 · L3 mié 20 · L4 jue 21 · L5 vie 22 · fin de semana 23–24-ene. **Cohorte de pago** (S00 = 25-ene): S05 = 1-mar. Esta semana no lleva tarjetas de temporada.
 
@@ -53,8 +53,8 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 **R1.1 · Tu semana (pantalla con datos)**
 > Tu semana pasada:
 > Sesiones de fuerza: {n} de 2. {Si M3: "Tu visto bueno: {cita agendada / pendiente}."}
-> Pasos o minutos: promedio de {número}; tu meta era {meta}; la cumpliste {n} días.
-> Proteína: en {n} comidas al día, casi todos los días.
+> Pasos o minutos: promedio de {número}; meta {meta}, cumplida {n} días.
+> Proteína: en {n} comidas al día.
 > Agua: {n} vasos en promedio.
 > {Si cuenta:} Tu semana cuenta para **{nombre de constancia}**. Llevas {n}.
 >
@@ -119,7 +119,7 @@ Si fue "no supe hacer un ejercicio" (capacidad): tarjeta "Para saber más" de S0
 
 **R3.1 · Tu acción de esta semana**
 > Esta semana tu acción es **conocer de cerca lo que comes**: 3 días de registro detallado, dos entre semana y uno de fin de semana.
-> Son unos 5 minutos al día. Mandas foto o 3 palabras de lo que comes, con la medida de tu mano.
+> Son unos 5 minutos al día. Mandas foto o 3 palabras, con la medida de tu mano.
 > No cambies nada: queremos ver tu día real.
 >
 > *Imagen: un celular con la foto de un plato y "pollo, una palma; 2 tortillas".*
@@ -138,7 +138,7 @@ Respuesta: "Listo. Esos días, en la mañana, te recordamos cómo va."
 Versión M1 y M2:
 > Tu fuerza sigue: 2 sesiones esta semana, en tus días.
 > {Si hizo 2 sesiones y las completó:} El viernes vemos si ya te toca subir un escalón.
-> Tu caminata: {meta nueva según la regla de `04` §4.1–4.2}.
+> Tu caminata: {meta nueva}.
 >
 > *Imagen: una silla y unos tenis, con una palomita.*
 

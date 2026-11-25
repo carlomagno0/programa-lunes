@@ -10,7 +10,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Rutas de movimiento (`06` §2.3 bloque E; `04` §4.0; `07` §H):** **M1** plan base: nivel 1 de fuerza completo y escalera de caminata. **M2** plan adaptado: nivel 1 con las versiones adaptadas de `07` H.5 y las precauciones de H.9; escalera con las mismas precauciones. **M3** visto bueno médico primero: sin fuerza y sin subir pasos ni minutos; camina como ya lo hacía. **Criterio alterno M3:** tiene cita para el visto bueno y camina como ya lo hacía. Cada lección dice qué cambia por ruta.
 >
-> **Reglas sistémicas del orquestador (2026-11-24):** las lecciones y los mensajes automáticos hablan como "Lunes" o "nosotros" (el "yo" es solo del coach); todo mensaje automático empieza con "Mensaje automático de Lunes:" (se omite en los guiones por espacio); con vista previa discreta la etiqueta es "Mensaje automático:" y se usa la variante discreta del Nivel 1; el botón del Nivel 3 se llama **"Para saber más"**; la constancia se muestra como **{nombre de constancia}**; el plan de recaída es **"Mi plan de regreso"** (palabra clave **REGRESO**); toda promesa de contacto de nivel 1 o 2 usa la frase fija: "Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."
+> **Reglas sistémicas del orquestador (2026-11-24):** las lecciones y los mensajes automáticos hablan como "Lunes" o "nosotros" (el "yo" es solo del coach); todo mensaje automático empieza con "Mensaje automático de Lunes:" (se omite en los guiones por espacio); con vista previa discreta la etiqueta es "Mensaje automático:" y se usa la variante discreta del Nivel 1; el botón del Nivel 3 se llama **"Para saber más"**; la constancia se muestra como **{nombre de constancia}**; el plan de recaída es **"Mi plan de regreso"** (palabra clave **REGRESO**); toda promesa de contacto de nivel 1 o 2 usa la frase fija: "Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."
 >
 > **Cohorte cero:** S04-R y L1 lun 11-ene · L2 mar 12 · L3 mié 13 · L4 jue 14 · L5 vie 15 · fin de semana 16–17-ene · llamada de cierre de fase entre mar 12 y vie 15. **Cohorte de pago** (S00 = 25-ene): S04 = 22-feb.
 
@@ -52,8 +52,8 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 **R1.1 · Tus 4 semanas (pantalla con datos)**
 > Esto es lo que llevas en 4 semanas:
-> Pasos: de {línea base} a {promedio de esta semana} en promedio al día.
-> Proteína: en {n} comidas al día, casi todos los días. Tu escalón: {n}.
+> Pasos: de {línea base} a {promedio de esta semana} al día.
+> Proteína: en {n} comidas al día. Tu escalón: {n}.
 > Molestias: {las más frecuentes, o "casi ninguna"}.
 > Tu peso: la línea de tus semanas, abajo.
 > Llevas {n} semanas con **{nombre de constancia}**.
@@ -84,7 +84,7 @@ Va en el **formulario web seguro**, no en WhatsApp (`06` §10). El instrumento l
 | F2 | ¿Te has provocado el vómito, usado laxantes o dejado de comer por días para controlar tu peso? | No · Sí | Sí → psicóloga y médico (nivel 2; 3 si hay mareo fuerte, desmayo o confusión) |
 | F3 | ¿Te da miedo comer porque piensas que vas a subir de peso? | No · A veces · Seguido | A veces o seguido → psicóloga (nivel 2) |
 
-Pantalla al terminar (para todas las personas): "Gracias por contestar. Lo lee una persona del equipo." Si alguna respuesta abrió ruta de nivel 2: "Gracias por confiarlo. Le pasa a mucha gente y tiene ayuda. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. Si es nivel 3: la pantalla de crisis de `06` §7.5, antes que cualquier otra cosa.
+Pantalla al terminar (para todas las personas): "Gracias por contestar. Lo lee una persona del equipo." Si alguna respuesta abrió ruta de nivel 2: "Gracias por confiarlo. Le pasa a mucha gente y tiene ayuda. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. Si es nivel 3: la pantalla de crisis de `06` §7.5, antes que cualquier otra cosa.
 
 *Nota: en el tamizaje breve, F1–F3 cubren la semana a semana de RS-7, que este lunes no se repite.*
 
@@ -602,7 +602,7 @@ La guía de la OMS recomienda 150 a 300 minutos a la semana de actividad moderad
 Respuestas:
 - **Completa o chica:** "¡Listo! Tu primera sesión de fuerza. Cuenta igual en cualquier tamaño."
 - **Me costó un ejercicio:** "Gracias. Prueba la versión más fácil: {silla más alta / pared en vez de mesa / sin peso}. Tu coach lo ve contigo el lunes."
-- **Me dolió algo:** "Gracias por decirlo. ¿Dónde y qué tan fuerte? Si es fuerte o no se quita, no repitas ese ejercicio. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1; R-FUE-6.)
+- **Me dolió algo:** "Gracias por decirlo. ¿Dónde y qué tan fuerte? Si es fuerte o no se quita, no repitas ese ejercicio. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1; R-FUE-6.)
 - **Pecho o aire:** se interrumpe la lección; mensaje de `06` §3 ("Ve a urgencias o llama al 911 ahora."). Después, ruta M3 (R-FUE-8).
 
 **Quiz que no castiga**
@@ -762,7 +762,7 @@ Las guías recomiendan ejercicio de fuerza de los grupos musculares grandes al m
 Respuestas:
 - **Texto:** "Gracias. Tu coach lo platica contigo." Es la práctica de la **prueba de dominio de PRO-1** (se registra en S05-R): aprobado si describe la dirección general sin juzgarse y no saca conclusiones de una sola pesada.
 - **Bien / me da igual:** "Va. Sigue con tu pesaje de los lunes."
-- **Me angustia / muchas veces al día:** pantalla aparte: "Gracias por decirlo. Tu registro es para ayudarte, no para que la pases mal. Por ahora quitamos el peso de tu lunes y lo platicamos con la psicóloga. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (S-8 de `04` §9; nivel 1–2.)
+- **Me angustia / muchas veces al día:** pantalla aparte: "Gracias por decirlo. Tu registro es para ayudarte, no para que la pases mal. Por ahora quitamos el peso de tu lunes y lo platicamos con la psicóloga. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (S-8 de `04` §9; nivel 1–2.)
 - **Prefiero no pesarme por ahora:** "Está bien. Lo anotamos y tu coach lo platica contigo. Tu avance también se ve en tus pasos, tu fuerza y cómo te sientes."
 
 **Quiz que no castiga**
@@ -904,8 +904,8 @@ Un metaanálisis encontró que pesarse ayuda a bajar de peso cuando es parte de 
 
 Respuestas:
 - **Fechas:** "Listo. Te mandamos un recordatorio una semana antes de cada fecha." (Sin decir qué ni cuánto, `06` §10.)
-- **No tengo fecha de consulta:** "Gracias. Tu coach te ayuda a ver cuándo agendarla. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §2.3 B3; nivel 1.)
-- **Costo o abasto, "un poco" o "mucho":** "Gracias por decírnoslo; le pasa a mucha gente. Lo más importante: platícalo con tu médico antes de quedarte sin medicamento. Nosotros seguimos contigo con tus hábitos. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Ruta de costo de `06` §5.2; módulo RR2; G-18.)
+- **No tengo fecha de consulta:** "Gracias. Tu coach te ayuda a ver cuándo agendarla. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §2.3 B3; nivel 1.)
+- **Costo o abasto, "un poco" o "mucho":** "Gracias por decírnoslo; le pasa a mucha gente. Lo más importante: platícalo con tu médico antes de quedarte sin medicamento. Nosotros seguimos contigo con tus hábitos. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Ruta de costo de `06` §5.2; módulo RR2; G-18.)
 - **Una pregunta de dosis en sus 3 preguntas:** se acepta tal cual ("Esa es justo para tu médico"). Lunes no la responde (`06` §5.1).
 
 **Quiz que no castiga**

@@ -70,8 +70,8 @@ Respuestas:
 - **Bien:** "Qué bien. ¿Qué parte de tu plan te sirvió más? Tu coach lo va a leer."
 - **Más o menos:** "Pasa, y es información. ¿Qué harías distinto la próxima?"
 - **No hubo reunión:** "Va. Tu plan queda guardado para la siguiente."
-- **Me siento muy mal conmigo:** "Gracias por contármelo. Un fin de semana no borra lo que llevas. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 1; sube a 2 si hay desesperanza.)
-- **Comí sin poder parar:** "Gracias por contármelo. No estás {sola|solo} con esto. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
+- **Me siento muy mal conmigo:** "Gracias por contárnoslo. Un fin de semana no borra lo que llevas. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 1; sube a 2 si hay desesperanza.)
+- **Comí sin poder parar:** "Gracias por contárnoslo. No estás {sola|solo} con esto. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
 
 **R1.4 · Tu ánimo (cada semana; RS-3)**
 > Del 0 al 10, ¿cómo estuvo tu ánimo esta semana? 0 es muy mal, 10 es muy bien.
@@ -105,7 +105,7 @@ Se abre el formulario web seguro con el instrumento que fija `08` (no WhatsApp).
 > Tu avance es todo esto junto, no un solo número.
 > ¿Qué es lo primero que te llama la atención?
 >
-> *Imagen: el tablero de `04` §2.11 con siete filas, cada una con su ícono y su línea; sin flechas de color.*
+> *Imagen: el tablero del programa con siete filas, cada una con su ícono y su línea; sin flechas de color.*
 
 Interacción (texto o audio, sin respuesta esperada). Respuesta: "Gracias. Esta semana aprendes a leerlo con calma. Tu coach lo va a ver contigo."
 - Si escribe algo de malestar sobre su cuerpo o la báscula ("me veo igual", "no sirve de nada"): ruta `06` §6.1 Imagen corporal o Desesperanza (ver tabla de rutas).

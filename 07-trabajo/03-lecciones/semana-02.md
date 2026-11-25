@@ -901,7 +901,7 @@ Registrar y que alguien revise el registro se asocia con mejores resultados en p
 
 ## Prueba de dominio de S02 (⚠ MED-1, MED-2, MED-3)
 
-**Quién y cuándo:** el coach revisa **todas** las respuestas (decisión C2 del currículo, opción A). Los casos (a) y (c) ya se adelantan en S02-L3/T8 y S02-L2/P1, y el (b) en S02-L4/P1; el coach los cierra con teach-back por WhatsApp o audio antes del fin de semana. El registro formal queda en **S03-R, paso 2**.
+**Quién y cuándo:** el coach revisa **todas** las respuestas (decisión C1 del currículo, opción A). Los casos (a) y (c) ya se adelantan en S02-L3/T8 y S02-L2/P1, y el (b) en S02-L4/P1; el coach los cierra con teach-back por WhatsApp o audio antes del fin de semana. El registro formal queda en **S03-R, paso 2**.
 
 > **Mensaje del coach (plantilla):**
 > "Hola, {nombre}. Esta semana vimos cosas muy importantes de tu medicamento. ¿Me ayudas con cuatro preguntas cortas? Contéstalas con tus palabras, por escrito o en audio. No es examen: es para estar seguros de que te llevas lo más importante."

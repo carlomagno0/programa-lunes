@@ -13,8 +13,20 @@ Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nut
 | `semana-00.md` | Piezas de entrada que son contenido (S00-C1 a S00-C5 y S00-M). El tamizaje **no** está aquí: está en `06-seguridad-clinica.md` §2 |
 | `semana-01.md` | S01-R + S01-L1 a L5 + tarjetas de temporada + acción de fin de semana |
 | `semana-02.md` | S02-R + S02-L1 a L5 + tarjetas de temporada + acción de fin de semana + prueba de dominio de S02 (se aplica en S03-R) |
+| `semana-03.md` | Comer con poca hambre: proteína primero (S03-R + L1–L5; vuelta 1 de la espiral de nutrición) |
+| `semana-04.md` | Moverte desde donde estás (S04-R + L1–L5; cierre de la fase 1, rúbrica de fase y llamada) |
+| `semana-05.md` | Tu Plato de 4 y tus números (S05-R + L1–L5; registro detallado de 3 días) |
+| `semana-06.md` | Hambre del cuerpo, hambre de la emoción (S06-R + L1–L5; mapa de antojos completo) |
+| `semana-07.md` | Planear, comprar y leer etiquetas (S07-R + L1–L5; despensa y registro de ejercicio) |
+| `semana-08.md` | La mesa mexicana: fiestas, familia y frases-pretexto (S08-R + L1–L5; cierre de la fase 2) |
+| `semana-09.md` | La meseta y tu peso de equilibrio (S09-R + L1–L5) |
+| `semana-10.md` | Sueño, estrés y ánimo (S10-R + L1–L5) |
+| `semana-11.md` | Tu movimiento y tu comida, a tu manera (S11-R + L1–L5) |
+| `semana-12.md` | Días difíciles, cambios en el tratamiento y lo que sigue (S12-R + L1–L5; rúbrica final y cierre del núcleo) |
+| `consolidacion-y-mantenimiento.md` | Consolidación (S13–S24) y mantenimiento (meses 7–12) |
+| `modulos-regreso-y-temporada.md` | Módulos de regreso rápido (RR1–RR4) y de temporada (T1–T3) |
 
-Un archivo por semana: `semana-XX.md`, con dos dígitos.
+Un archivo por semana del núcleo: `semana-XX.md`, con dos dígitos. Consolidación, mantenimiento y módulos van en sus dos archivos propios.
 
 ## IDs
 
@@ -33,7 +45,7 @@ Un archivo por semana: `semana-XX.md`, con dos dígitos.
 5. **Quiz que no castiga:** 1–3 preguntas.
 6. **Acción fuera de la app:** qué, cuándo y dónde + **versión chica** para días difíciles.
 7. **Cierre:** 1–2 tarjetas. Si la lección es emocional o de síntomas, cierra con el bloque de ayuda (abajo).
-8. **Nivel 3 · A fondo:** 1–3 párrafos con citas visibles `[ID · tipo]`. Para la persona, el botón se llama **"Para saber más"**; "Una línea" y "A fondo" son solo nombres internos.
+8. **Nivel 3 · A fondo:** 1–3 párrafos con citas visibles `[ID · tipo]` y sin referencias a archivos (regla 9). Para la persona, el botón se llama **"Para saber más"**; "Una línea" y "A fondo" son solo nombres internos.
 9. **Variantes por entrada** (cuando aplica).
 10. **Rutas:** qué respuesta dispara qué ruta de `06` y qué hace el coach.
 11. **Notas para el revisor:** la fuente de cada afirmación de efectividad o clínica.
@@ -47,7 +59,7 @@ Un archivo por semana: `semana-XX.md`, con dos dígitos.
 3. **Voz del sistema.**
    - Las lecciones y los mensajes automáticos hablan como "Lunes" o "nosotros". El "yo" es solo del coach. En una lección o mensaje automático nunca va "te voy a preguntar", "te propongo" ni "cuéntame": va "te vamos a preguntar", "te proponemos", "cuéntanos".
    - Todo mensaje automático empieza con **"Mensaje automático de Lunes:"** (`05` §1.2). En los guiones se omite por espacio, pero siempre se envía.
-   - **Vista previa discreta** (si la persona la pidió, `06` §2.3 M1): la etiqueta es **"Mensaje automático:"** y la primera línea no dice "Lunes", "peso", "medicamento" ni "obesidad". Cada Nivel 1 que tenga una de esas palabras trae su variante discreta.
+   - **Vista previa discreta** (si la persona la pidió, `06` §2.3, bloque CON, pregunta CON-1): la etiqueta es **"Mensaje automático:"** y la primera línea no dice "Lunes", "peso", "medicamento" ni "obesidad". Cada Nivel 1 que tenga una de esas palabras trae su variante discreta.
 4. **Nada de Macklin ni de Noom a la vista.**
    - Los IDs `[H·]` y los nombres de técnicas de Macklin o de Noom van solo en "Notas para el revisor"; nunca en tarjetas ni en el Nivel 3.
    - "Mejor peso" se dice **"tu peso de equilibrio"**: el peso que tu cuerpo sostiene con hábitos que sí puedes vivir.
@@ -57,6 +69,21 @@ Un archivo por semana: `semana-XX.md`, con dos dígitos.
 6. **Formato.** Enunciado de tarjeta ≤50 palabras; en interacción, opciones aparte y máximo 7. Género: una sola forma con la variable del perfil, `{dura|duro}`, `{sentada|sentado}`, `{confundida|confundido}`. Nunca "confundida o confundido" ni "a/o".
 7. **Focos rojos.** Toda lista de focos rojos incluye **"dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo → 911 o urgencias"**.
 8. **Datos de vida real (CO11).** CO11 es una cohorte de personas que usaron el medicamento en consulta y después lo dejaron (−8.4 % hasta dejarlo). No se presenta como "el promedio de vida real" de quien lo sigue usando. En tarjetas: "en la vida real suele ser menor". Solo en la variante D4-B: "en personas que lo usaron en consulta y después lo dejaron, el promedio hasta dejarlo fue cerca de 8 %".
+9. **El Nivel 3 ("Para saber más") no lleva referencias a archivos** (`06`, `07`, `04`, mapa, currículo, §…, `limites.md`, `preguntas-y-decisiones.md`): solo citas `[ID · tipo]`. Tampoco las tarjetas. Las referencias a archivos van en "Notas para el revisor", en las tablas de rutas o en notas internas.
+
+### Nombres propios vigentes (usar tal cual)
+
+| Nombre para la persona | Qué es | Dónde se enseña | No usar |
+|---|---|---|---|
+| **El guardián, la costumbre y el volante** | Las tres partes del hambre | S01-L2 | "capas", "fuerzas", nombres de Macklin |
+| **El antojo sube y baja** ("deja que baje") | Reconocer el antojo y esperar a que baje | S06-L3 | "la ola", "surfear el antojo" |
+| **Tu pausa de tres preguntas** | Tres preguntas propias antes de decidir frente a un antojo | S06-L4 | "Tres preguntas antes de decidir" |
+| **Frases-pretexto** | Frases automáticas que justifican comer ("ni modo, es la posada", "el lunes empiezo") | S08 | "pensamientos de permiso" |
+| **Tu peso de equilibrio** | El peso que tu cuerpo sostiene con hábitos que sí puedes vivir | S09 (base en S00-C5 y S01-L4) | "mejor peso" |
+| **Mi plan de regreso** (palabra clave **REGRESO**) | Plan de recaída, plantilla de 7 renglones de `04` §6.2 | S01-R, S04-R, S08, S12 | "plan SOS", "SOS" |
+| **{nombre de constancia}** | Semanas con tu acción (propuesta "Lunes que sí", MH1) | S01-R en adelante | "racha" |
+| **Plato de 4: Proteína, Fresco, Rendidor, Concentrado** | Sistema de comida (`07` B) | S03, S05 | "Fuerza" para la proteína |
+| **Me cae bien / Para probar distinto** | Listas del registro de molestias | S02-L5 | "Por ahora, con cuidado" |
 
 ## Cómo se escribe una tarjeta
 
@@ -144,7 +171,7 @@ Cada lección tiene una tabla: **disparador · dónde aparece · ruta y nivel de
 ## Citas
 
 - Formato `[ID · tipo]` del equipo (`../00-guia-del-equipo.md`). IDs verificados en `03-evidencia/papers/pubmed-2026-11-20/indice.tsv`, en la matriz de Noom (N) y en el archivo de herramientas Macklin (H).
-- Las tarjetas para pacientes no llevan cita visible; **cada afirmación de efectividad o clínica está respaldada en "Notas para el revisor"**. El nivel 3 sí lleva citas visibles, salvo los `[H·]` de Macklin, que van solo en las notas (regla 4).
+- Las tarjetas para pacientes no llevan cita visible; **cada afirmación de efectividad o clínica está respaldada en "Notas para el revisor"**. El nivel 3 sí lleva citas visibles `[ID · tipo]`, salvo los `[H·]` de Macklin (regla 4), y no lleva referencias a archivos (regla 9).
 - Sin fuente → **s/d**. Nunca testimonios, citas de pacientes ni cifras inventadas.
 
 ## De dónde sale la mecánica (y qué no se tomó)

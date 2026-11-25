@@ -1126,7 +1126,7 @@ Respuesta: "Listo. El lunes vemos cómo te fue, sin calificar."
 
 **T3 · Interacción**
 > En mis vacaciones, lo que no suelto es: ____
-> Mis días de viaje: del ____ al ____ (se marcan como **semana de pausa**: sin recordatorios y sin contar en contra; `04` §5.3).
+> Mis días de viaje: del ____ al ____ (se marcan como **semana de pausa**: sin recordatorios y sin contar en contra).
 
 **Acción:** escribe tu "una cosa" y tus fechas. **Versión chica:** solo las fechas.
 

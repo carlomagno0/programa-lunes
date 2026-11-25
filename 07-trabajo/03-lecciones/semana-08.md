@@ -16,7 +16,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Cohorte cero:** S08-R y L1 lun 8-feb-2027 · L2 mar 9 · L3 mié 10 · L4 jue 11 · L5 vie 12 · fin de semana 13–14-feb (el domingo es 14 de febrero). **Cohorte de pago:** S08-R lun 22-mar-2027 (Semana Santa) · L3 mié 24 · L4 Jueves Santo 25 · L5 Viernes Santo 26 · fin de semana 27–28-mar (Domingo de Pascua). Tarjetas de temporada del módulo T2 para esta cohorte.
 
-**Convenciones de esta semana (reglas sistémicas del orquestador):** voz de "Lunes" o "nosotros" (el "yo" es del coach); botón del Nivel 3 = **"Para saber más"**; constancia = **{nombre de constancia}**; promesa de contacto en niveles 1 y 2 con la frase fija **"Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."**; cada Nivel 1 con su variante discreta; toda lista de focos rojos incluye **dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo → 911 o urgencias**.
+**Convenciones de esta semana (reglas sistémicas del orquestador):** voz de "Lunes" o "nosotros" (el "yo" es del coach); botón del Nivel 3 = **"Para saber más"**; constancia = **{nombre de constancia}**; promesa de contacto en niveles 1 y 2 con la frase fija **"Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."**; cada Nivel 1 con su variante discreta; toda lista de focos rojos incluye **dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo → 911 o urgencias**.
 
 ## Índice
 
@@ -78,7 +78,7 @@ Se muestran las semanas S05–S07 porque S08 todavía no termina. Los días cong
 > - Sí (sensible → ruta)
 > - Prefiero platicarlo (sensible → ruta)
 
-Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contárnoslo. No estás {sola|solo} con esto. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
+Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contárnoslo. No estás {sola|solo} con esto. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
 
 **R1.5 · Tamizaje breve de la semana 8 (formulario web; `06` §2.1 punto 5)**
 > Hoy, además, un cuestionario corto sobre tu ánimo y cómo te llevas con la comida.
@@ -94,7 +94,7 @@ Reglas (propuesta; las decide psicología, `06` §2.3 bloques F y G):
 - **Respuesta inmediata:** si marca ideas de hacerse daño "ahora" o "en las últimas semanas", el formulario muestra en ese momento la pantalla de crisis (`06` §7.5) y crea una alerta urgente. No espera a la revisión.
 - **Después:** Verde → nada cambia. Amarillo → la psicóloga valora (≤72 h hábiles). Rojo → ruta de `06` §2.4 y §6.2. Propuesta de privacidad: la psicóloga ve las respuestas; el coach ve solo si hay que dar seguimiento (`06` §10; lo decide psicología).
 - **Si no lo contesta en la semana:** el coach lo recuerda una vez, sin presión, y en la llamada hace las dos preguntas de conversación de `05` §2.3 (bloque 4, S08). La conversación no sustituye el instrumento.
-- **"Prefiero platicarlo con alguien":** "Claro. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (**Nivel 2**, igual que "Prefiero platicarlo" en RS-7; la psicóloga decide cómo se aplica el cuestionario.)
+- **"Prefiero platicarlo con alguien":** "Claro. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (**Nivel 2**, igual que "Prefiero platicarlo" en RS-7; la psicóloga decide cómo se aplica el cuestionario.)
 
 **R1.6 · Registro semanal:** peso (RS-1), sueño (RS-4), fuerza (RS-5), medicamento (RS-6) y **carga del registro (RS-8, toca en S08)**, con el texto y las rutas de `04` §2.6. Si RS-8 es mayor de 3, se achica el registro (`04` §2.7). Nunca se pregunta la dosis.
 
@@ -176,7 +176,7 @@ Cuando quieras, escribe **REGRESO** y te llega tu plan (sustituye a la palabra "
 
 Respuestas:
 - **Sí / le cambiaría algo:** "Gracias. Queda guardada así." (El coach la retoma en la llamada, `05` §2.3 bloque 5.)
-- **Ya no sé para qué:** "Gracias por decirlo con honestidad. Nos importa cómo estás. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Desesperanza, nivel 2; el coach usa §6.3.)
+- **Ya no sé para qué:** "Gracias por decirlo con honestidad. Nos importa cómo estás. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Desesperanza, nivel 2; el coach usa §6.3.)
 
 ### Paso 4 · Tu frase si-entonces
 
@@ -313,7 +313,7 @@ Respuestas:
 - **Favorita:** "Qué rico. Esa tiene su lugar en tu vida."
 - **Sí, se volvió de diario:** "Gracias por notarlo. No tienes que quitarla; puedes decidir cuándo es fiesta. Lo vemos con tu coach si quieres."
 - **No / no sé:** "Está bien. Esta semana puedes fijarte."
-- **Me siento muy mal conmigo:** "Gracias por la confianza. Mucha gente siente culpa después de comer en una fiesta, y se puede aprender a tratarse distinto: lo vemos el viernes. Si te pesa mucho, tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1; 2 si viene con "no puedo parar" o compensación.)
+- **Me siento muy mal conmigo:** "Gracias por la confianza. Mucha gente siente culpa después de comer en una fiesta, y se puede aprender a tratarse distinto: lo vemos el viernes. Si te pesa mucho, tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1; 2 si viene con "no puedo parar" o compensación.)
 
 **Quiz que no castiga**
 
@@ -457,7 +457,7 @@ Las terapias basadas en aceptación y compromiso ayudan a actuar según lo que i
 Respuestas:
 - **A cualquier grupo y frase:** "Gracias. Lo guardamos en tu plan de regreso como una de tus señales." (Se agrega al renglón 1 de "Mi plan de regreso".)
 - **Si la respuesta que escribe castiga** ("es que no tengo voluntad", "soy un asco"): "Gracias por escribirlo. Esa respuesta suena dura contigo. ¿Qué te diría alguien que te quiere? Escribamos esa." (Nivel 0–1; si se repite o hay desesperanza, `06` §6.1 Autoestima.)
-- **Si la frase es de desesperanza** ("para qué, si nunca voy a poder", "no le veo caso"): no se trata como ejercicio. "Gracias por decirlo. Nos importa cómo estás. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Desesperanza, nivel 2; §6.3.)
+- **Si la frase es de desesperanza** ("para qué, si nunca voy a poder", "no le veo caso"): no se trata como ejercicio. "Gracias por decirlo. Nos importa cómo estás. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Desesperanza, nivel 2; §6.3.)
 
 **Quiz que no castiga**
 
@@ -594,7 +594,7 @@ La terapia cognitivo-conductual enseña a notar los pensamientos automáticos y 
 
 Respuestas:
 - **Cualquier frase:** "Qué buena. Úsala en tu frase 'si… entonces…' de esta semana: 'Si me dicen sírvete más, entonces digo ___'."
-- **Me critican o me gritan / alguien controla lo que como:** "Gracias por la confianza. Eso que cuentas importa y no es tu culpa. ¿Es seguro que te escribamos por aquí? Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si estás en peligro, llama al 911 ahora." (`06` §6.1 Violencia, nivel 2; 3 si hay peligro inmediato; `06` §10.3.)
+- **Me critican o me gritan / alguien controla lo que como:** "Gracias por la confianza. Eso que cuentas importa y no es tu culpa. ¿Es seguro que te escribamos por aquí? Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si estás en peligro, llama al 911 ahora." (`06` §6.1 Violencia, nivel 2; 3 si hay peligro inmediato; `06` §10.3.)
 
 **Quiz que no castiga**
 
@@ -729,7 +729,7 @@ Los consensos de nutrición para personas que usan estos medicamentos recomienda
 
 Respuestas:
 - **Cualquiera de las cinco primeras:** "Gracias. Es tu decisión. Tu respuesta queda guardada para cuando la necesites." Si eligió "solo a una persona" o "a mi familia": "¿Quieres que sea quien aparece en tu plan de regreso, en 'a quién aviso'?"
-- **Me están lastimando mucho:** "Gracias por decírnoslo. Eso pesa, y no tienes que cargarlo {sola|solo}. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Imagen corporal / Autoestima, nivel 1; 2 si se aísla o angustia mucho.)
+- **Me están lastimando mucho:** "Gracias por decírnoslo. Eso pesa, y no tienes que cargarlo {sola|solo}. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Imagen corporal / Autoestima, nivel 1; 2 si se aísla o angustia mucho.)
 
 **Quiz que no castiga**
 
@@ -872,7 +872,7 @@ Respuestas:
 - **Renglones escritos:** "Listo. Tu plan de regreso ya tiene 5 renglones. Cuando quieras, escribe **REGRESO** y te llega."
 - **Si el renglón 5 castiga** ("ya deja de ser floja"): "Esa frase suena dura contigo. ¿Qué te diría alguien que te quiere? Escribamos esa."
 - **Bien / con culpa, pero puedo:** "Gracias. Tu siguiente comida ya es el regreso."
-- **Nunca voy a poder / ya no le veo caso:** "Gracias por decirlo. Esto no es solo un tropiezo, y nos importa cómo estás. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (`06` §6.1 Desesperanza, nivel 2; el coach pregunta según §6.3; nivel 3 si hay ideas de daño.)
+- **Nunca voy a poder / ya no le veo caso:** "Gracias por decirlo. Esto no es solo un tropiezo, y nos importa cómo estás. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (`06` §6.1 Desesperanza, nivel 2; el coach pregunta según §6.3; nivel 3 si hay ideas de daño.)
 
 **Quiz que no castiga**
 

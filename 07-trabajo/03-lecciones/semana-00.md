@@ -12,7 +12,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 | Día | Pieza | Canal |
 |---|---|---|
-| Antes de todo | Aviso de privacidad y consentimiento (bloque M de `06` §2.3) | Formulario web |
+| Antes de todo | Aviso de privacidad y consentimiento (bloque CON de `06` §2.3) | Formulario web |
 | Lun 14 | **S00-C1** Qué es Lunes y qué no | Web (enlace por WhatsApp) |
 | Lun 14 | **S00-C3** Lunes no es urgencias (va justo antes del final del tamizaje) | Formulario web |
 | Lun 14–mar 15 | **Tamizaje** (`06` §2) y su teach-back (`06` §2.2) | Formulario web |
@@ -133,7 +133,7 @@ Respuestas a la interacción:
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`), visible antes del botón "Seguir". Se pone en la bienvenida por indicación del revisor (2026-11-24).
 
 **Nivel 3 · A fondo**
-Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfermedad y te ayuda a cambiar hábitos. La terapia psicológica la da una psicóloga con cédula y los planes de alimentación los firma una nutrióloga con cédula (`limites.md` §2). Lunes no receta ni vende medicamentos, y no da ni ajusta dosis (`limites.md` §1). Seguir tu tratamiento significa seguir el plan que acordaste con tu médico; si tu médico lo cambia o lo pausa, eso también es seguir tu plan (`limites.md` §1).
+Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfermedad y te ayuda a cambiar hábitos. La terapia psicológica la da una psicóloga con cédula y los planes de alimentación los firma una nutrióloga con cédula. Lunes no receta ni vende medicamentos, y no da ni ajusta dosis. Seguir tu tratamiento significa seguir el plan que acordaste con tu médico; si tu médico lo cambia o lo pausa, eso también es seguir tu plan.
 
 **Variantes por entrada**
 - `VAR-PI` · T1: "…para personas que viven con obesidad y van a empezar, por indicación de su médico, un medicamento como el tuyo."
@@ -148,8 +148,8 @@ Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfer
 | Dice que no tiene médico | T6 "Otra" o acción | §2.3 bloque B1 → Rojo | Lo revisa con el resultado del tamizaje |
 
 **Notas para el revisor**
-- Qué es y qué no es Lunes; terapia solo psicología; plan firmado por nutrióloga: `limites.md` §1–§2; `decisiones.md` (confirmada: no receta ni vende).
-- Confidencialidad como dato de salud sensible: `limites.md` §5; excepción por riesgo de vida en el consentimiento M2 (`06` §2.3).
+- Qué es y qué no es Lunes; terapia solo psicología; plan firmado por nutrióloga; seguir el plan acordado con su médico (Nivel 3 de S00-C1): `limites.md` §1–§2; `decisiones.md` (confirmada: no receta ni vende).
+- Confidencialidad como dato de salud sensible: `limites.md` §5; excepción por riesgo de vida en el consentimiento CON-2 (`06` §2.3, bloque CON).
 - Coach cada lunes por WhatsApp: propuesta del mapa §3.2.
 
 ---
@@ -189,18 +189,13 @@ Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfer
 > *Imagen: dos pasos con flechas: "1. 911 o urgencias" → "2. Avisar a Lunes".*
 
 **T3 · Qué es grave (lo básico)**
-> Ve a urgencias o llama al 911 si tienes:
+> 911 o urgencias si tienes:
+> dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo;
 > dolor de panza muy fuerte que no se quita, aunque se vaya a la espalda;
-> hinchazón de cara o garganta, o te cuesta respirar;
-> confusión, desmayo o pérdida de la vista de repente.
+> hinchazón de cara o garganta;
+> confusión, desmayo o pérdida repentina de la vista.
 >
-> *Imagen: tres íconos claros (panza, garganta, ojo) con un "911" grande.*
-
-**T3b · Pecho y aire**
-> También es urgencia: dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo.
-> **911 o urgencias ahora.** No esperes a que se quite solo.
->
-> *Imagen: ícono de pecho con un "911" grande.*
+> *Imagen: cuatro íconos claros (pecho, panza, garganta, ojo) con un "911" grande.*
 
 **T4 · Qué es para tu médico hoy**
 > Habla hoy con tu médico si vomitas o tienes diarrea y no retienes líquidos, u orinas poco u oscuro.
@@ -218,7 +213,7 @@ Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfer
 
 **T6 · Fuera de horario**
 > Si escribes fuera de horario, te llega un mensaje automático con estos números.
-> [Si hay guardia (D3 de `06`): Una persona de guardia recibe los avisos de riesgo.]
+> [Solo si hay guardia: Una persona de guardia recibe los avisos de riesgo.]
 > [Si no hay guardia: Fuera de horario nadie de Lunes lee los mensajes.]
 >
 > *Imagen: una luna y un celular con el mensaje automático.*
@@ -250,7 +245,7 @@ Lunes da acompañamiento conductual y psicoeducación: te enseña sobre tu enfer
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo**
-Los medicamentos de este tipo son seguros para la mayoría, pero tienen señales raras que necesitan atención médica rápida, como la inflamación del páncreas, que se nota con un dolor de panza muy fuerte que no se quita [ME43 · ensayo] [ME59 · opinión], o una reacción alérgica grave [RG11 · regulatorio]. Vomitar mucho sin retener líquidos puede deshidratarte y afectar tus riñones [NU01 · opinión (consenso)] [RG11 · regulatorio]. Por eso Lunes no espera a que tu coach conteste: te pide que vayas a urgencias primero (`06` §1.1 y §3).
+Los medicamentos de este tipo son seguros para la mayoría, pero tienen señales raras que necesitan atención médica rápida, como la inflamación del páncreas, que se nota con un dolor de panza muy fuerte que no se quita [ME43 · ensayo] [ME59 · opinión], o una reacción alérgica grave [RG11 · regulatorio]. Vomitar mucho sin retener líquidos puede deshidratarte y afectar tus riñones [NU01 · opinión (consenso)] [RG11 · regulatorio]. Por eso Lunes no espera a que tu coach conteste: te pide que vayas a urgencias primero.
 
 **Variantes por entrada:** ninguna. `VAR-PI`: igual, porque la regla vale desde que empiece.
 
@@ -260,7 +255,7 @@ Los medicamentos de este tipo son seguros para la mayoría, pero tienen señales
 |---|---|---|---|
 | Elige a) o c) en P1 | Quiz | Objetivo crítico | Repasa T2–T3 en la llamada y repite el caso |
 | Teach-back de `06` §2.2 o de la llamada sin "urgencias / 911" (o "mi médico, y si no lo localizo, urgencias") | Formulario o llamada | `06` §2.2 | Explica otra vez y vuelve a preguntar; no avanza hasta que lo diga con sus palabras |
-| Escribe que **hoy** tiene alguno de los síntomas de T3, T3b, T4 o T5 | Cualquier campo libre | `06` §3 (foco rojo) o §7 (crisis), nivel 3 | Mensaje modelo de `06` §3 o §7 de inmediato; avisa y registra |
+| Escribe que **hoy** tiene alguno de los síntomas de T3, T4 o T5 | Cualquier campo libre | `06` §3 (foco rojo) o §7 (crisis), nivel 3 | Mensaje modelo de `06` §3 o §7 de inmediato; avisa y registra |
 
 **Notas para el revisor**
 - "Lunes no es urgencias" y dónde se dice: `06` §1.1; `limites.md` §3.
@@ -366,7 +361,7 @@ Respuestas:
 > *Imagen: flecha a "Seguir".*
 
 **Nivel 3 · A fondo**
-Lunes limita cuánto puedes adelantar y no castiga las faltas. Las dos reglas buscan que el programa quepa en tu vida (mapa §4.4). Registrar poco y que alguien lo vea se asocia con mejores resultados [CO47 · asociación]. La idea de que al fallar un día "ya se echó a perder todo" es un pensamiento que se puede aprender a cambiar [CO16 · ensayo].
+Lunes limita cuánto puedes adelantar y no castiga las faltas. Las dos reglas buscan que el programa quepa en tu vida. Registrar poco y que alguien lo vea se asocia con mejores resultados [CO47 · asociación]. La idea de que al fallar un día "ya se echó a perder todo" es un pensamiento que se puede aprender a cambiar [CO16 · ensayo].
 
 **Variantes por entrada:** ninguna.
 
@@ -527,7 +522,7 @@ Planear una conducta con una señal de tu rutina diaria ayudó a que se volviera
 > *Imagen: una luna, una cara tranquila y un corazón, en línea.*
 
 **T5 · Tu fuerza**
-> Te pediremos una prueba sencilla de fuerza, como pararte y sentarte de una silla. [Prueba por definir en `08`; solo si el tamizaje de movimiento lo permite.]
+> Te pediremos una prueba sencilla de fuerza, como pararte y sentarte de una silla. [Prueba por definir; solo si el tamizaje de movimiento lo permite.]
 > Si algo te duele o te marea, te detienes.
 >
 > *Imagen: una silla de comedor contra la pared.*
@@ -572,7 +567,7 @@ Respuestas:
 **Cuándo pedir ayuda:** versión corta de AYUDA-E al final (toca ánimo e imagen corporal).
 
 **Nivel 3 · A fondo**
-Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que la báscula no muestra y a pensar en tu peso de equilibrio: el que tu cuerpo sostiene con hábitos que sí puedes vivir. Los instrumentos exactos de sueño, ánimo, calidad de vida y fuerza los define el equipo de evaluación (`08`). Contar pasos ayuda a fijar metas que suben poco a poco desde donde estás [EJ25 · asociación] [CO54 · ensayo].
+Medir tu progreso con varios datos, y no solo con kilos, ayuda a ver cambios que la báscula no muestra y a pensar en tu peso de equilibrio: el que tu cuerpo sostiene con hábitos que sí puedes vivir. Las preguntas exactas de sueño, ánimo, calidad de vida y fuerza las define el equipo de evaluación. Contar pasos ayuda a fijar metas que suben poco a poco desde donde estás [EJ25 · asociación] [CO54 · ensayo].
 
 **Variantes por entrada**
 - `VAR-PI` · T6: "Cuéntanos qué te dijo tu médico sobre cuándo empezar. Lunes no te va a sugerir empezar antes."

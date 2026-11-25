@@ -12,7 +12,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Mensajes automáticos:** todo mensaje del sistema empieza con "Mensaje automático de Lunes:". En los guiones se omite por espacio, pero siempre se envía (`README.md`).
 >
-> **Reglas sistémicas del orquestador (2026-11-24) que aplican a todo este archivo:** las lecciones y los mensajes automáticos hablan como "Lunes" o "nosotros" (el "yo" es solo del coach); con vista previa discreta la etiqueta es "Mensaje automático:" y se usa la variante discreta del Nivel 1; el botón que ve la persona para el Nivel 3 se llama **"Para saber más"** ("Una línea" y "A fondo" son nombres internos); la constancia se muestra como **{nombre de constancia}**; el plan de recaída es **"Mi plan de regreso"** (palabra clave **REGRESO**); toda promesa de contacto de nivel 1 o 2 usa la frase fija: "Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."
+> **Reglas sistémicas del orquestador (2026-11-24) que aplican a todo este archivo:** las lecciones y los mensajes automáticos hablan como "Lunes" o "nosotros" (el "yo" es solo del coach); con vista previa discreta la etiqueta es "Mensaje automático:" y se usa la variante discreta del Nivel 1; el botón que ve la persona para el Nivel 3 se llama **"Para saber más"** ("Una línea" y "A fondo" son nombres internos); la constancia se muestra como **{nombre de constancia}**; el plan de recaída es **"Mi plan de regreso"** (palabra clave **REGRESO**); toda promesa de contacto de nivel 1 o 2 usa la frase fija: "Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."
 >
 > **Cohorte cero:** S03-R y L1 lun 4-ene · L2 mar 5 · L3 mié 6 (Día de Reyes) · L4 jue 7 · L5 vie 8 · fin de semana 9–10-ene. **Cohorte de pago** (S00 = 25-ene): S03 = 15-feb.
 
@@ -82,7 +82,7 @@ Si la semana no contó, la última línea no aparece. No se marca ningún hueco.
 Respuestas:
 - **3 o más:** "Muy bien. Esta semana cuidamos que en cada una haya proteína."
 - **2 o 1:** "Gracias por contarlo. Con poca hambre pasa mucho. Esta semana vemos cómo comer suficiente sin forzarte."
-- **Casi nada:** "Gracias por decirlo. Comer muy poco merece cuidado. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]. ¿Has sentido mareo o debilidad?" (Sí → `06` §4 "poco apetito", médico; con confusión o alteración de la vista o al caminar → `06` §3, urgencias. No → nutrióloga, `06` §4.)
+- **Casi nada:** "Gracias por decirlo. Comer muy poco merece cuidado. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]. ¿Has sentido mareo o debilidad?" (Sí → `06` §4 "poco apetito", médico; con confusión o alteración de la vista o al caminar → `06` §3, urgencias. No → nutrióloga, `06` §4.)
 
 La respuesta de proteína es el **punto de partida** de la escalera de proteína si no hay otro dato (R-PRO-1 de `04` §4.4; si no, se usa la pregunta I1 del tamizaje).
 
@@ -123,7 +123,7 @@ La prueba se diseñó en `semana-02.md` (sección final) y el coach la empezó a
 
 **Retro en pantalla (igual para todos los casos):**
 - Si la respuesta cumple: "Así es. Eso ya quedó."
-- Si no cumple: "Gracias por contestar. Lo repasamos juntos. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nunca "incorrecto". Tarea al coach.)
+- Si no cumple: "Gracias por contestar. Lo repasamos juntos. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nunca "incorrecto". Tarea al coach.)
 
 **Qué hace el coach (D7 del mapa; nota de coach de `semana-02.md`):**
 1. **Si (a), (b) o (d) no quedó:** G-09 de `05` §4.3 **esta misma semana** (agradecer → lo que sí está bien → pedir permiso → corregir en una idea → teach-back → afirmar). Si la persona no contestó en la semana festiva, el coach la cierra en una **llamada corta** (5–10 min) antes del jueves 7-ene.
@@ -321,9 +321,9 @@ Preguntas fijas de esta semana (`05` §2.2): "¿Cuántas veces comiste ayer? ¿H
 Respuestas:
 - **3 o más:** "Muy bien. Esta semana cuidamos que cada una lleve proteína."
 - **2 o 1:** "Gracias por contarlo. Te proponemos una alarma para la comida que más se te pasa."
-- **Casi nada:** "Gracias por decírnoslo. Esto merece cuidado y no lo tienes que resolver {sola|solo}. Lo vemos con la nutrióloga. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1–2; `06` §4.)
-- **Miedo a subir:** pantalla aparte: "Gracias por confiarlo. Mucha gente lo siente y tiene ayuda. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (Nivel 2; `06` §6.1 Restricción por miedo.)
-- **Mareo o debilidad:** "Gracias por avisar. Si el mareo es fuerte, habla hoy con tu médico. Si te desmayas, estás {confundida|confundido}, se te altera la vista o tienes dolor u opresión en el pecho: urgencias o 911. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §3–§4.)
+- **Casi nada:** "Gracias por decírnoslo. Esto merece cuidado y no lo tienes que resolver {sola|solo}. Lo vemos con la nutrióloga. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1–2; `06` §4.)
+- **Miedo a subir:** pantalla aparte: "Gracias por confiarlo. Mucha gente lo siente y tiene ayuda. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (Nivel 2; `06` §6.1 Restricción por miedo.)
+- **Mareo o debilidad:** "Gracias por avisar. Si el mareo es fuerte, habla hoy con tu médico. Si te desmayas, estás {confundida|confundido}, se te altera la vista o tienes dolor u opresión en el pecho: urgencias o 911. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §3–§4.)
 
 **Quiz que no castiga**
 
@@ -464,7 +464,7 @@ Con estos medicamentos las personas comen bastante menos: en revisiones de estud
 >
 > *Imagen: ninguna; tres listas para tocar.*
 
-Respuesta: "Listo. Mañana en la noche tu registro te pregunta en cuáles hubo." Si escribe algo que no es Proteína (p. ej. "pan dulce"): "Va en tu día, sin problema. ¿Le sumamos algo con proteína, como un vaso de leche o un huevo?" Si escribe "no puedo comer carne" o "soy vegetariana/o": "Sin problema: huevo, lácteos, frijoles con queso, lentejas y soya también sirven. Lo afinamos con tu nutrióloga."
+Respuesta: "Listo. Mañana en la noche tu registro te pregunta en cuáles hubo." Si escribe algo que no es Proteína (p. ej. "pan dulce"): "Va en tu día, sin problema. ¿Le sumamos algo con proteína, como un vaso de leche o un huevo?" Si escribe "no puedo comer carne" o "soy vegetariana" o "soy vegetariano": "Sin problema: huevo, lácteos, frijoles con queso, lentejas y soya también sirven. Lo afinamos con tu nutrióloga."
 
 **Quiz que no castiga**
 
@@ -590,7 +590,7 @@ Los consensos de nutrición para personas con GLP-1 ponen la proteína como prio
 >
 > *Imagen: ninguna; botones y caja de texto.*
 
-Respuesta: "Listo. Guárdala para la comida del domingo." Si escribe que en casa la presionan mucho o la regañan por lo que come: "Gracias por contarlo. Lo pensamos juntos. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (G-28 de `05` §4.10; si hay maltrato o control de lo que come → `06` §6.1 Violencia, nivel 2.)
+Respuesta: "Listo. Guárdala para la comida del domingo." Si escribe que en casa la presionan mucho o la regañan por lo que come: "Gracias por contarlo. Lo pensamos juntos. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (G-28 de `05` §4.10; si hay maltrato o control de lo que come → `06` §6.1 Violencia, nivel 2.)
 
 **Quiz que no castiga**
 

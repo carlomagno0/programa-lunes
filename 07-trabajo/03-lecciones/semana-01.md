@@ -795,7 +795,7 @@ Se inserta después de T3 como **T3-B1** y **T3-B2**. Si Carlo elige D4-A, no ap
 Fuente de la variante: STEP 1, alrededor de 15 % a 68 semanas [ME13 · ensayo]; SURMOUNT-1, alrededor de 15 % a 21 % a 72 semanas según el grupo [ME15 · ensayo]; personas que lo usaron en consulta y después lo dejaron, alrededor de 8 % hasta dejarlo, en una cohorte de 7,938 personas [CO11 · asociación] (no es el promedio de quien lo sigue usando; regla 8 del README) (cifras de `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md`). **No** se dice la cifra por medicamento ni por dosis, para no comparar productos ni hablar de dosis (`limites.md` §1). Nunca en kilos ni con fecha personal.
 
 **Nivel 3 · A fondo**
-Un modelo matemático ajustado a datos de ensayos explica por qué toda intervención para bajar de peso llega a una meseta: conforme bajas, el apetito empuja de regreso y el gasto baja; el medicamento frena parte de ese empuje, por eso se baja durante más tiempo antes de estabilizarse [ME65 · opinión] [ME66 · ensayo]. En un programa digital, ajustar expectativas poco realistas se asoció con mejores resultados, aunque el estudio no tuvo grupo control [N24 · asociación]. En la práctica, los resultados suelen ser menores que en los ensayos [CO11 · asociación]. Pesarse con regularidad ayuda dentro de un programa [CO48 · ensayo] y en general no se asoció con más malestar [CO49 · asociación].
+Un modelo matemático ajustado a datos de ensayos explica por qué toda intervención para bajar de peso llega a una meseta: conforme bajas, el apetito empuja de regreso y el gasto baja; el medicamento frena parte de ese empuje, por eso se baja durante más tiempo antes de estabilizarse [ME65 · opinión] [ME66 · ensayo]. En un programa digital, ajustar expectativas poco realistas se asoció con mejores resultados, aunque el estudio no tuvo grupo control [N24 · asociación]. En la práctica, los resultados suelen ser menores que en los ensayos [NU01 · opinión (consenso)]. Pesarse con regularidad ayuda dentro de un programa [CO48 · ensayo] y en general no se asoció con más malestar [CO49 · asociación].
 
 **Variantes por entrada**
 - `VAR-PI` · T2: "Cuando empieces tu tratamiento, el peso suele bajar más al principio…".
@@ -818,7 +818,7 @@ Un modelo matemático ajustado a datos de ensayos explica por qué toda interven
 **Notas para el revisor**
 - Forma de la curva y meseta: [ME65 · opinión] (modelo), [ME66 · ensayo]; nombre de la meseta "nuevo equilibrio": opción de D8 del mapa (aquí solo se usa "nuevo equilibrio" como descripción).
 - Expectativas realistas: [N24 · asociación].
-- "Un promedio no es una promesa": `limites.md` §4; vida real menor: [CO11 · asociación].
+- "Un promedio no es una promesa": `limites.md` §4; en la práctica los resultados son menores que en ensayos: [NU01 · opinión (consenso)] (síntesis de PubMed §1.1). CO11 solo se usa en la variante D4-B y con el matiz de la regla 8 (personas que lo usaron en consulta y después lo dejaron).
 - Variación de un día a otro por agua, sal, digestión o menstruación: conocimiento general, s/d en el repo; lo valida el médico.
 - Avance más allá de la báscula: técnica H6 [H6 · opinión]; PRO-6 del mapa.
 - Pesaje: [CO48 · ensayo] [CO49 · asociación]; procedimiento: s/d (lo fija `08`).

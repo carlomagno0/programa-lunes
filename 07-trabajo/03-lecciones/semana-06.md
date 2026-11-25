@@ -16,7 +16,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 - La voz de las lecciones y de los mensajes automáticos es "Lunes" o "nosotros"; el "yo" es solo del coach.
 - El botón del Nivel 3 se llama **"Para saber más"** ("A fondo" es nombre interno).
 - La constancia se muestra con la variable **{nombre de constancia}** (propuesta MH1; internamente, "semanas con tu acción").
-- Promesa de contacto en niveles 1 y 2, siempre con la frase fija: **"Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."**
+- Promesa de contacto en niveles 1 y 2, siempre con la frase fija: **"Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."**
 - Cada Nivel 1 trae su **variante discreta** (vista previa con la etiqueta "Mensaje automático:", sin "Lunes", "peso", "medicamento" ni "obesidad").
 
 ## Índice
@@ -81,8 +81,8 @@ Si la semana no contó, la última línea no aparece. No se dice "no contó" ni 
 Respuestas:
 - **Bien / flojera:** "Gracias. Ya sabes hacerlo. Desde aquí es opcional: lo usas cuando te sirva."
 - **Mucho trabajo:** "Se entiende. No hace falta repetirlo pronto. Lo que aprendiste ya es tuyo."
-- **Angustia o culpa:** "Gracias por decirlo. El registro detallado se pausa: no es para que te sientas así. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Mapa §10; `05` §6.1 "Registrar le da angustia": nutrióloga y psicóloga.)
-- **Como muy poco:** "Gracias por notarlo. Comer muy poco te puede quitar músculo y energía. Lo vemos con la nutrióloga. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §4 "poco apetito"; si es por miedo a subir, `06` §6.1 Restricción por miedo, nivel 2.)
+- **Angustia o culpa:** "Gracias por decirlo. El registro detallado se pausa: no es para que te sientas así. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Mapa §10; `05` §6.1 "Registrar le da angustia": nutrióloga y psicóloga.)
+- **Como muy poco:** "Gracias por notarlo. Comer muy poco te puede quitar músculo y energía. Lo vemos con la nutrióloga. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §4 "poco apetito"; si es por miedo a subir, `06` §6.1 Restricción por miedo, nivel 2.)
 
 **R1.4 · Tu ánimo (cada semana; RS-3)**
 > Del 0 al 10, ¿cómo estuvo tu ánimo esta semana? 0 es muy mal, 10 es muy bien.
@@ -93,7 +93,7 @@ Respuestas:
 > - Sí (sensible → ruta)
 > - Prefiero platicarlo (sensible → ruta)
 
-Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contárnoslo. No estás {sola|solo} con esto. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2; `06` §6.1.)
+Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contárnoslo. No estás {sola|solo} con esto. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2; `06` §6.1.)
 
 **R1.6 · Registro semanal:** peso (RS-1), sueño (RS-4), fuerza de la semana (RS-5) y medicamento (RS-6), con el texto y las rutas de `04` §2.6. Nunca se pregunta la dosis.
 
@@ -316,7 +316,7 @@ Respuestas:
 - **Hambre del cuerpo seguido:** "Gracias. Si te molesta mucho, es algo para platicar con tu médico; te ayudamos a describirlo para tu consulta."
 - **Antojos en ciertos momentos:** "Muy común. Esta semana tu mapa nos va a ayudar a verlos."
 - **No sé distinguirlas:** "Para eso es esta semana. Con el mapa y el termómetro se va aclarando."
-- **Como sin poder parar:** "Gracias por decirlo. Eso merece la atención de una persona, no solo lecciones. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
+- **Como sin poder parar:** "Gracias por decirlo. Eso merece la atención de una persona, no solo lecciones. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
 - **Miedo a tener hambre o comer:** misma respuesta que la anterior. (`06` §6.1 Restricción por miedo, nivel 2.)
 
 **Quiz que no castiga**
@@ -455,7 +455,7 @@ Con los medicamentos de tipo GLP-1, el hambre y las ganas de comer bajan: en ens
 Respuestas:
 - **Cualquier lugar:** "Gracias. ¿Y qué estabas haciendo o sintiendo?" (lista de M-MAP-05 de `04` §7.2) → "Listo, ya es tu primer punto en el mapa."
 - **No me acuerdo:** "Está bien. Para eso son las preguntas de esta semana: te ayudan a notarlo en el momento."
-- **Comí sin poder parar:** "Gracias por decirlo. Eso merece la atención de una persona. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
+- **Comí sin poder parar:** "Gracias por decirlo. Eso merece la atención de una persona. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
 
 **Quiz que no castiga**
 
@@ -586,8 +586,8 @@ Respuestas:
 - **Sin darme cuenta:** "Muy común. Nombrarlo es justo lo que ayuda a darte cuenta."
 - **Lo disfruto:** "Qué bien. Comer con gusto también es decidir."
 - **Espero y se me pasa / hago otra cosa:** "Ya lo estás haciendo. Nota qué te ayudó."
-- **No puedo parar una vez que empiezo:** "Gracias por contarlo. Eso merece la atención de una persona. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
-- **Me siento muy mal conmigo:** "Gracias por la honestidad. Mucha gente se habla duro después de comer. El viernes vemos cómo tratarte distinto. Si te pesa mucho, tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1; 2 si se repite o hay desesperanza.)
+- **No puedo parar una vez que empiezo:** "Gracias por contarlo. Eso merece la atención de una persona. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
+- **Me siento muy mal conmigo:** "Gracias por la honestidad. Mucha gente se habla duro después de comer. El viernes vemos cómo tratarte distinto. Si te pesa mucho, tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1; 2 si se repite o hay desesperanza.)
 
 **Quiz que no castiga**
 
@@ -711,7 +711,7 @@ Las terapias basadas en aceptación enseñan a notar un deseo o una emoción sin
 
 Respuestas:
 - **Cualquier lista:** "Qué buena lista. La guardamos debajo de tus tres preguntas."
-- **Si escribe "no tengo nada que me haga sentir mejor" o "nada me ayuda":** "Gracias por decirlo con honestidad. Nos importa cómo estás. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Ánimo bajo / Desesperanza, nivel 2; el coach usa §6.3.)
+- **Si escribe "no tengo nada que me haga sentir mejor" o "nada me ayuda":** "Gracias por decirlo con honestidad. Nos importa cómo estás. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Ánimo bajo / Desesperanza, nivel 2; el coach usa §6.3.)
 - **Si la lista incluye cosas que dañan** (dejar de comer, tomar alcohol para calmarse, hacerse daño): no se guarda sin más; respuesta de nivel 2 (nivel 3 si menciona hacerse daño: protocolo de crisis, `06` §7).
 
 **Quiz que no castiga**
@@ -839,7 +839,7 @@ Las terapias basadas en aceptación y compromiso trabajan con lo que a la person
 Respuestas (cada opción sensible va a su propia pantalla, nunca a la de las demás; `06` §6.4):
 - **A veces y está bien:** "Gracias. Tiene sentido. Tus tres preguntas te ayudan cuando quieras decidir distinto."
 - **Seguido y me molesta:** "Gracias por decirlo. Tu coach lo puede platicar contigo y, si quieres, te conecta con la psicóloga. ¿Quieres que te escriba?" (Nivel 1; se crea tarea al coach aunque diga que no, `06` §6.2.)
-- **No puedo parar / a escondidas / necesito hablar con alguien:** "Gracias por la confianza. Lo que describes merece el apoyo de una especialista, no solo lecciones. Tu coach te escribe [hoy / en cuanto abra su horario, el ___] para conectarte con [psicóloga aliada — por confirmar]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (Nivel 2.)
+- **No puedo parar / a escondidas / necesito hablar con alguien:** "Gracias por la confianza. Lo que describes merece el apoyo de una especialista, no solo lecciones. Tu coach te escribe {hoy|en cuanto abra su horario, el ___} para conectarte con [psicóloga aliada — por confirmar]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (Nivel 2.)
 - **Compenso:** misma respuesta que la anterior, y además: "Si te sientes {mareada|mareado}, te desmayas o estás {confundida|confundido}, ve a urgencias o llama al 911 ahora." (Nivel 2; 3 si hay síntomas físicos graves; psicóloga y médico.)
 - **Prefiero no contestar:** "Está bien. Si un día quieres platicarlo, aquí estamos."
 

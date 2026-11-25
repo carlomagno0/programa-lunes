@@ -15,7 +15,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Cohorte cero:** S07-R y L1 lun 1-feb-2027 (día de descanso por el Día de la Constitución) · L2 mar 2-feb (Día de la Candelaria) · L3 mié 3 · L4 jue 4 · L5 vie 5 · fin de semana 6–7-feb. **Cohorte de pago:** S07-R lun 15-mar-2027 (día de descanso por el natalicio de Benito Juárez) · L5 vie 19-mar · fin de semana 20–21-mar.
 
-**Convenciones de esta semana (reglas sistémicas del orquestador):** voz de "Lunes" o "nosotros" (el "yo" es del coach); botón del Nivel 3 = **"Para saber más"**; constancia = **{nombre de constancia}**; promesa de contacto en niveles 1 y 2 con la frase fija **"Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."**; cada Nivel 1 con su variante discreta; toda lista de focos rojos incluye **dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo → 911 o urgencias**.
+**Convenciones de esta semana (reglas sistémicas del orquestador):** voz de "Lunes" o "nosotros" (el "yo" es del coach); botón del Nivel 3 = **"Para saber más"**; constancia = **{nombre de constancia}**; promesa de contacto en niveles 1 y 2 con la frase fija **"Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]."**; cada Nivel 1 con su variante discreta; toda lista de focos rojos incluye **dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo → 911 o urgencias**.
 
 ## Índice
 
@@ -85,7 +85,7 @@ Si hay mapa anterior (S00): "En {mes} tuviste {n} momentos de antojo en {días};
 > - Sí (sensible → ruta)
 > - Prefiero platicarlo (sensible → ruta)
 
-Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contárnoslo. No estás {sola|solo} con esto. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
+Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contárnoslo. No estás {sola|solo} con esto. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E versión corta. (Nivel 2.)
 
 **R1.6 · Registro semanal:** peso (RS-1), sueño (RS-4), fuerza (RS-5) y medicamento (RS-6), con el texto y las rutas de `04` §2.6. Nunca se pregunta la dosis.
 
@@ -427,7 +427,7 @@ Hacer planes concretos de "cuándo, dónde y qué" ayuda a comer de forma más s
 Respuestas:
 - **Las primeras cuatro:** "Va muy bien. Lo que falte, agrégalo ahorita."
 - **Me falta casi todo:** "No pasa nada. Empieza por la Proteína: con dos cosas basta esta semana."
-- **No me alcanza:** "Gracias por contárnoslo. Le pedimos a la nutrióloga una versión que se ajuste a lo que sí tienes. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`05` §6.1.)
+- **No me alcanza:** "Gracias por contárnoslo. Le pedimos a la nutrióloga una versión que se ajuste a lo que sí tienes. Tu coach te escribe {hoy|en cuanto abra su horario, el ___}. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`05` §6.1.)
 
 **Quiz que no castiga**
 
