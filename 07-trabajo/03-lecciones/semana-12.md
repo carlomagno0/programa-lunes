@@ -239,7 +239,7 @@ Plantillas G-04 a G-08 de `05` §4.2–4.3. Esta semana el check-in es corto por
 > *Imagen: una curva que baja, se aplana y empieza a subir suave; sin números.*
 
 **T4 · No es tu culpa**
-> Si al dejarlo el peso regresa, no es que fallaste ni que "no te esforzaste".
+> Si al dejarlo el peso regresa, no es que hiciste algo mal ni que "no te esforzaste".
 > Es lo que pasa con una enfermedad crónica cuando se quita su tratamiento, como pasa con la presión alta.
 > No es tu culpa, y hay cosas que sí dependen de ti.
 >
