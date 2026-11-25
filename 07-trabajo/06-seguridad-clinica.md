@@ -39,7 +39,7 @@ Dónde se dice (propuesta): bienvenida, aviso de privacidad, descripción del pe
 
 > **Mensaje modelo (bienvenida):** "Lunes te acompaña con tu tratamiento, pero no es un servicio de urgencias. Si tienes una emergencia médica o piensas en hacerte daño, llama al 911 o ve a urgencias. Tu coach te responde en horario [por confirmar]."
 
-> **Si Carlo decide no tener guardia para nivel 3 (D3):** se agrega a la bienvenida y al consentimiento (M3), dicho de forma explícita: "Fuera de nuestro horario [por confirmar] **nadie de Lunes lee los mensajes**, ni siquiera si escribes que estás en peligro. En ese caso llama al 911 o a [línea de crisis — por confirmar]." Es un riesgo que Carlo acepta por escrito (ver D3).
+> **Si Carlo decide no tener guardia para nivel 3 (D3):** se agrega a la bienvenida y al consentimiento (CON-3), dicho de forma explícita: "Fuera de nuestro horario [por confirmar] **nadie de Lunes lee los mensajes**, ni siquiera si escribes que estás en peligro. En ese caso llama al 911 o a [línea de crisis — por confirmar]." Es un riesgo que Carlo acepta por escrito (ver D3).
 
 ### 1.2 Primero una persona; la automatización solo ayuda
 
@@ -86,7 +86,7 @@ Ningún nombre de persona se asigna aquí a un rol clínico. Una persona puede c
 
 ### 2.1 Cómo se aplica (propuesta)
 
-1. **Formulario web seguro**, no el chat de WhatsApp (ver §10). Unos 10–12 minutos. Cada pregunta trae su "por qué te preguntamos". **Orden:** primero el bloque M (consentimiento, canal, contacto de emergencia y ciudad o municipio), después A a L.
+1. **Formulario web seguro**, no el chat de WhatsApp (ver §10). Unos 10–12 minutos. Cada pregunta trae su "por qué te preguntamos". **Orden:** primero el bloque CON (consentimiento, canal, contacto de emergencia y ciudad o municipio), después A a L.
 2. **Revisión humana antes de aceptar:** el médico responsable revisa los bloques clínicos; la psicóloga, los bloques F (conducta alimentaria) y G (ánimo). Ningún resultado amarillo o rojo se decide solo por el formulario.
 3. **Respuesta inmediata cuando hace falta:** si alguien marca ideas de hacerse daño o un síntoma de alarma *actual*, el formulario muestra en ese momento el mensaje de crisis o de urgencias (§3 y §7) y crea una alerta urgente. No espera a la revisión.
 4. **Salidas del tamizaje:** (a) ruta de entrada (Verde/Amarillo/Rojo), (b) ruta de movimiento (§2.3, bloque E), (c) banderas para el coach (p. ej. "muchas horas sin comer", "duerme poco").
@@ -107,16 +107,18 @@ Respuesta esperada (cualquier forma de decirlo): ir a urgencias o llamar al 911,
 
 > Lenguaje de paciente. Las respuestas son de opción cuando se puede. Mensajes "por qué te preguntamos" pendientes de revisión.
 
-#### Bloque M (va primero en el formulario, antes del bloque A). Consentimiento, canal y contacto de emergencia
+#### Bloque CON (va primero en el formulario, antes del bloque A). Consentimiento, canal, contacto de emergencia y ciudad
+
+*Antes se llamaba "bloque M" (M1–M4). Se renombró a CON-1…CON-4 para no confundirlo con las rutas de movimiento M1/M2/M3 (bloque E) ni con el bloque C (embarazo).*
 
 Se contesta antes de cualquier pregunta de salud: sin consentimiento no se recaba ningún dato sensible, y el contacto de emergencia y la ciudad tienen que existir antes de que una respuesta de riesgo (p. ej. G2) dispare el protocolo de crisis.
 
 | # | Pregunta | Por qué te preguntamos | Qué ruta activa | Fuente |
 |---|---|---|---|---|
-| M1 | ¿El celular donde recibirás los mensajes es solo tuyo? ¿Prefieres que los mensajes no digan "Lunes" en la vista previa? | "Tus datos de salud son tuyos. Queremos que nadie más los vea sin tu permiso." | Informa privacidad (§10). | `limites.md` §5 |
-| M2 | ¿A quién podemos avisar solo en caso de emergencia? (nombre y teléfono; opcional pero recomendado) | "Lo que nos cuentas es confidencial, con una excepción: **si creemos que tu vida está en riesgo** y no logramos que recibas ayuda, podemos avisar a esta persona [y, si el abogado lo valida, llamar al 911 por ti]. Tú decides si nos das este contacto." | No cambia ruta. Consentimiento expreso de uso que explica la excepción a la confidencialidad (§10; D12). | Propuesta; s/d en el repo |
-| M3 | Consentimiento expreso para tratar datos de salud y para acompañamiento a distancia (incluye: Lunes no es urgencias, horario de cobertura y, si no hay guardia, que fuera de horario nadie lee los mensajes, §1.1) | — | Sin consentimiento no se entra. | LFPDPPP (datos sensibles) y LGS art. 71 Septies (`limites.md` §5) |
-| M4 | ¿En qué ciudad o municipio vives? | "Si un día necesitas ayuda urgente, nos sirve para orientarte a servicios cerca de ti." | No cambia ruta. Solo ciudad o municipio, no domicilio (§10). | Propuesta; s/d en el repo |
+| CON-1 | ¿El celular donde recibirás los mensajes es solo tuyo? ¿Prefieres que los mensajes no digan "Lunes" en la vista previa? | "Tus datos de salud son tuyos. Queremos que nadie más los vea sin tu permiso." | Informa privacidad (§10). | `limites.md` §5 |
+| CON-2 | ¿A quién podemos avisar solo en caso de emergencia? (nombre y teléfono; opcional pero recomendado) | "Lo que nos cuentas es confidencial, con una excepción: **si creemos que tu vida está en riesgo** y no logramos que recibas ayuda, podemos avisar a esta persona [y, si el abogado lo valida, llamar al 911 por ti]. Tú decides si nos das este contacto." | No cambia ruta. Consentimiento expreso de uso que explica la excepción a la confidencialidad (§10; D12). | Propuesta; s/d en el repo |
+| CON-3 | Consentimiento expreso para tratar datos de salud y para acompañamiento a distancia (incluye: Lunes no es urgencias, horario de cobertura y, si no hay guardia, que fuera de horario nadie lee los mensajes, §1.1) | — | Sin consentimiento no se entra. | LFPDPPP (datos sensibles) y LGS art. 71 Septies (`limites.md` §5) |
+| CON-4 | ¿En qué ciudad o municipio vives? | "Si un día necesitas ayuda urgente, nos sirve para orientarte a servicios cerca de ti." | No cambia ruta. Solo ciudad o municipio, no domicilio (§10). | Propuesta; s/d en el repo |
 
 #### Bloque A. Datos básicos y estado del medicamento
 
@@ -320,7 +322,7 @@ Adaptado del informe Noom §5. Lo confirma el médico responsable; el IMC no sus
 
 > **Pendiente de revisión profesional.** Lo médico: médico responsable. **Lo de comida e hidratación: para revisión de nutrióloga con cédula.** No hay indicaciones de dosis: si un síntoma molesta, la persona lo platica con su médico, que decide si ajusta el tratamiento.
 
-**Cómo se usa:** es la base de la lección de síntomas y de las respuestas del coach. La persona puede registrar "síntoma + qué comí + qué tan fuerte, del 0 al 10" (función "reporte de síntomas con las comidas" de las notas de Carlo); el coach revisa la semana y ayuda a preparar la pregunta para la consulta (técnica H12 de Macklin).
+**Cómo se usa:** es la base de la lección de síntomas y de las respuestas del coach. La persona puede registrar "síntoma + qué comí + qué tan fuerte, del 0 al 10" (es la **escala única de intensidad** del programa; en WhatsApp se contesta con tres botones de un toque: **1–3 leve · 4–6 media · 7–10 fuerte**, `04` §2.4) (función "reporte de síntomas con las comidas" de las notas de Carlo); el coach revisa la semana y ayuda a preparar la pregunta para la consulta (técnica H12 de Macklin).
 
 **Dato general:** náusea, vómito, diarrea y estreñimiento son los efectos más comunes, casi siempre leves a moderados, sobre todo al inicio y cuando el médico sube el tratamiento [ME13 · ensayo] [ME64 · opinión (consenso)]. Los umbrales exactos de "cuántas horas o días" para pasar a una persona son **s/d** en el repo: los fija el médico responsable.
 
@@ -468,7 +470,7 @@ Ante "no le veo caso", "ya no puedo más" o similares, el coach **pregunta direc
 4. **Si hay riesgo inmediato** (plan, medios a la mano, ya se hizo daño o está en peligro ahora):
    - Le pide llamar al **911** o ir a urgencias **ahora**, de preferencia acompañada/o.
    - Le pide que se aleje de lo que podría usar para hacerse daño, si puede hacerlo con seguridad.
-   - Con el consentimiento dado en la entrada (M2), ofrece avisar a su contacto de emergencia; si no hay respuesta y el riesgo es inminente, sigue lo que defina el abogado y la psicóloga (D12).
+   - Con el consentimiento dado en la entrada (CON-2), ofrece avisar a su contacto de emergencia; si no hay respuesta y el riesgo es inminente, sigue lo que defina el abogado y la psicóloga (D12).
    - Se queda en contacto (mensaje o llamada) mientras llega ayuda, si puede.
    - Avisa **en ese momento** a la psicóloga de guardia o a supervisión [por confirmar].
 5. **Si hay ideas pero no riesgo inmediato:**
@@ -537,7 +539,7 @@ Se guarda en el registro seguro del equipo, **no en WhatsApp**. Por código de p
 
 > "Lo que nos escribes nos importa mucho. ¿Estás a salvo en este momento? Si estás en peligro o piensas hacerte daño, llama **ahora** al **911** o a [línea de crisis — por confirmar por psicología/Carlo, s/d en el repo]. Busca ahora a alguien de confianza que esté contigo. [Si hay guardia: Ya avisamos a nuestra persona de guardia y te va a contactar en cuanto pueda.] [Si no hay guardia: Fuera de horario nadie de Lunes lee los mensajes; te escribimos al abrir, (día y hora).]"
 
-Al mismo tiempo, la alerta llega **al momento** al teléfono de guardia de nivel 3 (D3). Quien está de guardia sigue §7.1. Si Carlo decide no tener guardia, el primer mensaje del coach al abrir es para esa persona, y el riesgo queda aceptado por escrito y avisado en la bienvenida y el consentimiento (§1.1, M3, D3).
+Al mismo tiempo, la alerta llega **al momento** al teléfono de guardia de nivel 3 (D3). Quien está de guardia sigue §7.1. Si Carlo decide no tener guardia, el primer mensaje del coach al abrir es para esa persona, y el riesgo queda aceptado por escrito y avisado en la bienvenida y el consentimiento (§1.1, CON-3, D3).
 
 ### 7.6 Líneas de ayuda
 
@@ -644,7 +646,7 @@ Fuentes de los síntomas del bloque: tabla 4.10 [ME43 · ensayo] [ME41 · ensayo
 
 - **Datos de salud = datos sensibles** (LFPDPPP 2025): consentimiento **expreso y por escrito**, y aviso de privacidad antes del tamizaje (`limites.md` §5).
 - **Consentimiento específico de telesalud** (LGS art. 71 Septies, `limites.md` §5).
-- **Consentimientos separados** (propuesta): (1) tratamiento de datos de salud; (2) acompañamiento a distancia; (3) contactar a su médico tratante (opcional, B4); (4) contacto de emergencia (opcional, M2); (5) uso de datos para evaluar el programa (opcional).
+- **Consentimientos separados** (propuesta): (1) tratamiento de datos de salud; (2) acompañamiento a distancia; (3) contactar a su médico tratante (opcional, B4); (4) contacto de emergencia (opcional, CON-2); (5) uso de datos para evaluar el programa (opcional).
 - **Capturar el mínimo:** solo lo que cambia una ruta o el plan. Ejemplo: se pregunta la etapa del tratamiento, no la dosis (A5).
 - **Registro seguro por código de participante**, con permisos por rol, plazo de conservación y plan de incidentes (informe Noom §6).
 - El coach usa una cuenta de trabajo de Lunes, no su WhatsApp personal; no hace capturas de pantalla ni reenvía conversaciones fuera del equipo.
@@ -662,7 +664,7 @@ Fuentes de los síntomas del bloque: tabla 4.10 [ME43 · ensayo] [ME41 · ensayo
 
 ### 10.3 Cuidados del canal
 
-- Preguntar si el celular es solo suyo y si quiere vista previa discreta (M1).
+- Preguntar si el celular es solo suyo y si quiere vista previa discreta (CON-1).
 - En temas de violencia, preguntar primero: "¿es seguro que te escriba por aquí?".
 - Explicar en el aviso de privacidad que WhatsApp es un servicio de un tercero y qué se guarda fuera de él (detalle para el abogado).
 
@@ -683,7 +685,7 @@ Fuentes de los síntomas del bloque: tabla 4.10 [ME43 · ensayo] [ME41 · ensayo
 | **D9** | **Contacto con el médico tratante** | (a) Solo la persona lleva la información. (b) Lunes manda un resumen con consentimiento. | **(b) opcional** (opt-in): ayuda a coordinarse y no contradecir. |
 | **D10** | **Edad** | (a) Solo 30–55 (ICP). (b) Adultos 18+ con revisión del médico responsable fuera de 30–55. | **(a)** en la cohorte cero, para que la muestra sea homogénea; (b) después. |
 | **D11** | **Bot o asistente automático** | (a) Solo plantillas fijas aprobadas (fuera de horario, foco rojo, recordatorios). (b) Asistente conversacional con revisión humana. | **(a)** en la cohorte cero. Automatizar solo lo probado y con un responsable de calidad (informe Noom §6). |
-| **D12** | **Contacto de emergencia y llamada al 911 por la persona** | (a) El coach solo pide a la persona llamar. (b) Con consentimiento previo, el coach puede avisar al contacto de emergencia. (c) Además, el coach puede llamar al 911 si el riesgo es inminente. | **(b) + (c) como objetivo**, sujeto a validación legal (abogado sanitario y psicóloga) **lista antes del 14-dic**. El consentimiento M2 explica la excepción a la confidencialidad cuando la vida está en riesgo. Si la validación no está a tiempo, la cohorte cero arranca con (b) y sin (c). |
+| **D12** | **Contacto de emergencia y llamada al 911 por la persona** | (a) El coach solo pide a la persona llamar. (b) Con consentimiento previo, el coach puede avisar al contacto de emergencia. (c) Además, el coach puede llamar al 911 si el riesgo es inminente. | **(b) + (c) como objetivo**, sujeto a validación legal (abogado sanitario y psicóloga) **lista antes del 14-dic**. El consentimiento CON-2 explica la excepción a la confidencialidad cuando la vida está en riesgo. Si la validación no está a tiempo, la cohorte cero arranca con (b) y sin (c). |
 | **D13** | **¿El médico responsable de Lunes orienta cuando la persona no localiza a su médico?** (casos "médico el mismo día") | (a) No: siempre "ve a urgencias o a una consulta". (b) Sí, como orientación de a dónde ir, sin tratar. | **(a)** en la cohorte cero, para no confundir roles; revisar con la experiencia. |
 
 ---
