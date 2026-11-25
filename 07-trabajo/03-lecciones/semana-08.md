@@ -1,4 +1,4 @@
-# Semana 8 · La mesa mexicana: fiestas, familia y pensamientos de permiso
+# Semana 8 · La mesa mexicana: fiestas, familia y frases-pretexto
 
 Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (psicóloga con cédula: toda la semana, incluido el tamizaje breve de S08-R; nutrióloga con cédula: S08-L1, S08-L3 y tarjetas de temporada; médico: tarjeta T-S08-B y revisión de movimiento de S08-R) · Fecha: 2026-11-24
 
@@ -6,7 +6,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Fase 2 · Construir · verbos Querer y Volver. Cierre de la fase 2.** Propósito (currículo): que la comida de celebración tenga su lugar sin culpa, que la persona atrape los pensamientos que le dan permiso de salirse de su plan, tenga respuestas para "sírvete más" y sepa volver al día siguiente de un tropiezo [CO41 · ensayo] [CO16 · ensayo].
 >
-> **Objetivos:** E: TRA-1 (volver tras un tropiezo). C: NUT-5 y EJE-4 (prueba de S07, en S08-R). EJE-1, EJE-2 y la práctica de pensamientos de permiso se comprueban al cerrar la semana y se registran en S09-R (prueba al final de este archivo; ver "Ajustes").
+> **Objetivos:** E: TRA-1 (volver tras un tropiezo). C: NUT-5 y EJE-4 (prueba de S07, en S08-R). EJE-1, EJE-2 y la práctica de frases-pretexto (pensamientos de permiso, técnica H4) se comprueban al cerrar la semana y se registran en S09-R (prueba al final de este archivo; ver "Ajustes").
 >
 > **Reglas de esta semana:**
 > - Aquí se da **psicoeducación**, no terapia: la terapia cognitivo-conductual como tratamiento la da psicología con cédula (`limites.md` §2).
@@ -22,7 +22,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 
 - S08-R · Tu lunes (cierre de fase: tamizaje breve y llamada con tu coach)
 - S08-L1 · Comida de fiesta y comida de diario
-- S08-L2 · Los pensamientos de permiso
+- S08-L2 · Tus frases-pretexto
 - S08-L3 · "Sírvete más" y "no hagas el feo": responder sin pelear
 - S08-L4 · ¿Contar o no contar tu tratamiento?
 - S08-L5 · Ya la regué: cómo volver al día siguiente
@@ -94,7 +94,7 @@ Reglas (propuesta; las decide psicología, `06` §2.3 bloques F y G):
 - **Respuesta inmediata:** si marca ideas de hacerse daño "ahora" o "en las últimas semanas", el formulario muestra en ese momento la pantalla de crisis (`06` §7.5) y crea una alerta urgente. No espera a la revisión.
 - **Después:** Verde → nada cambia. Amarillo → la psicóloga valora (≤72 h hábiles). Rojo → ruta de `06` §2.4 y §6.2. Propuesta de privacidad: la psicóloga ve las respuestas; el coach ve solo si hay que dar seguimiento (`06` §10; lo decide psicología).
 - **Si no lo contesta en la semana:** el coach lo recuerda una vez, sin presión, y en la llamada hace las dos preguntas de conversación de `05` §2.3 (bloque 4, S08). La conversación no sustituye el instrumento.
-- **"Prefiero platicarlo con alguien":** "Claro. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1; la psicóloga decide cómo se aplica.)
+- **"Prefiero platicarlo con alguien":** "Claro. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (**Nivel 2**, igual que "Prefiero platicarlo" en RS-7; la psicóloga decide cómo se aplica el cuestionario.)
 
 **R1.6 · Registro semanal:** peso (RS-1), sueño (RS-4), fuerza (RS-5), medicamento (RS-6) y **carga del registro (RS-8, toca en S08)**, con el texto y las rutas de `04` §2.6. Si RS-8 es mayor de 3, se achica el registro (`04` §2.7). Nunca se pregunta la dosis.
 
@@ -133,16 +133,16 @@ Aplica si no hizo la compra con lista ni comparó ninguna etiqueta. Mismas tres 
 **R3.1 · Tu acción de esta semana**
 > Esta semana tu acción tiene dos partes:
 > 1. Escribir una frase "si… entonces…" para tu siguiente reunión o fiesta.
-> 2. Atrapar un pensamiento de permiso tuyo y escribirle una respuesta.
+> 2. Atrapar una frase-pretexto tuya y escribirle una respuesta.
 > Lo vemos martes y miércoles.
 >
 > *Imagen: una mesa familiar mexicana vista desde arriba y una libreta con dos renglones.*
 
 **R3.2 · Elige el tamaño**
-> - Completa: frase para tu siguiente reunión + 1 pensamiento de permiso con su respuesta
-> - Chica: solo 1 pensamiento de permiso con su respuesta
+> - Completa: frase para tu siguiente reunión + 1 frase-pretexto con su respuesta
+> - Chica: solo 1 frase-pretexto con su respuesta
 > **La chica cuenta igual.** Si haces tu acción, en el tamaño que sea, tu semana es {nombre de constancia}.
-> Si te da tiempo: un segundo pensamiento.
+> Si te da tiempo: una segunda frase-pretexto.
 
 **R3.3 · Tu despensa de la semana** (cada lunes desde S07): misma plantilla de S07-R (R3.2–R3.6), en su versión de 3 minutos: qué ya tienes · tres comidas fuertes · lista por piezas.
 
@@ -222,7 +222,7 @@ Plantillas de `05` §4.2 (G-04 a G-07) y §4.3 (G-08 para la prueba de S07). Lo 
 |---|---|---|---|
 | Ideas de hacerse daño en el tamizaje breve | R1.5 | §7 (nivel 3); pantalla de crisis automática §7.5 | Protocolo de crisis |
 | Tamizaje amarillo o rojo | R1.5 | §2.4; §6.2 nivel 2 | La psicóloga valora; el coach lo pone primero en la llamada |
-| "Prefiero platicarlo con alguien" | R1.5 | Nivel 1 | Escribe; la psicóloga decide cómo se aplica |
+| "Prefiero platicarlo con alguien" | R1.5 | §6.2, **nivel 2** (igual que RS-7) | Responde ≤4 h hábiles; avisa a la psicóloga, que decide cómo se aplica el cuestionario |
 | "Sí" o "prefiero platicarlo" en la pregunta de cuidado | R1.4 | §6.1 Atracón / Restricción por miedo, nivel 2 | ≤4 h hábiles; derivación a psicóloga |
 | "Ya no sé para qué lo hago" | R3b.2 | §6.1 Desesperanza, nivel 2; §6.3 | Pregunta directo el mismo día |
 | Ánimo 0–3 (o ≤3 dos semanas, o caída de 4 puntos) | R1.3 | §6.4 | Pregunta ese día; nivel 1–2 |
@@ -282,7 +282,7 @@ Plantillas de `05` §4.2 (G-04 a G-07) y §4.3 (G-08 para la prueba de S07). Lo 
 
 **T4 · Tú eliges qué vale la pena**
 > En la fiesta no tienes que probar todo.
-> Elige lo que de verdad te gusta y es especial: los tamales de tu tía, sí; las papitas de bolsa que hay todos los días, quizá no.
+> Elige lo que de verdad te gusta y es especial: los tamales de tu tía, sí; lo que hay todos los días puede esperar.
 > Sírvete de eso, con gusto.
 >
 > *Imagen: un plato chico con un tamal y un poco de ensalada.*
@@ -365,22 +365,22 @@ Las terapias basadas en aceptación y compromiso ayudan a actuar según lo que i
 
 ---
 
-## S08-L2 · Los pensamientos de permiso
+## S08-L2 · Tus frases-pretexto
 
 | Campo | Valor |
 |---|---|
 | ID | S08-L2 |
-| Título | Los pensamientos de permiso |
+| Título | Tus frases-pretexto |
 | Verbos | Volver · Hacer |
-| Objetivos | TRA-1; práctica de pensamientos de permiso (prueba de dominio) |
+| Objetivos | TRA-1; práctica de frases-pretexto (pensamientos de permiso, técnica H4; prueba de dominio) |
 | Duración | ~6 min |
 | Revisa | Psicóloga |
 | Estado | Pendiente de revisión profesional |
-| Pieza del programa | "Mi plan de regreso": los pensamientos de permiso propios se agregan como señales del renglón 1 (`04` §6.3) |
+| Pieza del programa | "Mi plan de regreso": las frases-pretexto propias se agregan como señales del renglón 1 (`04` §6.3) |
 | Cohorte cero | Mar 9-feb-2027 |
 
 **Nivel 1 · Una línea**
-"'El lunes empiezo', 'nomás un taquito', 'no hagas el feo': son frases automáticas que nos dan permiso de salirnos del plan; atrápalas, pregúntate si son del todo ciertas y escribe tu respuesta."
+"'El lunes empiezo', 'nomás un taquito', 'no hagas el feo': son frases-pretexto: llegan solas y nos dan permiso de salirnos del plan; atrápalas, pregúntate si son del todo ciertas y escribe tu respuesta."
 
 *Variante discreta:* "Mensaje automático: 'mañana empiezo', 'nomás un taquito', 'no hagas el feo': hoy vemos esas frases y cómo contestarles."
 
@@ -389,33 +389,33 @@ Las terapias basadas en aceptación y compromiso ayudan a actuar según lo que i
 **T1 · Frases que llegan solas**
 > A veces, antes de salirnos de nuestro plan, una frase aparece en la cabeza y nos da permiso.
 > Llega rápido, suena convincente y casi siempre suena a algo que dice todo el mundo.
-> En Lunes les decimos **pensamientos de permiso**.
+> En Lunes les decimos **frases-pretexto**.
 >
 > *Imagen: un globo de pensamiento con puntos suspensivos sobre una mesa.*
 
-**T2 · El más famoso: "el lunes empiezo"**
+**T2 · La más famosa: "el lunes empiezo"**
 > Nuestro nombre viene de ahí.
 > "El lunes empiezo" deja todo para después y hace que hoy no cuente.
 > En Lunes, el lunes es para planear tu semana, no para empezar de cero. Y hoy también cuenta.
 >
 > *Imagen: un calendario con el lunes marcado con una palomita, no con un "empezar".*
 
-**T3 · Los de mañana y los de la ocasión**
-> **Los de mañana:** "el lunes empiezo", "ya mañana me pongo", "después de las fiestas", "ya en enero".
-> **Los de la ocasión:** "ni modo, es la posada", "es quincena", "es el cumpleaños de alguien", "un día es un día".
+**T3 · Las de mañana y las de la ocasión**
+> **Las de mañana:** "el lunes empiezo", "ya mañana me pongo", "después de las fiestas", "ya en enero".
+> **Las de la ocasión:** "ni modo, es la posada", "es quincena", "es el cumpleaños de alguien", "un día es un día".
 >
 > *Imagen: dos tarjetas con un reloj y una piñata.*
 
-**T4 · Los de la mesa y los de nomás tantito**
-> **Los de la mesa:** "no hagas el feo", "se va a sentir mi suegra", "me lo sirvieron con cariño".
-> **Los de nomás tantito:** "nomás un taquito", "una probadita", "al fin es chiquito".
+**T4 · Las de la mesa y las de nomás tantito**
+> **Las de la mesa:** "no hagas el feo", "se va a sentir mi suegra", "me lo sirvieron con cariño".
+> **Las de nomás tantito:** "nomás un taquito", "una probadita", "al fin es chiquito".
 >
 > *Imagen: dos tarjetas con una cazuela y un taco.*
 
-**T5 · Los de no tirar, los del ya qué y los del cansancio**
-> **Los de no tirar:** "ya pagué, hay que acabárselo", "no se tira la comida", "me acabo lo que dejaron los niños".
-> **Los del ya qué:** "ya me comí uno, ya qué más da".
-> **Los del cansancio:** "hoy no tengo cabeza", "lo que sea, estoy {muerta|muerto}".
+**T5 · Las de no tirar, las del ya qué y las del cansancio**
+> **Las de no tirar:** "ya pagué, hay que acabárselo", "no se tira la comida", "me acabo lo que dejaron los niños".
+> **Las del ya qué:** "ya me comí uno, ya qué más da".
+> **Las del cansancio:** "hoy no tengo cabeza", "lo que sea, estoy {muerta|muerto}".
 >
 > *Imagen: tres tarjetas: un plato con sobras, una dona mordida y una almohada.*
 
@@ -441,29 +441,29 @@ Las terapias basadas en aceptación y compromiso ayudan a actuar según lo que i
 >
 > *Imagen: la frase escrita y, debajo, una respuesta con letra distinta.*
 
-**T9 · Interacción: tus pensamientos de permiso**
+**T9 · Interacción: tus frases-pretexto**
 > ¿Cuál de estos grupos te suena más?
-> - Los de mañana
-> - Los de la ocasión
-> - Los de la mesa
-> - Los de nomás tantito
-> - Los de no tirar
-> - Los del ya qué
-> - Los del cansancio
-> Ahora escribe **uno tuyo**, con tus palabras, y tu respuesta: ____ → ____
+> - Las de mañana
+> - Las de la ocasión
+> - Las de la mesa
+> - Las de nomás tantito
+> - Las de no tirar
+> - Las del ya qué
+> - Las del cansancio
+> Ahora escribe **una tuya**, con tus palabras, y tu respuesta: ____ → ____
 >
 > *Imagen: ninguna; botones y dos cajas de texto.*
 
 Respuestas:
 - **A cualquier grupo y frase:** "Gracias. Lo guardamos en tu plan de regreso como una de tus señales." (Se agrega al renglón 1 de "Mi plan de regreso".)
 - **Si la respuesta que escribe castiga** ("es que no tengo voluntad", "soy un asco"): "Gracias por escribirlo. Esa respuesta suena dura contigo. ¿Qué te diría alguien que te quiere? Escribamos esa." (Nivel 0–1; si se repite o hay desesperanza, `06` §6.1 Autoestima.)
-- **Si el pensamiento es de desesperanza** ("para qué, si nunca voy a poder", "no le veo caso"): no se trata como ejercicio. "Gracias por decirlo. Nos importa cómo estás. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Desesperanza, nivel 2; §6.3.)
+- **Si la frase es de desesperanza** ("para qué, si nunca voy a poder", "no le veo caso"): no se trata como ejercicio. "Gracias por decirlo. Nos importa cómo estás. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §6.1 Desesperanza, nivel 2; §6.3.)
 
 **Quiz que no castiga**
 
 **P1.** Es viernes, te sientes {cansada|cansado} y piensas: "Ya qué, hoy pido lo que sea". ¿Qué es?
 - a) Un hecho: hoy no se puede → "Se entiende sentirlo así cuando estás {cansada|cansado}. Pero es una frase que te da permiso. Puedes pedir lo que sea… con proteína."
-- b) ✔ Un pensamiento de permiso que puedo atrapar y contestar → "Así es. Y la respuesta no tiene que ser 'no'."
+- b) ✔ Una frase-pretexto que puedo atrapar y contestar → "Así es. Y la respuesta no tiene que ser 'no'."
 
 **P2.** ¿Cuál de estas es una buena respuesta a "el lunes empiezo"?
 - a) "No tengo remedio" → "Mucha gente se contesta así. Esa respuesta castiga y no ayuda a volver."
@@ -471,9 +471,9 @@ Respuestas:
 - c) "El lunes hago dieta estricta para compensar" → "Se entiende querer compensar. Pero el todo o nada suele terminar en más permisos. Mejor algo chico, hoy."
 
 **Acción fuera de la app**
-- **Qué:** esta semana, atrapa un pensamiento de permiso tuyo en el momento, escríbelo tal cual y escríbele tu respuesta.
+- **Qué:** esta semana, atrapa una frase-pretexto tuya en el momento, escríbela tal cual y escríbele tu respuesta.
 - **Cuándo y dónde:** en tu próximo momento de antojo o en tu siguiente reunión.
-- **Versión chica:** escribe el que más te suena de los que ya conoces de ti, y su respuesta.
+- **Versión chica:** escribe la que más te suena de las que ya conoces de ti, y su respuesta.
 
 **Cierre**
 
@@ -486,12 +486,12 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E versión corta.
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-La terapia cognitivo-conductual enseña a notar los pensamientos automáticos y a responderles con otros más realistas; en personas con obesidad y diabetes tipo 2, un metaanálisis de 9 ensayos encontró que ayuda a cambiar hábitos y a bajar de peso [CO16 · ensayo]. Las terapias de aceptación también ayudan a no obedecer en automático lo que la mente dice [CO41 · ensayo]. Aquí se usa como psicoeducación; como tratamiento, la terapia la da psicología con cédula. El catálogo de pensamientos de permiso de Lunes es propio, armado con frases comunes en México; no es una escala validada (s/d).
+La terapia cognitivo-conductual enseña a notar los pensamientos automáticos y a responderles con otros más realistas; en personas con obesidad y diabetes tipo 2, un metaanálisis de 9 ensayos encontró que ayuda a cambiar hábitos y a bajar de peso [CO16 · ensayo]. Las terapias de aceptación también ayudan a no obedecer en automático lo que la mente dice [CO41 · ensayo]. Aquí se usa como psicoeducación; como tratamiento, la terapia la da psicología con cédula. El catálogo de frases-pretexto de Lunes es propio, armado con frases comunes en México; no es una escala validada (s/d).
 
 **Variantes por entrada**
-- `VAR-YT`: T5 agrega: "**Los del medicamento:** 'al fin con la inyección no importa', 'el medicamento ya hace todo'."
-- `VAR-LD`: T5 agrega: "**Los del rebote:** 'sin el medicamento ya para qué', 'de todos modos voy a subir'." Si la respuesta suena a desesperanza → ruta de T9.
-- `VAR-PI`: T5 agrega: "**Los de la espera:** 'ya cuando empiece el medicamento me cuido'."
+- `VAR-YT`: T5 agrega: "**Las del medicamento:** 'al fin con la inyección no importa', 'el medicamento ya hace todo'."
+- `VAR-LD`: T5 agrega: "**Las del rebote:** 'sin el medicamento ya para qué', 'de todos modos voy a subir'." Si la respuesta suena a desesperanza → ruta de T9.
+- `VAR-PI`: T5 agrega: "**Las de la espera:** 'ya cuando empiece el medicamento me cuido'."
 
 **Rutas**
 
@@ -503,7 +503,7 @@ La terapia cognitivo-conductual enseña a notar los pensamientos automáticos y 
 | "Al fin con el medicamento no importa" y pregunta por subir la dosis | T9 / texto | §5.2 | G-20; nunca dosis |
 
 **Notas para el revisor**
-- Técnica: atrapar y reescribir pensamientos de permiso [H4 · opinión], **con catálogo propio a la mexicana**. Los siete grupos y sus nombres ("los de mañana", "los de la ocasión", "los de la mesa", "los de nomás tantito", "los de no tirar", "los del ya qué", "los del cansancio") son de Lunes; **no** se usan los nombres ni la lista de categorías del método original, ni sus frases de ejemplo. Varias frases mexicanas vienen de la propuesta del propio repo (`herramientas-macklin…` H4, "catálogo propio") y del currículo; el resto son ejemplos de redacción, no citas de pacientes.
+- Técnica H4 (atrapar y reescribir pensamientos de permiso) [H4 · opinión]; para la persona se llaman **"frases-pretexto"** (nombre del orquestador, revisión 9b), **con catálogo propio a la mexicana**. Los siete grupos y sus nombres ("las de mañana", "las de la ocasión", "las de la mesa", "las de nomás tantito", "las de no tirar", "las del ya qué", "las del cansancio") son de Lunes; **no** se usan los nombres ni la lista de categorías del método original, ni sus frases de ejemplo. Varias frases mexicanas vienen de la propuesta del propio repo (`herramientas-macklin…` H4, "catálogo propio") y del currículo; el resto son ejemplos de redacción, no citas de pacientes.
 - Paso 2 usa la pregunta de Lunes "¿es del todo cierto?" (no la del método original). Respuesta "que no castiga": criterio del currículo.
 - TCC: [CO16 · ensayo]; aceptación: [CO41 · ensayo]. Aquí es psicoeducación (`limites.md` §2).
 - "Lunes" como nombre que viene de "el lunes empiezo": `00-empieza-aqui/decisiones.md` (confirmada).
@@ -973,7 +973,7 @@ El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Nos 
 
 | Objetivo | Pregunta o dato | Aprobado (currículo) | Si no se cumple |
 |---|---|---|---|
-| **Pensamientos de permiso** (práctica) | "Escribe un pensamiento de permiso tuyo y tu respuesta." (Puede ser el de S08-L2/T9.) | El pensamiento es **suyo** (no uno de los ejemplos de la lección) y la respuesta es **realista y no castiga** (nada de "es que no tengo fuerza de voluntad") | G-08; se repasa S08-L2 T6–T8 y se vuelve a pedir en S12 (TRA-1). Si la respuesta suena a desesperanza → `06` §6.1–6.3 |
+| **Frases-pretexto** (práctica; pensamientos de permiso del currículo) | "Escribe una frase-pretexto tuya y tu respuesta." (Puede ser la de S08-L2/T9.) | La frase es **suya** (no uno de los ejemplos de la lección) y la respuesta es **realista y no castiga** (nada de "es que no tengo fuerza de voluntad") | G-08; se repasa S08-L2 T6–T8 y se vuelve a pedir en S12 (TRA-1). Si la respuesta suena a desesperanza → `06` §6.1–6.3 |
 | **EJE-1** (registro) | Sesiones de fuerza S05–S08 (RS-5 y RB-5) | ≥2 sesiones por semana en **3 de las 4** semanas | COM-B (mapa §8) con G-07; se ajusta el tamaño de la meta, sin reproche |
 | **EJE-2** (registro) | Días en la meta de su escalón S05–S08 (RB-3) | Meta cumplida **≥5 de 7 días en ≥3 de 4** semanas (criterio propuesto; el umbral final lo fija `04`) | COM-B con G-07; R-PAS-6 / R-MIN-5 de `04` §4.1–4.2 |
 
@@ -1000,10 +1000,11 @@ El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Nos 
 ## Ajustes al currículo (explicación)
 
 1. **EJE-1 y EJE-2 se cierran en S09-R, no en S08-R.** El criterio cuenta las semanas S05–S08, pero el lunes de S08 la semana 8 apenas empieza. S08-R muestra S05–S07 como lectura previa, la llamada de cierre de fase la platica, y el registro formal queda en S09-R. Lo mismo para la prueba de pensamientos de permiso, que se practica en S08-L2.
-2. **Catálogo propio de pensamientos de permiso** en siete grupos con nombres de Lunes (S08-L2), más tres grupos por entrada (`VAR-YT`, `VAR-LD`, `VAR-PI`).
-3. **"Mi plan de regreso":** S08-R revisa los renglones 1, 3 y 4; S08-L2 agrega los pensamientos de permiso como señales; S08-L5 llena el 2 y el 5. Palabra clave REGRESO (regla sistémica 1).
+2. **Catálogo propio de frases-pretexto** (los "pensamientos de permiso" del currículo; nombre del orquestador, revisión 9b) en siete grupos con nombres de Lunes (S08-L2), más tres grupos por entrada (`VAR-YT`, `VAR-LD`, `VAR-PI`).
+3. **"Mi plan de regreso":** S08-R revisa los renglones 1, 3 y 4; S08-L2 agrega las frases-pretexto como señales; S08-L5 llena el 2 y el 5. Palabra clave REGRESO (regla sistémica 1).
 4. **S08-L4:** se agregan dos situaciones que no están en el currículo: consejos de dosis y pedir prestada la pluma (repaso de S02), y el trabajo.
 5. **Temporada:** el currículo pide T2 (Semana Santa) con S12-L3 como base, que aún no existe. Se proponen dos tarjetas cortas (T-S08-A vigilia, T-S08-B vacaciones) para la cohorte de pago.
+7. **Nombres para la persona (revisión 9b):** el título de la semana y de S08-L2 usan "frases-pretexto" en lugar de "pensamientos de permiso"; S08-L1 T4 ya no pone un ejemplo de producto ("lo que hay todos los días puede esperar"); "Prefiero platicarlo con alguien" del tamizaje breve sube a nivel 2.
 6. **Tamizaje breve en S08-R:** se propone usar las preguntas puente de `06` §2.3 (F y G) con "en las últimas 4 semanas" mientras psicología define el instrumento.
 
 ## Notas para el orquestador
@@ -1012,4 +1013,5 @@ El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Nos 
 - **AYUDA-E versión corta** dice "escríbeme" (voz de "yo"); ver la nota en `semana-06.md`.
 - **Calendario de la cohorte de pago:** S08 es la semana de Semana Santa (22–28-mar-2027) y S09 la de Pascua. Varias personas pueden estar de vacaciones en S08-R y en la llamada de cierre de fase; se propone permitir que la llamada se haga en los primeros días de S09.
 - **T2 depende de S12-L3**, que no está escrita: cuando exista, las tarjetas T-S08-A/B deben alinearse con ella.
+- **`02` S08:** conviene actualizar el currículo con "frases-pretexto" en el título de la semana y de S08-L2 (revisión 9b).
 - **Tamizaje breve:** el instrumento y quién ve los resultados siguen abiertos con psicología (`06` §2.3 F y G; `preguntas-y-decisiones.md`).
