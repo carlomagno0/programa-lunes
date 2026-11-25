@@ -214,7 +214,7 @@ Si elige 10: "¿En cuántas de tus comidas de hoy hubo proteína?" · botones: N
 
 > **"Hoy fue un día difícil"** → "Mensaje automático de Lunes: Gracias por contarlo. ¿Qué pasó?" (lista)
 > - **Molestias del cuerpo** → va directo a M-RB-05a.
-> - **Me sentí mal de ánimo** → "Mensaje automático de Lunes: Siento que hoy haya pesado. ¿Quieres que tu coach te escriba mañana?" Botones: **Sí** · **No, gracias** · **Necesito hablar hoy**. Se crea tarea al coach aunque diga que no (`06` §6.2, nivel 1). "Necesito hablar hoy" → alerta prioritaria al coach, el mensaje "Mensaje automático de Lunes: Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." y el bloque "Cuándo pedir ayuda" de `06` §9.2.
+> - **Me sentí mal de ánimo** → "Mensaje automático de Lunes: Sentimos que hoy haya pesado. ¿Quieres que tu coach te escriba [mañana / en cuanto abra su horario, el ___]?" Botones: **Sí** · **No, gracias** · **Necesito hablar hoy**. Se crea tarea al coach aunque diga que no (`06` §6.2, nivel 1). "Necesito hablar hoy" → alerta prioritaria al coach, el mensaje "Mensaje automático de Lunes: Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." y el bloque "Cuándo pedir ayuda" de `06` §9.2.
 > - **Comí distinto a lo que quería** → tarjeta de regreso (§6.5): "Mensaje automático de Lunes: Un día así es un tropiezo, no el final. ¿Cuál es tu acción chiquita de mañana?" Botones: **Proteína en el desayuno** · **Caminar 10 minutos** · **Otra**
 > - **Pasó algo en mi casa o mi trabajo** → "Mensaje automático de Lunes: Lo sentimos. ¿Quieres contarle a tu coach? Puedes escribir o mandar audio; lo lee una persona." *(lo lee el coach; si menciona violencia o peligro → `06` §6.1)*
 > - **Prefiero no contar** → "Mensaje automático de Lunes: Está bien. Tu coach está aquí si lo necesitas. ¿Hacemos un registro cortito o lo dejamos para mañana?" Botones: **Cortito** · **Mañana**
@@ -314,7 +314,7 @@ Ocupa unos 3 minutos al inicio del ritual (mapa §3.2, paso 1). Se hace por What
 
 1. **Coach (mismo día):** revisa que esté completo y que cada comida tenga medida; pregunta lo que falte. No calcula.
 2. **Nutrióloga (≤72 h hábiles, propuesta s/d):** traduce a proteína (g), carbohidratos, grasa y un **rango** de kcal; elige 3 datos y un cambio pequeño que no sea "dejar de comer X" (`07` G.4).
-3. **Persona (S05-R siguiente):** prueba de dominio de NUT-2 y NUT-4 (currículo S05): lee su propio registro.
+3. **Persona (S06-R o S07-R, según cuándo llegue la devolución de la nutrióloga):** prueba de dominio de NUT-2 y NUT-4 (currículo S05): lee su propio registro.
 
 **Seguridad (mapa §10; `02` S05):** si el registro muestra que come muy poco, la nutrióloga lo atiende; si registrar le da angustia o lo usa para comer cada vez menos, **se suspende el registro detallado** y se avisa a nutrióloga y psicóloga (§9, S-8).
 
@@ -417,7 +417,7 @@ Una fila por persona; la vista de la cohorte se ordena por prioridad: **alertas 
 | **S02** | Registrar molestias con la comida 4 días; tener a la mano el instructivo oficial de su presentación; marcar 2 dudas para su médico | Registrar solo cuando haya molestia; ubicar dónde está su instructivo | *(ya en tratamiento)* Empezar su lista "me cae bien" con lo que ya sabe | Revisar dónde guarda su medicamento y las fechas de su siguiente aplicación y su siguiente consulta (sin cantidades) | RB-4 (forma completa) |
 | **S03** | Proteína un escalón arriba de su punto de partida, 5 días (§4.4); botella de agua a la vista | Proteína solo en el desayuno; un vaso de agua al despertar | Proteína en las 3 comidas y, si su plan la incluye, colación con proteína | En la comida familiar del domingo, servirse primero la proteína y en plato chico | RB-1, RB-2 |
 | **S04** | 2 sesiones de fuerza nivel 1; meta de pasos o minutos ≥5 días | 1 sesión con 3 ejercicios × 1 serie; o 3 "snacks de ejercicio" en el día (`07` H.6; en M2 solo la versión suave) | Nivel 2 (2–3 sesiones) si ya entrenaba y su tamizaje lo permite. **En ruta M3:** sin fuerza ni snacks vigorosos; la acción es seguir caminando como ya lo hace y llevar a su consulta la pregunta del visto bueno (§4.0) | Una caminata con alguien (parque, mercado, plaza) | RB-3, RB-5 |
-| **S05** | 3 días de registro detallado; 2–3 sesiones de fuerza | 1 día de registro detallado solo con fotos; 1 sesión de fuerza | Leer su propio registro antes de que lo devuelva la nutrióloga; subir un escalón de fuerza (§4.3) | El tercer día de registro detallado | RD, RB-5 |
+| **S05** | 3 días de registro detallado; 2 sesiones de fuerza (nivel 1; 3 solo si ya pasó a nivel 2, R-FUE-4) | 1 día de registro detallado solo con fotos; 1 sesión de fuerza | Leer su propio registro antes de que lo devuelva la nutrióloga; subir un escalón de fuerza (§4.3) | El tercer día de registro detallado | RD, RB-5 |
 | **S06** | Mapa de antojos 4 días; nombrar la ola al menos una vez | Mapa 2 días | Esperar a que baje la ola una vez, si quiere (nunca como primer paso; H3) | Incluir un día de fin de semana en el mapa | Mapa completo (§7) |
 | **S07** | Armar la despensa y comprar con lista; leer 3 etiquetas de cosas que sí compra; registrar el ejercicio de la semana | Lista con 5 cosas; 1 etiqueta; registrar 1 sesión | Preparar 2 cosas por adelantado (frijoles de olla, pollo cocido); comparar 3 pares de productos | Cocinar una receta del plan base, sola o con la familia | Registro de ejercicio (§2.10) |
 | **S08** | Escribir una frase si-entonces para la siguiente reunión; atrapar y reescribir 2 pensamientos de permiso propios | 1 pensamiento de permiso | Plan para 2 reuniones; practicar en voz alta su respuesta a "sírvete más" | Vivir la reunión familiar con su plan y contarlo el lunes | Texto en Tu lunes |
@@ -818,7 +818,7 @@ Si la persona celebra sus kilos, el coach reconoce la emoción y la lleva a la c
 
 ### 8.3 Criterios de diseño: autonomía, competencia y relación
 
-En 19 revisiones sistemáticas, el uso sostenido de apps de salud se relacionó con autonomía, competencia y relación [CO67 · asociación]. La motivación propia sostiene el control de peso a mediano plazo [CO56 · asociación] [CO57 · ensayo] y pesa más el tipo de motivación que la cantidad [CO65 · marco].
+En 19 revisiones sistemáticas, el uso sostenido de apps de salud se relacionó con autonomía, competencia y relación [CO67 · asociación]. La motivación propia sostiene el control de peso a mediano plazo [CO56 · asociación] [CO57 · ensayo] y pesa más el tipo de motivación que la cantidad [CO65 · opinión].
 
 | Criterio | Qué significa | Cómo lo cumple el motor |
 |---|---|---|

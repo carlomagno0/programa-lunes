@@ -15,7 +15,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nut
 - **Qué hice:** convertí tu lista de "lo que la persona va a poder hacer" en **23 objetivos medibles** (7 de nutrición, 5 de ejercicio, 6 de medicamento y cuerpo, 5 de progreso) y propongo **5 más** (PRO-6, que une los de progreso, y 4 transversales). Cada uno dice cómo se comprueba, en qué semana se enseña y en cuál se comprueba, qué técnica lo sostiene y con qué evidencia.
 - **Forma que propongo:** Semana 0 de entrada + **núcleo de 12 semanas** en 3 fases de 4 (Arranque, Construir, Sostener) + Consolidación (semanas 13–24, coach cada 15 días) + Mantenimiento hasta los 12 meses (mensual).
 - **Ritmo que propongo:** cada lunes el ritual **"Tu lunes"** (cómo te fue, plan de la semana, una frase si-entonces, mensaje con tu coach) + lección; de martes a viernes una lección de ~5 min; el fin de semana solo una acción, sin lección nueva. **60 lecciones** en el núcleo.
-- **Registro:** propongo un registro diario **mínimo** (proteína sí/no por comida, agua sí/no, pasos o minutos, "qué comí → cómo me cayó" si hay molestias, 2 preguntas en la noche) + peso y ánimo semanales. **Macros y kcal se enseñan como habilidad** (3 días de práctica en la semana 5, repaso en la 11) y después quedan opcionales.
+- **Registro:** propongo un registro diario **mínimo** (proteína sí/no por comida, agua en vasos con un toque, pasos o minutos, "qué comí → cómo me cayó" si hay molestias, 2 preguntas en la noche) + peso y ánimo semanales. **Macros y kcal se enseñan como habilidad** (3 días de práctica en la semana 5, repaso en la 11) y después quedan opcionales.
 - **Te pido decidir:** duración y ritmo, cuánto registro, minutos de caminata, cómo enseñamos "cuánto peso esperar", si aceptamos a quien dejó el medicamento y qué hacemos con la cohorte cero que arranca en plena temporada de posadas. Ver §12. Las decisiones que también aparecen en 06 y 07 se unifican en `07-trabajo/09-decisiones-para-carlo.md`.
 
 ---
@@ -70,7 +70,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nut
 |---|---|---|---|---|---|---|
 | EJE-1 | Hacer **ejercicio de fuerza 2–3 veces por semana**, con una rutina segura para ella (según su ruta M1/M2/M3) y que sube poco a poco. | Registro: ≥2 sesiones/semana en 3 de las 4 semanas S05–S08; práctica: su plan de 4 semanas en S11 con 2–3 sesiones, ejercicios de su ruta y una regla de subida de 07 §H.5. M3 sin visto bueno: tiene cita para el visto bueno + camina como ya lo hacía. | S04 (sube en S05 y S11) | S08, S11 | Metas graduales, hábito ligado a señal, si-entonces | [EJ13 · ensayo (guía)] [EJ23 · ensayo] [EJ02 · ensayo] [NU02 · opinión (consenso)] |
 | EJE-2 | **Caminar a diario** subiendo por la escalera de 07 §H.4: de 10 min/día hasta 30 min × 5 días en el núcleo, con 40 min/día (la cifra de Carlo) como meta de mantenimiento (decisión abierta 4, ver D3). | Registro: en S08, meta de su escalón cumplida ≥5 de 7 días en ≥3 de 4 semanas; en S12, promedio de las últimas 4 semanas cerca de su meta personal de su ruta M (el margen lo fija 04). | S02 (meta chica), S04 | S08, S12 | Metas graduales, hábito, "snacks de ejercicio" | [EJ13 · ensayo (guía)] [NU04 · ensayo (guía)] [EJ11 · opinión (consenso)] |
-| EJE-3 | **Medir sus pasos** diarios y leer su promedio semanal para fijar la meta siguiente. | Práctica: dice su promedio de la semana y su meta de la próxima. | S00–S01 (línea base de 7 días); S02-R (primera meta: +300 pasos/día o 10 min/día, acción chica del motor) | S04 | Automonitoreo, objetos del entorno (podómetro) | [EJ25 · asociación] [EJ26 · asociación] [CO54 · ensayo] |
+| EJE-3 | **Medir sus pasos** diarios y leer su promedio semanal para fijar la meta siguiente. | Práctica: dice su promedio de la semana y su meta de la próxima. | S00–S01 (línea base de 7 días); S02-R (primera meta: +300 pasos/día o 10 min/día, acción chica del motor) | S04 | Automonitoreo, objetos del entorno (podómetro) | [EJ25 · asociación] [EJ26 · asociación] [CO54 · ensayo]; el +300 es el ejemplo del encargo, no una decisión de Carlo [encargo.md · opinión (ejemplo del encargo)] [lo-determinante §5.7 · opinión] |
 | EJE-4 | **Registrar el tipo de ejercicio** (qué, cuánto tiempo, qué tan intenso) y obtener una **estimación** de kcal que gasta. | Práctica: una semana registrada con tipo, minutos e intensidad; explica que las kcal son una estimación. | S07 | S07 | Automonitoreo | Precisión de la estimación de kcal: s/d |
 | EJE-5 | **Descubrir y practicar un deporte o actividad que le guste** (baile, natación, futbol, frontón, bici, lo que sea). | Práctica: "4 semanas, 4 pruebas" (07 §H.8) de S09 a S12, una por semana; en S12 calificó sus pruebas (meta 4, mínimo 2) y eligió una con frase si-entonces. | S09–S12 | S12 | Motivación autónoma, "tu mejor nivel de movimiento" (H14) | [EJ18 · ensayo] [CO56 · asociación] |
 
@@ -111,7 +111,7 @@ Los propongo porque sostienen el apego, que es el efecto que Carlo quiere. Con P
 | TRA-3 | **Preparar su consulta médica**: llevar 3 preguntas y describir su apetito, síntomas y avances con palabras concretas, **sin pedir ni sugerir dosis**. | Práctica: su lista para la siguiente consulta. | S04, S09 | S09 | Describir el apetito para la consulta (H12), autogestión | [CO27 · ensayo] (apego a medicamentos); Lorig, citado en `informe-programa-noom.md` §3, no está en el índice → s/d |
 | TRA-4 | **Anticipar interrupciones** (costo, abasto, viaje, cambio de médico) y hablarlas con su médico antes de quedarse sin medicamento. | Práctica: plan "si algo cambia" escrito. | S04, S12 | S12 | Planeación, si-entonces | [CO10 · asociación] [CO08 · asociación] |
 
-*"Mi para qué" (motivación propia) no lo hago objetivo aparte: es un producto de S01 que se revisa en S08 y S12 (ver currículo) [CO65 · marco] [CO56 · asociación].*
+*"Mi para qué" (motivación propia) no lo hago objetivo aparte: es un producto de S01 que se revisa en S08 y S12 (ver currículo) [CO65 · opinión] [CO56 · asociación].*
 
 ### 2.7 Funciones del programa (columna izquierda de Carlo)
 
@@ -119,7 +119,7 @@ Carlo aclaró que no son resultados de la persona sino **funciones que el progra
 
 | ID | Función (Carlo) | Componente que la cumple | Dónde aparece en el currículo |
 |---|---|---|---|
-| FUN-1 | Monitoreo de macros y agua | **Motor de hábitos (04)**: agua sí/no en el registro base; macros como registro detallado temporal (S05, S11) y opcional después. **Nutrición (07)**: metas de agua y proteína por persona. **Coach (05)**: revisa el registro en "Tu lunes". | S03 (agua), S05 (macros), S11 (repaso) |
+| FUN-1 | Monitoreo de macros y agua | **Motor de hábitos (04)**: agua en vasos (rangos con un toque) en el registro base; macros como registro detallado temporal (S05, S11) y opcional después. **Nutrición (07)**: metas de agua y proteína por persona. **Coach (05)**: revisa el registro en "Tu lunes". | S03 (agua), S05 (macros), S11 (repaso) |
 | FUN-2 | Dieta, recetas, gramos / equivalentes | **Nutrición (07)**: plan base + recetas + equivalentes con comida mexicana, **firmado por nutrióloga con cédula**; ajustes por la nutrióloga (decisión abierta 1). Las lecciones enseñan a usarlo. | S03, S05, S07, S11 |
 | FUN-3 | Reporte de síntomas con las comidas | **Motor de hábitos (04)**: síntoma + qué comió, en un solo registro. **Coach (05)**: lo revisa y ayuda a ver patrones. **Seguridad (06)**: los síntomas de alarma saltan a ruta médica. | S02 (se instala), S03–S04 (se usa), S11 (NUT-7) |
 | FUN-4 | Plan de despensa semanal | **Nutrición (07)**: plantilla de despensa ligada al plan base. **Ritual "Tu lunes"**: se arma ahí. **Coach (05)**: la revisa la primera vez. | S07 (se enseña), cada lunes desde S07 |
@@ -145,7 +145,7 @@ La proporción cambia por fase: **Arranque** pesa más en Entender; **Construir*
 
 El nombre de la marca convierte "el lunes empiezo" en el día en que sí ocurre. Cada lunes, ~10 minutos, con ID `Sxx-R`:
 
-1. **Cómo te fue:** la persona ve su semana (peso semanal, pasos o minutos, proteína, síntomas, las 2 preguntas nocturnas) y responde una pregunta: "¿qué salió bien?". Si hizo su acción principal, cuenta como un **"Lunes que sí"** (constancia en positivo: semanas con tu acción; propuesta MH1 de 04). No hay rachas que se pierden.
+1. **Cómo te fue:** la persona ve su semana (peso semanal, pasos o minutos, proteína, síntomas, las 2 preguntas nocturnas) y responde una pregunta: "¿qué salió bien?". Si hizo su acción principal, cuenta para su constancia, que la persona ve como **{nombre de constancia}** (constancia en positivo; internamente "semanas con tu acción"; propuesta MH1 de 04: "Lunes que sí", sin decidir). No hay rachas que se pierden.
    - **Ánimo de 0 a 10**, cada semana desde S01 (umbrales en 06 §6.4). En **S04-R, S08-R y S12-R** se agrega el **tamizaje breve de ánimo y conducta alimentaria** (06 §2.1).
 2. **Qué aprendiste:** repaso de 2–3 preguntas de la semana anterior (práctica de recuerdo, sin castigo).
 3. **Tu plan:** elige la acción de la semana (la del currículo, en tamaño que le quepa).
@@ -166,7 +166,7 @@ El ritual es también donde se arma la **despensa semanal** desde S07 y donde se
 | **Semana 0 · Entrada** | 1 semana | Tamizaje de seguridad (ver 06), línea base (peso, cintura, pasos de 7 días que terminan en S01, sueño, ánimo, calidad de vida), plan de su médico, consentimiento, elegir horario y día de pesaje | Llamada de bienvenida con coach de 15–20 min (06 §2.1), con psicóloga si hubo amarillo. **Propuesta para la cohorte cero (06 D5):** además, una llamada de 15–20 min con la psicóloga para cada persona |
 | **Fase 1 · Arranque** | S01–S04 | Entender la enfermedad y el fármaco, síntomas y focos rojos, comer con poca hambre y proteína, primeros hábitos de movimiento, registro mínimo | Coach semanal (ritual) + llamada corta al cierre de fase (S04) |
 | **Fase 2 · Construir** | S05–S08 | Densidad y plato, macros y kcal como habilidad, planear, súper y etiquetas, fuerza que sube, hambre emocional, pensamientos de permiso, la mesa mexicana | Coach semanal + llamada en S08 |
-| **Fase 3 · Sostener** | S09–S12 | Meseta y "mejor peso", sueño, estrés y ánimo, el deporte que le guste, días difíciles y plan de recaída, plan ante cambio o pausa del fármaco con su médico, qué sigue | Coach semanal + llamada de cierre en S12 |
+| **Fase 3 · Sostener** | S09–S12 | Meseta y "tu peso de equilibrio", sueño, estrés y ánimo, el deporte que le guste, días difíciles y plan de recaída ("Mi plan de regreso"), plan ante cambio o pausa del fármaco con su médico, qué sigue | Coach semanal + llamada de cierre en S12 |
 | **Consolidación** | S13–S24 | Práctica con menos recordatorios, repetir el mapa de antojos, temporadas y viajes, medición a 6 meses | Coach **cada 15 días** |
 | **Mantenimiento** | meses 7–12 | Ritual mensual, cápsula opcional, peso semanal, módulos de regreso rápido | Coach **mensual** + regreso rápido a demanda |
 
@@ -189,13 +189,13 @@ El ritual es también donde se arma la **despensa semanal** desde S07 y donde se
 
 **Formato de cada lección (detalle en el entregable de lecciones):**
 
-- Tarjetas cortas, **una idea por tarjeta**, en **tres niveles de profundidad** (H13): **una línea** (cabe en WhatsApp), **2 minutos** (la lección normal) y **a fondo** (para quien quiere más o cuando el coach lo recomienda).
+- Tarjetas cortas, **una idea por tarjeta**, en **tres niveles de profundidad** (H13): **una línea** (cabe en WhatsApp), **2 minutos** (la lección normal) y **a fondo** (para quien quiere más o cuando el coach lo recomienda). "Una línea" y "a fondo" son nombres internos: el botón que ve la persona para el nivel a fondo se llama **"Para saber más"**.
 - Un quiz que no castiga, una acción fuera de la app y un cierre. Lo emocional cierra siempre con **"cuándo pedir ayuda"**.
 - Cada lección enseña también a usar una pieza del programa (registro, ritual, despensa), como hace la arquitectura de Noom [como-funciona-noom §3.7 · opinión].
 
 **Total:** 5 lecciones por semana × 12 = **60 lecciones en el núcleo** + 12 rituales.
 
-**Carga semanal:** cada semana tiene **una acción principal** (la única que cuenta para el "Lunes que sí") y lo demás va como **"si te da tiempo"**. El currículo da un tiempo estimado por semana: entre ~40 y ~75 minutos de lectura, ritual y acción principal, más el registro base (≤1 min/día) y el ejercicio. S05, S07 y S11 se aligeraron para que no pasen de ~65 min. Son estimaciones de diseño (s/d); la carga real se mide en 08 (meta ≤3/10).
+**Carga semanal:** cada semana tiene **una acción principal** (la única que cuenta para la constancia, {nombre de constancia}) y lo demás va como **"si te da tiempo"**. El currículo da un tiempo estimado por semana: entre ~40 y ~75 minutos de lectura, ritual y acción principal, más el registro base (≤1 min/día) y el ejercicio. S05, S07 y S11 se aligeraron para que no pasen de ~65 min. Son estimaciones de diseño (s/d); la carga real se mide en 08 (meta ≤3/10).
 
 ### 4.4 Reglas de ritmo
 
@@ -233,6 +233,8 @@ Las tres entradas comparten el **mismo núcleo conductual** y las mismas semanas
 
 Las tres pasan por el mismo tamizaje de S00. Cada lección que tenga variantes lo dice en el currículo.
 
+Además de las tres entradas, las lecciones agregaron una **variante por presentación**: **`VAR-TAB`, medicamento en tableta** (la persona usa semaglutida en tableta; `06` A4). Solo cambia las lecciones de aplicación: las tarjetas de pluma se sustituyen por "sigue tu instructivo" y la prueba de dominio pregunta cómo y cuándo la toma y qué hace si se le olvida. Instructivo mexicano de la tableta: s/d en el repo (ver `03-lecciones/README.md`).
+
 ---
 
 ## 6. Hilo nutricional en espiral (PROPUESTA)
@@ -247,7 +249,7 @@ Las tres pasan por el mismo tamizaje de S00. Cada lección que tenga variantes l
 
 Respaldo de fondo: ninguna dieta "con nombre" gana; manda la que la persona sostiene [NU45 · ensayo] [NU46 · ensayo]; más proteína conserva masa magra y ayuda a no recuperar [NU41 · ensayo] [NU47 · ensayo]; cambiar bebidas azucaradas ayuda [NU54 · ensayo].
 
-**Hilo de movimiento (paralelo, alineado con 07 §H):** línea base de pasos de 7 días (S00–S01) → primera meta chica desde S02-R (+300 pasos/día o 10 min/día, la lleva el motor) → lección de caminata y primera fuerza nivel 1 (S04) → fuerza que sube (S05) → registrar ejercicio y kcal estimadas (S07) → "4 semanas, 4 pruebas" del deporte que le guste (S09–S12) → plan propio de fuerza (S11) → movimiento como pieza de mantenimiento (S12, meta de 40 min/día en mantenimiento). Siempre según su ruta M1/M2/M3 [EJ02 · ensayo] [EJ23 · ensayo] [EJ13 · ensayo (guía)].
+**Hilo de movimiento (paralelo, alineado con 07 §H):** línea base de pasos de 7 días (S00–S01) → primera meta chica desde S02-R (+300 pasos/día o 10 min/día, la lleva el motor; los minutos suben +5 desde S04) → lección de caminata y primera fuerza nivel 1 (S04) → fuerza que sube (S05) → registrar ejercicio y kcal estimadas (S07) → "4 semanas, 4 pruebas" del deporte que le guste (S09–S12) → plan propio de fuerza (S11) → movimiento como pieza de mantenimiento (S12, meta de 40 min/día en mantenimiento). Siempre según su ruta M1/M2/M3 [EJ02 · ensayo] [EJ23 · ensayo] [EJ13 · ensayo (guía)].
 
 ---
 
@@ -263,13 +265,13 @@ Semanas: dónde aparece de forma explícita. "Todo" = en todas las semanas.
 | 4.2 | **Automonitoreo con revisión**: registrar poco y que alguien lo vea | Registro base + peso semanal, revisado en "Tu lunes" | Todo; detallado en S05 | [CO47 · asociación] [CO48 · ensayo] [CO51 · ensayo] [CO52 · ensayo] |
 | 4.3 | **Planes si-entonces**: "si pasa X, hago Y" | Una frase por semana; sirven más para **agregar** conductas | Cada ritual | [CO45 · ensayo] [CO46 · ensayo] |
 | 4.4 | **Formación de hábitos**: misma conducta, mismo momento | Una conducta ancla por fase, atada a algo que ya pasa en su día | S01, S03, S04, S11, Consolidación | [CO30 · ensayo] [CO35 · ensayo] [CO39 · ensayo] [CO36 · opinión] |
-| 4.5 | **Motivación propia** (autodeterminación) | "Mi para qué"; opciones en vez de órdenes | S01, S08, S12 | [CO56 · asociación] [CO57 · ensayo] [CO65 · marco] |
+| 4.5 | **Motivación propia** (autodeterminación) | "Mi para qué"; opciones en vez de órdenes | S01, S08, S12 | [CO56 · asociación] [CO57 · ensayo] [CO65 · opinión] |
 | 4.6 | **Entrevista motivacional** como estilo | Cómo habla el coach: preguntar antes de aconsejar. Se usa sobre todo para **apego**, no se vende como lo que hace bajar de peso | Todo (coach) | [CO27 · ensayo] [CO25 · ensayo] [CO66 · opinión] |
 | 4.7 | **Aceptación y compromiso (ACT)**: dejar pasar el antojo sin obedecerlo y actuar por lo que importa | Antojos, emociones, valores | S06, S08, S10 | [CO41 · ensayo] [CO42 · ensayo] |
 | 4.8 | **TCC breve**: ver la cadena, atrapar el todo-o-nada, reformular | Volver tras un tropiezo. Se da como psicoeducación; la TCC como tratamiento es de psicología | S08, S09, S12 | [CO16 · ensayo] [CO18 · ensayo] [N35 · ensayo] (TCC aplicada por psicóloga clínica: no respalda el trabajo de un coach sin cédula) |
 | 4.9 | **Expectativas realistas** | Mostrar la curva real con mesetas antes de que llegue | S01, S09 | [N24 · asociación] [CO09 · asociación] [ME65 · opinión] |
 | 4.10 | **Teach-back** | Prueba de dominio de cada semana | Todo | [CO62 · asociación] |
-| 4.11 | **Plan de recaída** | Señal de alerta desde S01; plan completo en S12 | S01-R, S08, S12 | [CO58 · asociación] [CO59 · asociación]; Marlatt: s/d en el índice |
+| 4.11 | **Plan de recaída** ("Mi plan de regreso"; palabra clave REGRESO) | Señal de alerta desde S01; plan completo en S12 | S01-R, S08, S12 | [CO58 · asociación] [CO59 · asociación]; Marlatt: s/d en el índice |
 | 4.12 | **Diseño para motivación propia** (autonomía, competencia, relación) | Criterios de cada pieza digital: relevante, flexible, fácil, con aval clínico | Todo (diseño) | [CO67 · asociación] |
 | — | **Metas, retroalimentación, tareas graduales, objetos del entorno** | Pasos que suben, fuerza que sube, podómetro del teléfono | S01, S04, S05, S11 | [CO54 · ensayo] |
 | — | **Lenguaje sin estigma** | Toda la voz del programa | Todo | [CO60 · asociación] [CO61 · opinión (consenso)] |
@@ -280,20 +282,20 @@ De Macklin se toma **la técnica**, nunca textos, listas ni nombres de categorí
 
 | H | Técnica | ¿Se usa? | Para qué en Lunes | Dónde | Evidencia |
 |---|---|---|---|---|---|
-| Marco | El apetito en tres capas (cuerpo que defiende su peso, antojo aprendido, decisión) | Sí, con nombres propios | El "porqué" del programa (Entender) | S01, S06, S09, S12 | [ME39 · asociación] [ME65 · opinión]; resto de citas de Macklin no está en el índice → s/d |
+| Marco | El apetito en tres capas (cuerpo que defiende su peso, antojo aprendido, decisión) | Sí, con nombres propios: **el guardián, la costumbre y el volante** (S01-L2) | El "porqué" del programa (Entender) | S01, S06, S09, S12 | [ME39 · asociación] [ME65 · opinión]; resto de citas de Macklin no está en el índice → s/d |
 | H1 | Reencuadre del estigma internalizado | Sí | Primera lección: "es una enfermedad; no es tu culpa, y hay cosas que sí dependen de ti" | S01 | [CO60 · asociación] [CO42 · ensayo] |
 | H2 | Mapa de antojos y momentos de riesgo | Sí | Versión corta en S00, completa en S06, repetida en Consolidación y ante pausa | S00, S06, S13–S16 | [CO38 · opinión] [CO37 · opinión]; citas de Macklin (Berthoud, Carr) no están en el índice → s/d |
 | H3 | Reconocer el antojo y dejar pasar la ola | Sí, no al inicio | Primero reconocer, luego aguantar | S06 | [CO41 · ensayo] |
 | H4 | Atrapar y reescribir pensamientos de permiso | Sí, con catálogo **propio** a la mexicana | "Ni modo, es la posada", "el lunes empiezo" | S08 | [CO41 · ensayo] [CO16 · ensayo] |
 | H5 | Tres preguntas antes de decidir | Sí, con preguntas propias | Tarjeta fija y mensaje de WhatsApp | S06 | igual que H4 |
-| H6 | "Mejor peso" en vez de meta de kilos | Sí | Meseta como algo esperado | S09 | [ME65 · opinión] [ME66 · ensayo] [ME69 · ensayo] |
+| H6 | Técnica de Macklin de cambiar la meta de kilos por un peso sostenible; en Lunes se llama **"tu peso de equilibrio"** ("el peso que tu cuerpo sostiene con hábitos que sí puedes vivir") | Sí | Meseta como algo esperado | S09 | [ME65 · opinión] [ME66 · ensayo] [ME69 · ensayo] |
 | H7 | Reestructurar después de un tropiezo | Sí, con preguntas propias de Lunes ("¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?"); no se usan la fórmula ni la "prueba de la amiga" de Macklin | Volver; si el fondo suena a desesperanza → ruta (ver 06) | S08, S12 | [CO16 · ensayo] |
 | H8 | Revisión de moduladores (estrés, sueño, ánimo, horas sin comer, alcohol) | Sí, como tamizaje y seguimiento | Lo que sale alto **se deriva o se atiende**, no se "arregla" con una lección | S00, S03, S10 | [EJ14 · ensayo (guía)] [CO20 · ensayo]; Spiegel, Luppino, Yau: no están en el índice → s/d |
 | H9 | Preguntar → escuchar → resumir → informar | Sí | Estilo del coach | Todo (05) | [CO27 · ensayo] |
 | H10 | Aclarar valores; comida de celebración vs de diario | Sí | "Mi para qué"; fiestas sin culpa | S01, S08 | [CO41 · ensayo] |
 | H11 | Dos preguntas antes de dormir | Sí, con las preguntas propias de 04: "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?" | Parte del registro base (sin calorías) | Todo desde S01 | Principio de recompensa inmediata: s/d en el índice |
 | H12 | Describir el apetito para la consulta | Sí, **sin** la parte de Macklin que liga antojo con dosis | Preparar la consulta | S04, S09 | `limites.md` §1 |
-| H13 | Lecciones en tres niveles | Sí | Formato de todas las lecciones | Todo | s/d (formato) |
+| H13 | Lecciones en tres niveles | Sí; el botón que ve la persona para el nivel a fondo se llama **"Para saber más"** | Formato de todas las lecciones | Todo | s/d (formato) |
 | H14 | Tu mejor alimentación y tu mejor movimiento | Sí, agregando proteína, fuerza y comida mexicana | Espiral 3 | S05, S11 | [NU45 · ensayo] [EJ15 · ensayo] |
 
 ### 7.3 Lo que se deja fuera
@@ -357,7 +359,7 @@ No se asignan nombres de personas: ninguna nutrióloga ni psicóloga está confi
 
 **Detalle de la opción B:**
 
-- **Registro base diario (≤1 minuto, lo diseña 04):** proteína en cada comida (sí/no) · agua (sí/no) · pasos (número del teléfono) o minutos de caminata · "qué comí → cómo me cayó" si hay molestias (FUN-3, 07 §F.8; de ahí salen las listas "Me cae bien" y "Para probar distinto") · las 2 preguntas antes de dormir (H11): "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?". El ánimo de 0 a 10 va una vez por semana en "Tu lunes".
+- **Registro base diario (≤1 minuto, lo diseña 04):** proteína en cada comida (sí/no) · agua en vasos, en rangos con un toque (0–2 · 3–4 · 5–6 · 7–8 · 9 o más; 04 RB-2 y MH11) · pasos (número del teléfono) o minutos de caminata · "qué comí → cómo me cayó" si hay molestias (FUN-3, 07 §F.8; de ahí salen las listas "Me cae bien" y "Para probar distinto") · las 2 preguntas antes de dormir (H11): "Hoy, ¿hiciste algo por tu para qué?" y "¿Cómo te trataste hoy?". El ánimo de 0 a 10 va una vez por semana en "Tu lunes".
 - **Peso:** semanal, el lunes, dentro de "Tu lunes" (pesarse diario o semanal da resultados parecidos dentro de un programa [CO48 · ensayo]; quien quiera pesarse diario puede, pesarse no se asoció a malestar [CO49 · asociación]). **Excepción:** si el tamizaje marca conducta alimentaria alterada, la psicóloga decide si se pesa y cómo (ver 06).
 - **Registro detallado (macros y kcal):** 3 días de práctica en **S05** con la herramienta de Lunes y revisión del coach/nutrióloga; repaso en **S11** (1 día); después, **opcional** para quien lo quiera o cuando la nutrióloga lo pida por una razón.
 - **Ejercicio:** tipo, minutos e intensidad en S07 (EJE-4) y luego dentro del registro de fuerza (2–3 veces por semana).
@@ -385,7 +387,7 @@ El protocolo lo escribe `06-seguridad-clinica.md`. Este mapa solo fija dónde se
 |---|---|---|---|
 | **D1** | Duración y ritmo (abierta 6) | A: S0 + 12 semanas + consolidación quincenal + mantenimiento mensual, 5 lecciones/semana · B: núcleo de 16 semanas · C: 12 semanas con 3 lecciones/semana | **A.** Da la intensidad del inicio, mide a 12 semanas y no suelta a la persona antes del año |
 | **D2** | Cuánto registro (abierta 5) | A: completo diario · B: base mínimo + peso semanal + macros/kcal como habilidad en S05 y S11, luego opcional · C: solo base | **B.** Cumple tu objetivo de macros y kcal sin cargar 12 semanas |
-| **D3** | Minutos de caminata (abierta 4) | A: 40 min diarios para todos desde el inicio · B: **escalera de 07 §H.4**: línea base en S00–S01; desde S02, 10 min/día; +5 min/día cada semana que cumple ≥5 de 7 días; meta del núcleo 30 min × 5 días (150 min/semana) [EJ13 · ensayo (guía)]; **40 min/día como meta de mantenimiento**; ruta M3 no sube hasta el visto bueno · C: meta semanal flexible en minutos con cualquier aeróbico | **B** (con la flexibilidad de C: cualquier aeróbico moderado cuenta). Respeta tu 40 como meta, pero nadie empieza ahí si hoy camina 10 |
+| **D3** | Minutos de caminata (abierta 4) | A: 40 min diarios para todos desde el inicio · B: **escalera de 07 §H.4**: línea base en S00–S01; desde S02, 10 min/día como acción chica; **desde S04**, +5 min/día cada semana que cumple ≥5 de 7 días; meta del núcleo 30 min × 5 días (150 min/semana) [EJ13 · ensayo (guía)]; **40 min/día como meta de mantenimiento**; ruta M3 no sube hasta el visto bueno · C: meta semanal flexible en minutos con cualquier aeróbico | **B** (con la flexibilidad de C: cualquier aeróbico moderado cuenta). Respeta tu 40 como meta, pero nadie empieza ahí si hoy camina 10 |
 | **D4** | Cómo enseñar "cuánto peso esperar y en cuánto tiempo" (MED-4) | A: sin números; solo la forma de la curva y "pregúntale a tu médico" · **A+: A más un rango general** ("con estos medicamentos, en los estudios la mayoría bajó una parte importante de su peso en más de un año"), **sin nombrar molécula** ni porcentajes por medicamento · B: promedio de los ensayos en % del peso, con tres salvaguardas: (1) solo el promedio **del medicamento que usa la persona** (tarjeta por molécula), nunca dos medicamentos juntos ni comparados; (2) siempre con el dato de vida real, que suele ser menor [CO11 · asociación], y la frase "no es una promesa"; (3) sin fecha personal y nunca en kilos · C: predicción personal con un modelo (lo permite `limites.md` §4 a futuro) | **B con sus tres salvaguardas, revisada por el médico.** Tu nota pide que la persona sepa qué puede lograr; Macklin (H6) sugiere no dar porcentajes, pero `limites.md` permite informar con fuente. Si prefieres menos riesgo, **A+**. C queda para después del piloto |
 | **D5** | ¿Aceptamos la entrada "lo dejé / en pausa"? | A: sí, con médico tratante identificable · B: no en la cohorte cero; sí después · C: no | **A**, si el tamizaje lo permite. Es justo el grupo con más riesgo de rebote y el que más necesita los hábitos |
 | **D6** | ¿La prueba de dominio frena el avance? | A: nunca frena · B: solo frena en objetivos críticos de seguridad (⚠), que el coach corrige esa semana · C: frena siempre, como Noom | **B.** Sin castigo, pero sin dejar pasar un error de seguridad |

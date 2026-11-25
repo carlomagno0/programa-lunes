@@ -689,8 +689,11 @@ Lunes no habla de dosis. Cuando la persona cuenta que **su médico le indicó un
 | 5 | (Opcional) ¿Algo especial hoy? | Día de cambio indicado por mi médico · Comí rápido · Mucho estrés · Dormí mal · Alcohol |
 
 **Cuándo se usa:**
-- **S02–S05 (descubrir):** en todas las comidas principales, o al menos en las que causaron molestia.
-- **Después:** solo cuando hay molestias, en una semana de cambio indicado por el médico o cuando la persona quiera.
+- **S02 (descubrir):** 4 días completos, en todas las comidas principales.
+- **S03:** solo cuando haya molestia.
+- **Desde S04:** a demanda, escribiendo "molestia" (también en una semana de cambio indicado por el médico o cuando la persona quiera). Igual que `02` S02-R y `04` §2.2.
+
+**Intensidad:** si hubo molestia, "¿qué tan fuerte, del 0 al 10?" con tres botones de un toque: **1–3 leve · 4–6 media · 7–10 fuerte** (escala única de `06` §4; `04` M-RB-05b).
 
 **Cómo se usa (revisión semanal con el coach, 5 minutos):**
 1. El coach o el sistema arma dos listas: **"Me cae bien"** (lo que salió "bien" 2 o más veces) y **"Para probar distinto"** (lo que causó molestia 2 o más veces). Ningún alimento va a una lista de "prohibidos": "para probar distinto" significa probar otra forma (más chico, cocido, más temprano, sin picante).
@@ -782,7 +785,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 
 | Nivel | Para quién | Qué registra | Cuándo |
 |---|---|---|---|
-| **Base** (todos) | Todos | Por comida: "¿hubo proteína? sí/no"; vasos de agua al día; síntoma con un toque (F.8) | Diario, <1 min |
+| **Base** (todos) | Todos | Por comida: "¿hubo proteína? sí/no"; vasos de agua al día; síntoma con un toque (F.8: diario en S02–S03, después a demanda) | Diario, <1 min |
 | **Práctica de 3 días** (todos, una vez) | Todos, en S05 | Todo lo que come y toma en 3 días (2 entre semana + 1 de fin de semana), con foto y medidas caseras (palma, puño, tortillas, pulgar) | Una vez; se puede repetir en mantenimiento |
 | **Opcional detallado** | Quien lo pida y **no** tenga señales de conducta alimentaria alterada | Proteína en gramos y kcal aproximadas, con tabla que valide la nutrióloga | Cuando quiera |
 
@@ -834,7 +837,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 - **Cómo:** plato chico, despacio, sentado, parar en "a gusto", líquidos entre comidas, no acostarse después, ropa floja [NU02 · opinión (consenso)], [NU16 · opinión (revisión, débil)].
 - **Cuándo:** desayuno siempre; no más de 4 horas sin algo con proteína; fibra de día; cena temprano y ligera; más cuidado en los días de cambio indicado por el médico (F.7).
 - **Cómo se enseña:** microlección "Comer con calma" + tarjeta resumen "Qué, cómo y cuándo" que la persona puede guardar.
-- **Cómo se practica:** mini registro F.8 durante 3 semanas y un experimento semanal.
+- **Cómo se practica:** mini registro F.8 (4 días completos en S02; en S03, solo cuando haya molestia; después, a demanda) y un experimento semanal.
 - **Prueba de dominio:** la persona explica qué ajuste le funcionó con su propio síntoma ("si como frijoles de noche me inflamo; ahora los como a mediodía").
 
 ---
@@ -878,7 +881,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 
 ### H.3 Progresión de pasos
 
-> Regla propuesta por Carlo como ejemplo (+300 al cumplir). Es compatible con la evidencia pero **no está probada como regla** → opinión [Carlo 2026-11-19 · decisión de Carlo]; [investigación PubMed §2.2 · opinión]. Debe coincidir con `04-motor-de-habitos.md`.
+> Regla de +300 al cumplir. **No es una decisión de Carlo:** es el ejemplo de `00-empieza-aqui/encargo.md` y el ajuste de Noom de `lo-determinante.md` §5.7. Es compatible con la evidencia pero **no está probada como regla** → [encargo.md · opinión (ejemplo del encargo)] [lo-determinante §5.7 · opinión]; [investigación PubMed §2.2 · opinión]. Debe coincidir con `04-motor-de-habitos.md`.
 
 1. **Línea base (S00–S01):** la persona usa el contador de pasos de su celular o un podómetro **sin cambiar nada**: **7 días en S01, más los días que haya de S00**. Línea base = promedio diario de esos días.
 2. **Primera meta (desde S02, como acción chica):** línea base **+300 pasos/día** de promedio. La lección de caminata llega en S04.
@@ -1082,7 +1085,7 @@ Cada una con opciones y mi recomendación. Lo marcado como **recomendada** sigue
 - (c) Calcularlas desde Lunes con tablas (s/d de una tabla validada en el repo; no recomendado).
 
 **I-6. Techo y ritmo de pasos.**
-- (a) +300 por semana al cumplir 5 de 7 días, techo 8,000 (≥60 años) / 10,000 (<60) — **recomendada** (tu regla + el techo de la evidencia).
+- (a) +300 por semana al cumplir 5 de 7 días, techo 8,000 (≥60 años) / 10,000 (<60) — **recomendada** (el ejemplo del encargo + el techo de la evidencia).
 - (b) Igual, pero +500 para quien arranca con <3,000 pasos, para acercarse más al techo en 12 semanas (más rápido; no probado).
 - (c) Meta fija para todos (7,000) sin progresión (simple, pero ignora la línea base).
 

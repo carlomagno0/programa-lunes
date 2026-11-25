@@ -326,7 +326,7 @@ Carlo pide **registrar** peso, composición corporal, sueño, ánimo y calidad d
 
 Semanas del núcleo **de cada persona**. Fechas para la cohorte cero (S00 = 14-dic-2026) y la de pago (S00 = 25-ene-2027).
 
-**Continuo (todas las semanas desde que se enciende, `04` §2.2):** registro base (pasos desde S00; preguntas nocturnas desde S01; molestias desde S02; proteína y agua desde S03; fuerza desde S04) · registro semanal en "Tu lunes" (peso, ánimo 0–10, sueño, medicamento RS-6, conducta alimentaria RS-7) · semanas con su acción · alertas, derivaciones y tiempos · minutos de coach · componentes entregados.
+**Continuo (todas las semanas desde que se enciende, `04` §2.2):** registro base (pasos desde S00; preguntas nocturnas desde S01; molestias desde S02 (diario en S02–S03; desde S04, a demanda con la palabra "molestia"); proteína y agua desde S03; fuerza desde S04) · registro semanal en "Tu lunes" (peso, ánimo 0–10, sueño, medicamento RS-6, conducta alimentaria RS-7) · semanas con su acción · alertas, derivaciones y tiempos · minutos de coach · componentes entregados.
 
 | Semana | Cohorte cero | Cohorte de pago | Qué se mide además (puntual) | Quién |
 |---|---|---|---|---|

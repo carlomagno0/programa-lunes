@@ -28,7 +28,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nut
 | **Objetivos** | `E` = se enseña · `C` = se comprueba (IDs del mapa) |
 | **Sxx-R "Tu lunes"** | Ritual del lunes: revisión de la semana, **ánimo de 0 a 10** (desde S01), repaso, plan, frase si-entonces y mensaje del coach. En S04-R, S08-R y S12-R lleva además el **tamizaje breve de ánimo y conducta alimentaria** (06 §2.1) |
 | **Sxx-L1…L5** | L1 = lunes (después del ritual); L2–L5 = martes a viernes. Cada una ~5 min, en 3 niveles (una línea / 2 min / a fondo) |
-| **Acción principal** | La única acción que cuenta para la semana. Si solo hace esto, la semana va bien. La constancia se cuenta en positivo como "semanas con tu acción"; para la persona se llama **"Lunes que sí"** (propuesta MH1 de 04). No hay rachas que se pierden |
+| **Acción principal** | La única acción que cuenta para la semana. Si solo hace esto, la semana va bien. La constancia se cuenta en positivo como "semanas con tu acción"; para la persona se muestra como **{nombre de constancia}** (variable; propuesta MH1 de 04: "Lunes que sí", sin decidir). No hay rachas que se pierden |
 | **Si te da tiempo** | Acciones extra, opcionales, sin consecuencia si no se hacen |
 | **Fin de semana** | Sábado y domingo no hay lección nueva; solo esta acción |
 | **Tiempo estimado** | Minutos aproximados en la semana: lecciones (~25) + ritual (~10) + acción principal. El registro base diario (≤1 min/día) va aparte. Estimación de diseño, s/d; se mide la carga real en 08 |
@@ -48,7 +48,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nut
 
 **"Cuándo pedir ayuda":** toda lección emocional y toda lección de síntomas o del medicamento cierra con el bloque estándar de 06 §9.2 (emocional) o §9.3 (síntomas y medicamento). Se marca *(cierra con ayuda)*.
 
-**Pasos y caminata (alineado con 07 §H.3–H.4):** línea base de pasos en S00–S01 sin cambiar nada; **primera meta desde S02-R**, como acción chica del motor de hábitos: **+300 pasos/día** o **10 min/día de caminata** (una sola métrica, la que elija). Sube +300 pasos o +5 min/día cada semana que cumple ≥5 de 7 días. **Meta del núcleo:** 30 min × 5 días (150 min/semana). **Meta de mantenimiento:** 40 min/día. La lección de caminata y la primera fuerza siguen en S04. Ruta M3: no sube hasta el visto bueno de su médico.
+**Pasos y caminata (alineado con 07 §H.3–H.4):** línea base de pasos en S00–S01 sin cambiar nada; **primera meta desde S02-R**, como acción chica del motor de hábitos: **+300 pasos/día** o **10 min/día de caminata** (una sola métrica, la que elija). Los pasos suben +300 cada semana que cumple ≥5 de 7 días; los minutos se quedan en 10 min/día en S02–S03 y, **desde S04** (lección de caminata), suben +5 min/día cada semana que cumple ≥5 de 7 días. El +300 es el ejemplo del encargo y un ajuste de Noom, no una decisión de Carlo [encargo.md · opinión (ejemplo del encargo)] [lo-determinante §5.7 · opinión]. **Meta del núcleo:** 30 min × 5 días (150 min/semana). **Meta de mantenimiento:** 40 min/día. La lección de caminata y la primera fuerza siguen en S04. Ruta M3: no sube hasta el visto bueno de su médico.
 
 ---
 
@@ -65,7 +65,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nut
 | S06 | Construir | Hambre del cuerpo, hambre de la emoción | Entender · Hacer · Volver | NUT-1, TRA-2 | NUT-1 | ~45 min |
 | S07 | Construir | Planear, comprar y leer etiquetas | Hacer | NUT-3, NUT-5, EJE-4, FUN-2, FUN-4 | NUT-5, EJE-4 | ~60 min |
 | S08 | Construir | La mesa mexicana: fiestas, familia y pensamientos de permiso | Querer · Volver | TRA-1 | EJE-1, EJE-2, pensamientos de permiso | ~45 min |
-| S09 | Sostener | La meseta y tu mejor peso | Entender · Querer | MED-4, PRO-2, PRO-5, PRO-6, TRA-3, EJE-5 | MED-4, PRO-2, TRA-3 | ~50 min |
+| S09 | Sostener | La meseta y tu peso de equilibrio | Entender · Querer | MED-4, PRO-2, PRO-5, PRO-6, TRA-3, EJE-5 | MED-4, PRO-2, TRA-3 | ~50 min |
 | S10 | Sostener | Sueño, estrés y ánimo | Entender · Hacer | PRO-3, PRO-4, TRA-2 | PRO-3, PRO-4, TRA-2 | ~45 min |
 | S11 | Sostener | Tu movimiento y tu comida, a tu manera | Hacer · Querer | EJE-1, NUT-3, NUT-7, NUT-4 (repaso), EJE-5 | NUT-3, NUT-7, EJE-1 | ~55 min |
 | S12 | Sostener | Días difíciles, cambios en el tratamiento y lo que sigue | Volver · Querer | MED-6, TRA-1, TRA-4 | MED-6, TRA-1, TRA-4, EJE-2, EJE-5, PRO-5, PRO-6, rúbrica final | ~55 min |
@@ -111,17 +111,17 @@ Pesa más **Entender**. Al cerrar la fase la persona entiende su enfermedad y su
 ### S01 · Es una enfermedad, y tienes un para qué
 
 - **Fase / verbos:** Arranque · Entender, Querer.
-- **Propósito:** cambiar la historia de "me pasa por floja" por una explicación médica, antes que cualquier otra cosa, y encontrar un motivo propio para seguir [CO60 · asociación] [CO42 · ensayo] [CO65 · marco].
+- **Propósito:** cambiar la historia de "me pasa por floja" por una explicación médica, antes que cualquier otra cosa, y encontrar un motivo propio para seguir [CO60 · asociación] [CO42 · ensayo] [CO65 · opinión].
 - **Objetivos:** E: MED-5, MED-4 (la forma de la curva), EJE-3, PRO-1, TRA-1 (señal de alerta), TRA-2. C: MED-5.
 - **S01-R "Tu lunes" (el primero):** cómo funciona el ritual; elegir su día y hora; primer pesaje; primer **ánimo de 0 a 10** (desde aquí, cada lunes); **su señal de alerta** ("si dejo de entrar 3 días, mi coach me escribe y yo le aviso a ___") y cómo pedir ayuda. Frase si-entonces de arranque: *"Si me lavo los dientes en la noche, entonces contesto mis dos preguntas"*.
 
 | ID | Título | Idea central |
 |---|---|---|
 | S01-L1 | Es una enfermedad, y no es tu culpa | La obesidad es una enfermedad crónica en la que el cuerpo defiende su peso; no es falta de voluntad, y hay cosas concretas que sí dependen de ti. *(cierra con ayuda)* [ME01 · opinión (consenso)] [CO61 · opinión (consenso)] |
-| S01-L2 | Tres fuerzas detrás de tu hambre | Un cuerpo que defiende su peso, antojos aprendidos por repetición y una parte que decide, y que funciona mejor con un plan; tu medicamento baja en parte las dos primeras y los hábitos fortalecen la tercera. [ME39 · asociación] [NU09 · ensayo] |
+| S01-L2 | Tu hambre tiene tres partes | **El guardián** (un cuerpo que defiende su peso), **la costumbre** (antojos aprendidos por repetición) y **el volante** (la parte que decide), y que funciona mejor con un plan; tu medicamento baja en parte las dos primeras y los hábitos fortalecen la tercera. [ME39 · asociación] [NU09 · ensayo] |
 | S01-L3 | Qué hace tu medicamento (y qué no) | Actúa sobre el apetito y la saciedad mientras lo usas; no "quema grasa" ni enseña a comer; la dosis y los cambios son de tu médico. *(cierra con ayuda)* [ME02 · opinión] [NU10 · ensayo] |
 | S01-L4 | La curva real | El peso baja más al principio, luego se frena y se estabiliza; habrá semanas sin cambio y no significan que falló; lo que esperar en tu caso lo platicas con tu médico. [ME65 · opinión] [N24 · asociación] |
-| S01-L5 | Tu para qué | Pregúntate "¿y eso para qué?" hasta llegar a algo que de verdad te importe; escríbelo con tus palabras ("Lo hago para poder ___"). [CO65 · marco] [CO41 · ensayo] |
+| S01-L5 | Tu para qué | Completa con tus palabras "Lo hago para poder ___" y ponle una escena concreta de tu vida (cómo se vería un sábado cualquiera). [CO65 · opinión] [CO41 · ensayo] |
 
 - **Acción principal:** contestar cada noche las **dos preguntas de la noche** del motor de hábitos (04): *"Hoy, ¿hiciste algo por tu para qué?"* y *"¿Cómo te trataste hoy?"*. Seguir la línea base de pasos (sin meta todavía).
 - **Si te da tiempo:** guardar su "para qué" donde lo vea (fondo del celular, el refri).
@@ -139,7 +139,7 @@ Pesa más **Entender**. Al cerrar la fase la persona entiende su enfermedad y su
 - **Fase / verbos:** Arranque · Entender, Hacer.
 - **Propósito:** que la persona sepa qué molestias son esperables y qué hacer, distinga sin dudar un foco rojo y se aplique su medicamento como dicen el instructivo oficial y su médico. Los efectos secundarios son la segunda causa de abandono [CO10 · asociación]. Empieza "proteína primero" en la forma de comer con molestias.
 - **Objetivos:** E: MED-1, MED-2, MED-3, NUT-6 (primera parte), FUN-3, EJE-2 (meta chica). C: MED-1 ⚠, MED-2 ⚠, MED-3 ⚠.
-- **S02-R "Tu lunes":** "¿Cómo se ha sentido tu cuerpo esta semana?". Se instala el **registro "qué comí → cómo me cayó"** (FUN-3; formato de 07 §F.8, ver 04). Con el promedio de la línea base, **primera meta chica del motor**: +300 pasos/día o 10 min/día de caminata (ruta M3: camina como ya lo hacía). Frase si-entonces: *"Si siento náusea después de comer, entonces lo anoto con lo que comí"*.
+- **S02-R "Tu lunes":** "¿Cómo se ha sentido tu cuerpo esta semana?". Se instala el **registro "qué comí → cómo me cayó"** (FUN-3; formato de 07 §F.8, ver 04): **4 días completos en S02**; en S03, solo cuando haya molestia; después, a demanda con la palabra "molestia". Con el promedio de la línea base, **primera meta chica del motor**: +300 pasos/día o 10 min/día de caminata (ruta M3: camina como ya lo hacía). Frase si-entonces: *"Si siento náusea después de comer, entonces lo anoto con lo que comí"*.
 
 | ID | Título | Idea central |
 |---|---|---|
@@ -199,8 +199,8 @@ Pesa más **Entender**. Al cerrar la fase la persona entiende su enfermedad y su
 
 | ID | Título | Idea central |
 |---|---|---|
-| S04-L1 | Por qué moverte importa más con tu medicamento | Cuida tu músculo y tus huesos mientras bajas, te ayuda a sostener lo logrado si el tratamiento cambia y mejora tu ánimo; no es para "quemar" lo que comiste. [EJ02 · ensayo] [EJ03 · ensayo] [EJ18 · ensayo] |
-| S04-L2 | Tu escalera de caminata | Empezaste con +300 pasos o 10 min al día; cada semana que cumples 5 de 7 días subes un escalón (+300 pasos o +5 min); la meta del núcleo es 30 min, 5 días; 10 minutos aquí y allá también cuentan. [EJ13 · ensayo (guía)] [NU04 · ensayo (guía)] [EJ25 · asociación] |
+| S04-L1 | Por qué moverte importa más con tu medicamento | Cuida tu músculo y tus huesos mientras bajas, te ayuda a sostener lo logrado si el tratamiento cambia y mejora cómo te sientes y tu calidad de vida; no es para "quemar" lo que comiste. [EJ02 · ensayo] [EJ03 · ensayo] [EJ18 · ensayo] |
+| S04-L2 | Tu escalera de caminata | Empezaste con +300 pasos o 10 min al día; cada semana que cumples 5 de 7 días subes un escalón (+300 pasos; en minutos, +5 min desde esta semana); la meta del núcleo es 30 min, 5 días; 10 minutos aquí y allá también cuentan. [EJ13 · ensayo (guía)] [NU04 · ensayo (guía)] [EJ25 · asociación] |
 | S04-L3 | Tu primera rutina de fuerza en casa | Nivel 1 de 07 §H.5 (silla, pared, bolsa del mandado, escalón), 2 veces esta semana, según tu ruta de movimiento. [EJ15 · ensayo] [NU02 · opinión (consenso)] [EJ27 · opinión (consenso)] |
 | S04-L4 | La báscula como brújula, no como juez | Una pesada no dice nada; mira la tendencia de varias semanas, mismo día y condiciones; si pesarte te hace daño, dilo y lo cambiamos. [CO48 · ensayo] [CO49 · asociación] |
 | S04-L5 | Tu tratamiento también se planea | Lleva 3 preguntas a tu consulta; anticipa con tiempo el costo y el abasto de tu siguiente pluma y platícalo con tu médico antes de quedarte sin medicamento; en viajes, sigue tu instructivo; compra solo con receta. *(cierra con ayuda)* [CO10 · asociación] [CO08 · asociación] [RG01 · regulatorio] |
@@ -269,7 +269,7 @@ Pesa más **Hacer**. Al cerrar la fase la persona arma su Plato de 4, planea su 
 | S06-L1 | Dos hambres distintas | El hambre del cuerpo crece poco a poco y casi cualquier comida la calma; el antojo llega de golpe, pide algo específico y aparece en ciertos lugares, horas o emociones. [CO18 · ensayo]; la descripción de las dos hambres es s/d: revisar con psicóloga |
 | S06-L2 | Tu mapa de antojos | Cuándo, dónde, con quién y haciendo qué aparece el antojo, y desde cuándo te pasa: el café con pan de la tarde, la tiendita de camino a casa, la noche frente a la tele. [CO38 · opinión] [CO37 · opinión] |
 | S06-L3 | El antojo es una ola | Sube, llega arriba y baja; primero aprendes a nombrarlo ("esto es antojo"); después, a veces, a esperar a que baje; no tienes que ganar siempre. [CO41 · ensayo] [CO42 · ensayo] |
-| S06-L4 | Tres preguntas antes de decidir | "¿Es mi cuerpo o es el momento?", "¿Esto me acerca a mi para qué?", "¿Qué más me haría sentir mejor ahora?" (preguntas propias de Lunes, con tarjeta fija en WhatsApp). [CO41 · ensayo] |
+| S06-L4 | Tres preguntas antes de decidir | "¿Es mi cuerpo o es el momento?", "¿Esto es lo que quiero para mí hoy?", "¿Qué más me haría sentir mejor ahora?" (preguntas propias de Lunes, con tarjeta fija en WhatsApp). [CO41 · ensayo] |
 | S06-L5 | Comer por emoción no es fracasar | Todos comemos por emoción a veces y sentir culpa por tener hambre no ayuda; si sientes que pierdes el control, comes a escondidas o mucho de golpe, eso merece ayuda de una psicóloga. *(cierra con ayuda)* [CO18 · ensayo] [CO19 · ensayo] |
 
 - **Acción principal:** contestar el **mapa de antojos 4 días** (preguntas cortas por WhatsApp, ~2 min/día).
@@ -351,7 +351,7 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
 
 **Hilo de las cuatro fases: "4 semanas, 4 pruebas" (07 §H.8).** En S09-R la persona elige hasta 4 actividades del menú de 07 (baile, natación, futbol, bici, frontón, tai chi…). Prueba **una por semana** de S09 a S12, de preferencia el fin de semana, y la califica con 3 preguntas: ¿lo disfruté? ¿me dan ganas de repetir? ¿me queda cerca y lo puedo pagar? Se comprueba en S12. Ruta M3 sin visto bueno: las pruebas son de caminata (parque, grupo, mercado).
 
-### S09 · La meseta y tu mejor peso
+### S09 · La meseta y tu peso de equilibrio
 
 - **Fase / verbos:** Sostener · Entender, Querer.
 - **Propósito:** avisar de la meseta antes de que llegue, para que "ya no bajo" no termine en abandono o en comer cada vez menos. Cambiar la meta de kilos por **el peso que tu cuerpo sostiene con hábitos que sí puedes vivir** [ME65 · opinión] [ME66 · ensayo] [N24 · asociación].
@@ -362,7 +362,7 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
 |---|---|---|
 | S09-L1 | Por qué el peso se frena | Al bajar, tu cuerpo pide más comida y gasta un poco menos para defender su peso; tu medicamento frena ese empuje solo en parte; cualquier forma de bajar llega tarde o temprano a un nuevo equilibrio. [ME65 · opinión] [ME66 · ensayo] [ME68 · ensayo] |
 | S09-L2 | Meseta no es fracaso | Es lo esperado cuando el cuerpo llega a un nuevo equilibrio; revisa proteína, fuerza, pasos y sueño; no comas cada vez menos ni cambies tu medicamento por tu cuenta. [ME69 · ensayo] |
-| S09-L3 | Tu mejor peso | El peso que tu cuerpo sostiene con hábitos que sí puedes vivir importa más que un número que leíste. Si Carlo elige D4-B: la persona ve **solo** el promedio de los estudios del medicamento que usa (tarjeta por molécula, nunca dos juntos), siempre con el dato de que en la vida real suele ser menos y con "no es una promesa", y sin fecha para ella. [CO11 · asociación] [N24 · asociación]; fuente de cada tarjeta por molécula: en el guion |
+| S09-L3 | Tu peso de equilibrio | El peso que tu cuerpo sostiene con hábitos que sí puedes vivir importa más que un número que leíste. Si Carlo elige D4-B: la persona ve **solo** el promedio de los estudios del medicamento que usa (tarjeta por molécula, nunca dos juntos), siempre con el dato de que en la vida real suele ser menor y con "no es una promesa", y sin fecha para ella. [CO11 · asociación] [N24 · asociación]; fuente de cada tarjeta por molécula: en el guion |
 | S09-L4 | Más allá de la báscula | Cintura, fuerza, energía, cómo te queda la ropa, tus estudios y tu calidad de vida también son progreso; cómo medirte la cintura con el procedimiento de Lunes. [NU31 · asociación] [EJ18 · ensayo]; procedimiento casero: s/d, lo define el médico |
 | S09-L5 | Lleva tu meseta a tu consulta (sin pedir dosis) | Describe tu apetito con palabras concretas (a qué hora regresa el antojo, dónde, cuánto dura) y lleva tus preguntas; cualquier decisión sobre tu medicamento es de tu médico. [CO27 · ensayo] |
 
@@ -451,7 +451,7 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
 | S12-L2 | Si tu médico cambia o pausa tu tratamiento: tu plan | Qué hábitos te sostienen (proteína, fuerza, caminata, registro, ritual), repetir tu mapa de antojos y avisar a tu coach; un cambio indicado por tu médico es apego, no fracaso. [EJ02 · ensayo] [CO11 · asociación] |
 | S12-L3 | Tu plan para los días difíciles | Tus señales tempranas (dejar de pesarte, saltarte comidas, fines de semana largos), qué haces y a quién avisas; si el costo o el abasto amenazan tu siguiente pluma, platícalo con tu médico antes de quedarte sin medicamento. *(cierra con ayuda)* [CO58 · asociación] [CO10 · asociación] |
 | S12-L4 | Lo que ya es tuyo | Qué conductas ya te salen solas y cuáles todavía cuestan; el miedo al rebote y lo que sí depende de ti. *(cierra con ayuda)* [CO30 · ensayo] [CO39 · ensayo] [CO59 · asociación] |
-| S12-L5 | Lo que sigue | Cómo cambia el ritmo (tu lunes sigue, tu coach cada 15 días); celebrar lo logrado sin hablar de kilos; tu para qué, revisado. [CO65 · marco] |
+| S12-L5 | Lo que sigue | Cómo cambia el ritmo (tu lunes sigue, tu coach cada 15 días); celebrar lo logrado sin hablar de kilos; tu para qué, revisado. [CO65 · opinión] |
 
 - **Acción principal:** escribir su **plan de días difíciles y "si algo cambia"** (costo, abasto, pausa o cambio indicado por su médico, viaje), ~20 min.
 - **Si te da tiempo:** releer y ajustar "mi para qué"; celebrar a su manera lo logrado en 12 semanas.
