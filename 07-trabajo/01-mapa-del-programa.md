@@ -1,6 +1,6 @@
 # Mapa del programa Lunes
 
-Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-11-24 (versión 2, con cambios del revisor)
+Estado: `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-11-24 (versión 2, con cambios del revisor)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Este mapa decide la forma del programa. Todo lo que toca medicamento, síntomas y focos rojos lo revisa el médico; lo de comida, la nutrióloga con cédula; lo de emociones, hambre emocional y pensamientos, la psicóloga con cédula. No es contenido para pacientes.
 >

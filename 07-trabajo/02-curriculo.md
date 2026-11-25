@@ -1,6 +1,6 @@
 # Currículo del programa Lunes
 
-Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-11-24 (versión 2, con cambios del revisor)
+Estado: `listo para revisión de Carlo` · contenido clínico, nutricional y psicológico `pendiente de revisión profesional` · Fecha: 2026-11-24 (versión 2, con cambios del revisor)
 
 > **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Cada semana dice quién la revisa. Nada de esto es contenido final para pacientes: son el propósito, los títulos y la idea central de cada lección. Los guiones van en `03-lecciones/`.
 >
