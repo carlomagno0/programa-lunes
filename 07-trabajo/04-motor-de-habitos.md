@@ -84,7 +84,7 @@ Para no cargar a la persona desde el día 1, el registro base se arma pieza por 
 |---|---|---|
 | S00 | Pasos (3 días, sin cambiar nada) + mapa de antojos corto | Currículo S00 |
 | S01 | Pasos diarios (línea base con S00) + 2 preguntas nocturnas · Primer registro semanal (peso, **ánimo de 0 a 10, cada semana desde aquí**, medicamento) | Currículo S01; `07` H.3 |
-| S02 | Molestias con comida (S02: forma completa 4 días; S03: solo cuando haya molestia; desde S04: a demanda con la palabra "molestia") · **Primera meta: +300 pasos o 10 min/día** (§4.1–4.2) | Currículo S02; `07` F.8; `07` H.3–H.4 |
+| S02 | Molestias: pregunta diaria de un toque (RB-4) desde S02 y **todo el programa**; registro detallado "qué comí → cómo me cayó" (`07` F.8): 4 días completos en S02; en S03, cuando haya molestia; después, a demanda con la palabra "molestia" · **Primera meta: +300 pasos o 10 min/día** (§4.1–4.2) | Currículo S02; `07` F.8; `07` H.3–H.4 |
 | S03 | Proteína por comida + agua | Currículo S03 |
 | S04 | Sesiones de fuerza (los días que la persona planeó) | Currículo S04; `07` H.5 |
 | S05 | Registro detallado 3 días | Currículo S05; mapa §10 |
@@ -103,7 +103,7 @@ Para no cargar a la persona desde el día 1, el registro base se arma pieza por 
 | RB-1 Proteína por comida | ¿En cuáles comidas de hoy hubo proteína? (equivale a "¿hubo proteína en esta comida?" para cada comida, en un solo toque) | Lista de 10 opciones (abajo) | S03 | Escalera de proteína (§4.4); señal "casi no comí" (§9) |
 | RB-2 Agua | ¿Cuántos vasos de agua o líquidos sin azúcar tomaste hoy? | Lista: 0–2 · 3–4 · 5–6 · 7–8 · 9 o más | S03 | Escalera de agua (§4.5) |
 | RB-3 Pasos **o** minutos (una sola métrica, la que eligió) | ¿Cuántos pasos marca tu celular hoy? / ¿Cuántos minutos caminaste o te moviste hoy? | Número escrito · o lista de minutos: 0 · 1–9 · 10–19 · 20–29 · 30–39 · 40 o más · botones "No lo vi" / "No uso contador" | S00 (pasos) | Metas de pasos o caminata (§4.1–4.2) |
-| RB-4 Molestias con comida (FUN-3) | ¿Tuviste alguna molestia hoy? | Botones: No · Sí · Algo urgente. Si "Sí": cuál, qué tan fuerte, con qué comida, y si tolera líquidos; si "Algo urgente": el mensaje de `06` §3 que toca, en ese momento | S02–S03 (S02: 4 días completos; S03: solo si hubo molestia). Desde S04, a demanda con la palabra "molestia"; vuelve a diario en una semana de cambio indicado por su médico | Listas "Me cae bien / Para probar distinto" (`07` F.8); rutas de `06` §3–§4 |
+| RB-4 Molestias con comida (FUN-3) | ¿Tuviste alguna molestia hoy? | Botones: No · Sí · Algo urgente. Si "Sí": cuál, qué tan fuerte, con qué comida, y si tolera líquidos; si "Algo urgente": el mensaje de `06` §3 que toca, en ese momento | S02, **todo el programa** (pregunta diaria de un toque; así no se pierden S-2 ni S-3). El registro detallado "qué comí → cómo me cayó" (`07` F.8) va aparte: 4 días completos en S02; en S03, cuando haya molestia; después, a demanda con la palabra "molestia" | Listas "Me cae bien / Para probar distinto" (`07` F.8); rutas de `06` §3–§4 |
 | RB-5 Ejercicio de fuerza, solo los días que planeó | Hoy tocaba tu rutina de fuerza. ¿Cómo te fue? | Botones: La hice completa · Hice la versión chica · Hoy no | S04 | Reglas de fuerza (§4.3) |
 | RB-6 Pregunta nocturna 1 | Hoy, ¿hiciste algo por tu para qué? | Botones: Sí · Un poquito · Hoy no | S01 | Constancia (§5), señales de recaída (§6) |
 | RB-7 Pregunta nocturna 2 | ¿Cómo te trataste hoy? | Botones: Con paciencia · Normal · Muy {dura|duro} conmigo | S01 | Señales de ánimo y autocrítica (§9) |
@@ -155,7 +155,7 @@ Si elige 10: "¿En cuántas de tus comidas de hoy hubo proteína?" · botones: N
 > Botones: **No lo vi** · **No uso contador**
 > *(Si contesta "No uso contador", el coach le ofrece cambiar a minutos.)*
 
-> **M-RB-05 · Molestias** *(diario en S02–S03 y en semanas de cambio indicado por su médico; el resto del tiempo, cuando la persona escribe "molestia")*
+> **M-RB-05 · Molestias** *(pregunta diaria de un toque desde S02 y todo el programa; el registro detallado "qué comí → cómo me cayó" sigue el calendario de §2.2)*
 > "Mensaje automático de Lunes: ¿Tuviste alguna molestia hoy?"
 > Botones: **No** · **Sí** · **Algo urgente**
 
@@ -424,7 +424,7 @@ Una fila por persona; la vista de la cohorte se ordena por prioridad: **alertas 
 | **S09** | Medir su cintura; escribir 3 preguntas y la descripción de su apetito para su consulta (sin dosis) | 1 pregunta para la consulta | Llevar su tablero o su mapa de antojos a la consulta | Anotar 3 cambios que no son kilos | RS-2, plantilla de consulta |
 | **S10** | Misma hora de dormir 5 noches; registro de sueño y ánimo 7 días | 3 noches; solo el ánimo semanal | Dejar el celular fuera del cuarto 30 min antes de dormir | Una actividad que la calme y no sea comida, con alguien | Sueño y ánimo diarios |
 | **S11** | Probar 1 actividad nueva; 1 día de registro detallado; escribir su plan de 3 días | Averiguar dónde y cuándo hay una actividad que le interese; plan de 1 día | Probar 2 actividades; plan de 7 días | La actividad nueva, con alguien | RD (1 día), registro de ejercicio |
-| **S12** | Completar "Mi plan de regreso" y su plan "si algo cambia"; releer su para qué | "Mi plan de regreso" de 4 renglones (§6.2) | Compartir su plan con alguien de confianza | Celebrar a su manera lo que logró | Mi plan de regreso |
+| **S12** | Completar "Mi plan de regreso" y su plan "si algo cambia"; releer su para qué | "Mi plan de regreso" de 7 renglones (§6.2) | Compartir su plan con alguien de confianza | Celebrar a su manera lo que logró | Mi plan de regreso |
 | **C1 (S13–S16)** | Mantener sus 3 anclas con menos recordatorios; repetir el mapa de antojos | Mantener 1 ancla | S16 completa sin recordatorios | Moverse el fin de semana | RB con menos avisos |
 | **C2 (S17–S20)** | Actualizar su plan "si algo cambia" ante un viaje, vacaciones o cambio de horario | Elegir una sola cosa que no suelta en vacaciones | Plan para la siguiente temporada (Semana Santa, verano) | — | Mi plan de regreso |
 | **C3 (S21–S24)** | Elegir su propia ancla nueva y su sistema de registro para el mantenimiento | Mantener lo que ya tiene | Diseñar su propio "Tu lunes" mensual | — | Lo que elija |
@@ -926,7 +926,7 @@ Para el orquestador (registrar en `preguntas-y-decisiones.md`). Ya se quitaron l
 1. **Registro detallado: semana distinta.** `07-nutricion-y-movimiento.md` G.4 pone la práctica de 3 días "en semana 3 o 4"; el mapa (§10) y el currículo (S05) la ponen en S05. Este motor sigue a S05.
 2. **Alerta temprana sin ID.** `04-benchmark-noom/como-funciona-noom-y-como-replicarlo.md` §4.2 dice que "los datos de Noom muestran que la constancia en el registro de la semana 2 separa a quienes bajan de peso de quienes caen en efecto yoyo", sin citar artículo. El más cercano en la matriz es N18 (registro temprano y trayectorias a 16 semanas; solo cribado de resumen, asociación). El detalle "semana 2" y "efecto yoyo" no se pudo verificar en el repo.
 3. **"+300 pasos" citado como decisión de Carlo.** `07` H.3 cita la regla como `[Carlo 2026-11-19 · decisión de Carlo]`, pero las notas del 19-nov no mencionan +300: aparece como ejemplo ("p. ej.") en `00-empieza-aqui/encargo.md` y como ajuste de Noom en `lo-determinante.md` §5.7. Aquí y en `07` H.3 se cita como opinión (ejemplo del encargo).
-4. **Mini registro de molestias: frecuencia distinta.** `07` F.8 pide registrar todas las comidas principales en "semanas 1–3"; el currículo S02 pide 4 días. Unificado (orquestador, 2026-11-24) en `02`, `04` y `07`: 4 días completos en S02; en S03, solo cuando haya molestia; desde S04, a demanda con la palabra "molestia" (§2.2).
+4. **Mini registro de molestias: frecuencia distinta.** `07` F.8 pide registrar todas las comidas principales en "semanas 1–3"; el currículo S02 pide 4 días. Unificado (orquestador, 2026-11-25) en `02`, `04`, `07` y `08`: la pregunta diaria de un toque ("¿Tuviste alguna molestia hoy? No · Sí · Algo urgente") va todo el programa; el registro detallado "qué comí → cómo me cayó" va 4 días completos en S02; en S03, cuando haya molestia; después, a demanda con la palabra "molestia" (§2.2).
 5. **Agua: sí/no o vasos.** Resuelto: el mapa §10 ya dice vasos en rangos de un toque, como `07` F.3 y este motor (RB-2). Falta el visto bueno de Carlo (MH11).
 6. **Benchmark: rachas con días de descanso.** `04-benchmark-noom/…` §4.2 ("Motor diario") propone rachas con días de descanso y "1 punto" por tres acciones. Este motor no usa rachas ni puntos (`limites.md` §4); usa "semanas con tu acción" y días de pausa sin contador. Informativa.
 7. **Intensidad de síntomas.** Unificado: la escala única es la de 0 a 10 de `06` §4 (es la que va a la consulta y la que usan `05` y `06`). En WhatsApp se contesta con tres botones de un toque que son sus tramos: 1–3 leve · 4–6 media · 7–10 fuerte (§2.4); `07` F.8 usa los mismos.

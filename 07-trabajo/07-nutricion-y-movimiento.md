@@ -688,7 +688,7 @@ Lunes no habla de dosis. Cuando la persona cuenta que **su médico le indicó un
 | 4 | ¿Cómo te cayó? (1–2 h después) | Bien · Pesado · Náusea · Agruras · Inflamado o gases · Diarrea · Me dio más hambre · Otro |
 | 5 | (Opcional) ¿Algo especial hoy? | Día de cambio indicado por mi médico · Comí rápido · Mucho estrés · Dormí mal · Alcohol |
 
-**Cuándo se usa:**
+**Cuándo se usa:** la pregunta diaria de un toque ("¿Tuviste alguna molestia hoy? No · Sí · Algo urgente", `04` RB-4) va **todo el programa**. Este registro detallado sigue este calendario:
 - **S02 (descubrir):** 4 días completos, en todas las comidas principales.
 - **S03:** solo cuando haya molestia.
 - **Desde S04:** a demanda, escribiendo "molestia" (también en una semana de cambio indicado por el médico o cuando la persona quiera). Igual que `02` S02-R y `04` §2.2.
@@ -785,7 +785,7 @@ Carlo pide que la persona pueda "llevar un control de los macronutrientes y kcal
 
 | Nivel | Para quién | Qué registra | Cuándo |
 |---|---|---|---|
-| **Base** (todos) | Todos | Por comida: "¿hubo proteína? sí/no"; vasos de agua al día; síntoma con un toque (F.8: diario en S02–S03, después a demanda) | Diario, <1 min |
+| **Base** (todos) | Todos | Por comida: "¿hubo proteína? sí/no"; vasos de agua al día; síntoma con un toque (diario, todo el programa; el registro detallado F.8 sigue su calendario) | Diario, <1 min |
 | **Práctica de 3 días** (todos, una vez) | Todos, en S05 | Todo lo que come y toma en 3 días (2 entre semana + 1 de fin de semana), con foto y medidas caseras (palma, puño, tortillas, pulgar) | Una vez; se puede repetir en mantenimiento |
 | **Opcional detallado** | Quien lo pida y **no** tenga señales de conducta alimentaria alterada | Proteína en gramos y kcal aproximadas, con tabla que valide la nutrióloga | Cuando quiera |
 
