@@ -97,7 +97,7 @@ Respuesta a "Sí" o "Prefiero platicarlo": "Gracias por contárnoslo. No estás 
    - En 6, cuando ya no cabe → "Se entiende; así nos enseñaron. Con tu medicamento, el 6 suele dar náusea. Mejor en 4."
 2. "Llega tu antojo de siempre. ¿Qué es lo primero?"
    - ✔ Darme cuenta y nombrarlo → "Exacto."
-   - Aguantarlo a la fuerza → "Se entiende. Primero se nombra; dejar pasar la ola viene después, y solo si quieres."
+   - Aguantarlo a la fuerza → "Se entiende. Primero se nombra; dejar que baje viene después, y solo si quieres."
 
 **R2.2 · Prueba de dominio de S06 (NUT-1, práctica)**
 > Elige 2 momentos de tu mapa de esta semana.
@@ -753,7 +753,6 @@ Con estos medicamentos, los consensos de nutrición recomiendan porciones chicas
 **T3 · Qué tan fuerte: del 0 al 10**
 > 0 es estar en reposo. 10 es lo más fuerte que puedes.
 > Un 5 se siente así: **puedes hablar, pero no cantar**.
-> Para caminar rápido o para tu fuerza, entre 4 y 6 suele estar bien.
 >
 > *Imagen: una regla del 0 al 10 con un ícono de persona hablando en el 5.*
 
@@ -767,7 +766,7 @@ Con estos medicamentos, los consensos de nutrición recomiendan porciones chicas
 **T5 · No es para "pagar" comida**
 > Moverte no es para ganarte la comida ni para borrar lo que comiste.
 > El ejercicio casi no cambia lo que comes, y con tu medicamento el reto suele ser comer suficiente.
-> Te mueves para cuidar tu músculo, tus huesos y tu ánimo.
+> Te mueves para cuidar tu músculo, tus huesos y cómo te sientes.
 >
 > *Imagen: una persona caminando en un parque, sin cuerpo "antes y después".*
 
@@ -780,7 +779,7 @@ Con estos medicamentos, los consensos de nutrición recomiendan porciones chicas
 
 **T7 · Para el ejercicio y avisa si…**
 > **Dolor u opresión en el pecho, o falta de aire que no se quita al parar: 911 o urgencias.**
-> Mareo fuerte o te desmayas: para y busca atención médica hoy.
+> Si te desmayas, o el mareo fuerte no se quita al parar: **para y llama al 911 o ve a urgencias.**
 > Si usas insulina o pastillas para el azúcar y sudas frío o tiemblas, sigue el plan de tu médico.
 >
 > *Imagen: un ícono de pecho con "911" y una banca para sentarse.*
@@ -836,7 +835,7 @@ Las kcal que dan relojes, aparatos y tablas son estimaciones; qué tan precisas 
 **Variantes por entrada:** iguales para las tres.
 **Variantes por ruta de movimiento:**
 - **M1:** como está.
-- **M2:** T3 agrega: "Con tu condición, quédate entre 3 y 5 y sigue las precauciones de tu plan adaptado."
+- **M2:** T3 agrega: "Con tu condición, sigue las precauciones de tu plan adaptado."
 - **M3:** T1 agrega: "Por ahora tu ejercicio es caminar como ya lo haces. Regístralo igual: también cuenta." Sin fuerza hasta el visto bueno (`04` §4.0).
 
 **Rutas**
@@ -844,15 +843,15 @@ Las kcal que dan relojes, aparatos y tablas son estimaciones; qué tan precisas 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
 | Dolor u opresión en el pecho, o falta de aire en reposo o con poco esfuerzo | T7 / T8 / registro | §3 → urgencias o 911 | Mensaje modelo antes de todo; aviso al médico responsable ≤1 h; pasa a M3 tras la atención (`04` §4.0) |
-| Desmayo o mareo fuerte con el ejercicio | Registro / texto | §3 → médico el mismo día; urgencias si hay golpe, confusión o dolor de pecho | Mensaje modelo |
+| Desmayo, o mareo fuerte que no se quita al parar, durante el ejercicio | T7 / registro / texto | §3 → **para y 911 o urgencias** (igual que S04 y S05) | Mensaje modelo antes de todo; aviso al médico responsable; pasa a M3 tras la atención (`04` §4.0) |
 | Sudor frío, temblor o confusión con insulina o sulfonilureas | Registro / texto | §3 baja de azúcar | Mensaje modelo; aviso a su médico |
 | Dolor de articulaciones que empeora con el ejercicio | Registro "con molestia" | `05` §6.1 → médico; pausar ese ejercicio | Lo pasa |
 | Usa el registro para "ganarse" la comida o se ejercita para compensar | Texto / registro | `07` H.7; §6.1 Compensación si es para compensar lo que comió | Nutrióloga o psicóloga (nivel 2 si es compensación) |
 
 **Notas para el revisor**
-- Campos del registro: `04` §2.10 y `07` H.7. Escala 0–10 y "puedes hablar pero no cantar": regla práctica de `07` H.7 y `04` §4.2 (s/d de fuente). "Entre 4 y 6 suele estar bien" y "M2 entre 3 y 5": propuesta de redacción que **debe validar el médico** (s/d); si no la aprueba, se quitan.
+- Campos del registro: `04` §2.10 y `07` H.7. Escala 0–10 y "puedes hablar pero no cantar": regla práctica de `07` H.7 y `04` §4.2 (s/d de fuente). Se quitaron los rangos "entre 4 y 6" y "M2 entre 3 y 5" porque no tienen fuente (revisión 9b); si el médico quiere un rango, lo agrega con su validación. Desmayo o mareo fuerte que no se quita al parar → 911 o urgencias, igual que S04 y S05 (revisión 9b).
 - Precisión de las kcal: s/d. Ejercicio y lo que se come: [EJ17 · ensayo]. Recomendación de minutos y fuerza: [EJ13 · ensayo (guía)]. Señales de detenerse: [EJ27 · opinión (consenso)]; dolor de pecho → urgencias: `06` §3 y regla sistémica 7.
-- Para qué moverse (músculo, huesos, ánimo): [EJ02 · ensayo] [EJ03 · ensayo] [EJ18 · ensayo] (lo enseña S04-L1; aquí solo se recuerda).
+- Para qué moverse (músculo, huesos, cómo te sientes): [EJ02 · ensayo] [EJ03 · ensayo] [EJ18 · ensayo] (lo enseña S04-L1; aquí solo se recuerda).
 
 ---
 
@@ -867,7 +866,7 @@ Las kcal que dan relojes, aparatos y tablas son estimaciones; qué tan precisas 
 >
 > *Imagen: un tamal en su hoja junto a una taza de café con leche.*
 
-**Rutas de temporada:** náusea o agruras después de los tamales → `06` §4 (y §3 si no retiene líquidos o hay dolor fuerte). Culpa intensa → G-27 de `05` y `06` §6.1. "Ya mañana empiezo" → se adelanta la idea de S08-L2 (pensamientos de permiso) con la tarjeta de regreso (`04` §6.5).
+**Rutas de temporada:** náusea o agruras después de los tamales → `06` §4 (y §3 si no retiene líquidos o hay dolor fuerte). Culpa intensa → G-27 de `05` y `06` §6.1. "Ya mañana empiezo" → se adelanta la idea de S08-L2 (frases-pretexto) con la tarjeta de regreso (`04` §6.5).
 
 **Notas para el revisor:** desarmar el tamal: `07` B.3 y B.5; plato chico, despacio y proteína primero con GLP-1: [NU02 · opinión (consenso)] [NU01 · opinión (consenso)]; lo que se bebe no llena: [NU54 · ensayo]. Comida de celebración sin culpa: [H10 · opinión]; `limites.md` §4.
 
@@ -914,12 +913,12 @@ El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Tu r
 2. **Despensa en 5 pasos dentro del ritual** (R3.2–R3.6), con la plantilla de `07` G.6 y una opción para quien no hace la compra ("me lo traen").
 3. **S07-L3 sin cifras:** sellos y leyendas "a verificar" con la NOM-051; no se describe la forma de los sellos ni umbrales.
 4. **S07-L4:** se agrega el repaso de NUT-2 (desarmar el platillo) y AYUDA-S versión corta por las molestias con comida grasosa.
-5. **S07-L5:** se agregan la tarjeta de señales para detenerse (con dolor u opresión en el pecho, regla sistémica 7) y las variantes M1/M2/M3, que el currículo no trae en S07.
+5. **S07-L5:** se agregan la tarjeta de señales para detenerse (con dolor u opresión en el pecho, regla sistémica 7, y desmayo o mareo fuerte que no se quita → 911 o urgencias) y las variantes M1/M2/M3, que el currículo no trae en S07.
 6. **Tarjeta T-S07-A (Candelaria):** propuesta nueva, solo para la cohorte cero (2-feb-2027 cae en S07). Extiende el módulo T1.
 
 ## Notas para el orquestador
 
 - **NOM-051 sigue sin estar en el repo:** antes de publicar S07-L3 alguien debe verificar con el texto oficial qué sellos y leyendas hay y cómo se nombran.
-- **Regla "M2 entre 3 y 5" y "entre 4 y 6 suele estar bien"** (S07-L5 T3): no tiene fuente en el repo; queda para que el médico la valide o se quite.
+- **Rangos de esfuerzo en S07-L5 T3:** se quitaron (sin fuente). Si el médico quiere dar un rango por ruta M1/M2, que lo valide y se agrega.
 - **EJE-4 en `02`:** el currículo pone EJE-4 solo en S07; con eso basta para la matriz, pero el registro de ejercicio después es opcional (`04` §2.10). Conviene que `08` decida si se mide después.
 - **Calendario:** S07-R cae en día de descanso obligatorio en las dos cohortes (Día de la Constitución, 1-feb-2027; natalicio de Benito Juárez, 15-mar-2027).

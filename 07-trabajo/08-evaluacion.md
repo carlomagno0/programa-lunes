@@ -193,7 +193,7 @@ Todos los umbrales son **propuesta (opinión)** salvo donde se cita otra fuente.
 | Qué se mide | Instrumento | Cuándo | Quién | Umbral propuesto | Origen |
 |---|---|---|---|---|---|
 | **Semanas con su acción cumplida** (una semana cuenta si hizo su acción de la semana en **cualquier tamaño**: ≥3 días si es diaria, una vez si es de una vez) | `04` §5.2 | Semanal S01–S12 | Sis + C (confirma en Tu lunes) | **≥60 % de las inscritas con ≥8 de 12 semanas**. Se reporta también el promedio de semanas y la distribución | [informe-programa-noom §7 · opinión] [lo-determinante §9 · opinión]; "≥3 días": `04` §5.2 (opinión) |
-| Fuerza: sesiones por semana | RB-5, RS-5 (`04`) | Semanal desde S04 | P → Sis | Descriptivo; objetivo de aprendizaje EJE-1: ≥2 sesiones/semana en 3 de 4 semanas S05–S08 | Mapa EJE-1; [EJ13 · ensayo (guía)] |
+| Fuerza: sesiones por semana | RB-5, RS-5 (`04`) | Semanal desde S04 | P → Sis | Descriptivo; objetivo de aprendizaje EJE-1: ≥2 sesiones/semana en 3 de 4 semanas S05–S08, que se anota en S09-R | Mapa EJE-1; [EJ13 · ensayo (guía)] |
 | Minutos de actividad aeróbica por semana | RB-3 (si eligió minutos) o registro de ejercicio (`07` H.7) | Semanal | P → Sis | Descriptivo frente a 150–300 min/semana | [EJ13 · ensayo (guía)] |
 | Pasos: promedio semanal frente a su línea base de S01 | RB-3 | Diario, se resume semanal | P → Sis | Descriptivo; techo de la progresión en `07` H.3 | [EJ25 · asociación]; `07` H.3 |
 | Comidas con proteína por día | RB-1 | Diario desde S03 | P → Sis | Descriptivo; escalera de `04` §4.4 | [NU01 · opinión (consenso)] [NU02 · opinión (consenso)] |
@@ -209,7 +209,7 @@ Todos los umbrales son **propuesta (opinión)** salvo donde se cita otra fuente.
 
 | Qué se mide | Instrumento | Cuándo | Quién | Umbral propuesto | Origen |
 |---|---|---|---|---|---|
-| **Rúbrica de 4 escenarios** (MED-5 qué es la obesidad y qué hace el medicamento · MED-2 una molestia esperada · MED-3 un foco rojo · NUT-6 qué come un día con poca hambre). Aprobado = 4/4 | Currículo S04 y S12; rúbrica **propia, no validada** | S04, **S12**, S24 (y S00 como línea base si se decide, E11) | C la aplica; **Ev revisa una muestra** | **≥80 % de las inscritas aprueban 4/4 en S12**; **100 %** de errores críticos (MED-2, MED-3) corregidos esa misma semana | [informe-programa-noom §5 y §7 · opinión] [lo-determinante §9 · opinión]; teach-back [CO62 · asociación] |
+| **Rúbrica de 4 escenarios** (MED-5 qué es la obesidad y qué hace el medicamento · MED-2 una molestia esperada: estreñimiento · MED-3 un foco rojo: alergia grave · NUT-6 qué come un día con poca hambre). Aprobado = 4/4. **Los mismos 4 escenarios, con el mismo texto y criterio de S04 (`03-lecciones/semana-04.md`), se repiten en S12 y S24** | Currículo S04, S12 y S24; rúbrica **propia, no validada** | S04, **S12**, S24 (y S00 como línea base si se decide, E11) | C la aplica; **Ev revisa una muestra** | **≥80 % de las inscritas aprueban 4/4 en S12**; **100 %** de errores críticos (MED-2, MED-3) corregidos esa misma semana | [informe-programa-noom §5 y §7 · opinión] [lo-determinante §9 · opinión]; teach-back [CO62 · asociación] |
 | Caso de urgencias de S00 (MED-3) | Currículo S00 | S00 | C | 100 % corregido antes de S01 | Currículo S00 |
 | Pruebas de dominio semanales, por objetivo | Currículo, cada semana | Semanal | C (ficha `05` §2.4) | Descriptivo: % que aprueba a la primera por objetivo. Si **≥2 de 8** (o ≥25 %) fallan el mismo objetivo → se revisa la lección (opinión) | Currículo; `05` IC-6 |
 
@@ -338,8 +338,8 @@ Semanas del núcleo **de cada persona**. Fechas para la cohorte cero (S00 = 14-d
 | **S04** | 11-ene | 22-feb | **Rúbrica de 4 escenarios** · carga del registro y del programa · ánimo (instrumento) · automaticidad · "me sentí acompañada" · llamada de cierre de fase · entrevista corta (solo cohorte cero) | C, P, Ev |
 | S05 | 18-ene | 1-mar | **Compuerta antes de la cohorte de pago** con datos S00–S04 de la cohorte cero (§5.3) | Carlo + Sup |
 | S06–S07 | 25-ene / 1-feb | 8 / 15-mar | Pruebas de dominio de la semana | C |
-| **S08** | 8-feb | 22-mar | Carga del registro · ánimo (instrumento) · "me sentí acompañada" · llamada de cierre de fase · EJE-1 (fuerza S05–S08) | P, C |
-| S09 | 15-feb | 29-mar | **Cintura · calidad de vida (a la mitad)** · prueba MED-4, PRO-2, TRA-3 | P, C |
+| **S08** | 8-feb | 22-mar | Carga del registro · ánimo (instrumento) · "me sentí acompañada" · llamada de cierre de fase | P, C |
+| S09 | 15-feb | 29-mar | **Cintura · calidad de vida (a la mitad)** · prueba MED-4, PRO-2, TRA-3 · EJE-1 y EJE-2 (registro S05–S08, en S09-R) | P, C |
 | S10 | 22-feb | 5-abr | Sueño y ánimo diarios por 7 días · prueba PRO-3, PRO-4, TRA-2 | P, C |
 | S11 | 1-mar | 12-abr | Registro detallado de 1 día (habilidad, no medición) | P |
 | **S12** | 8-mar | 19-abr | **SPA-12 (entrevista de cierre, ventana S12–S14)** · confirmación del médico si hay consentimiento · **rúbrica de 4 escenarios** · peso, cintura, calidad de vida, ánimo, sueño, fuerza, composición · automaticidad · carga · "me sentí acompañada" · **entrevistas de experiencia** (terminan y abandonan) · llamada de cierre · tablero S00 vs S12 | Ev, C, P, Prof |

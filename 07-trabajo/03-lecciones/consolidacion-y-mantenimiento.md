@@ -101,7 +101,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | **S21-R** | Agenda la revisión de su plan de comida con la nutrióloga (C3) |
 | **S22-R** | Elige su sistema de registro para mantenimiento. Coach (G-34) |
 | **S23-R** | Elige cómo quiere su "Tu lunes del mes" (ver mantenimiento) |
-| **S24-R** | **Medición a 6 meses:** peso, cintura (RS-2), calidad de vida y lo que fije `08`; tablero S00 · S12 · S24; **rúbrica de 4 escenarios** (`semana-04.md`; ver nota sobre escenarios nuevos); revisión de Mi plan de regreso; RS-8 (carga). Coach (llamada de 15 min si la persona quiere). Tamizaje breve si su tratamiento cambió en C2–C3 y no se hizo |
+| **S24-R** | **Medición a 6 meses:** peso, cintura (RS-2), calidad de vida y lo que fije `08`; tablero S00 · S12 · S24; **rúbrica de 4 escenarios**, los mismos de `semana-04.md` y S12, copiados tal cual; revisión de Mi plan de regreso; RS-8 (carga). Coach (llamada de 15 min si la persona quiere). Tamizaje breve si su tratamiento cambió en C2–C3 y no se hizo |
 
 ### Rutas del ritual de consolidación
 
@@ -442,7 +442,7 @@ Seguir con fuerza de forma progresiva, al menos 2 días por semana, es lo que pi
 
 **Variantes por ruta:** **M2:** sube solo dentro de los niveles 1–2 adaptados. **M3** sin visto bueno: T1–T3 se cambian por "¿Ya tienes tu visto bueno? Si sí, avísale a tu coach y empiezas con nivel 1. Si no, ¿agendamos tu cita?"
 
-**Rutas:** dolor de pecho, falta de aire o mareo fuerte → `06` §3. Articulación → médico. Con insulina o sulfonilureas: sudor, temblor o confusión → `06` §3.
+**Rutas:** dolor de pecho, falta de aire, desmayo o mareo fuerte → `06` §3. Articulación → médico. Con insulina o sulfonilureas: sudor, temblor o confusión → `06` §3.
 
 **Notas para el revisor:** [EJ13 · ensayo]; [EJ02 · ensayo]; regla de subida `07` H.5 (opinión).
 
@@ -793,7 +793,7 @@ Los hábitos tardan en volverse automáticos y cada quien lleva su ritmo [CO39 �
 | S24-L1 | Tu tablero a 6 meses | Tu tablero de la semana 0, la 12 y la 24: cuéntalo con tus palabras y sin kilos. | Medición a 6 meses (`08`) | AYUDA-E versión corta | Desesperanza o imagen corporal → `06` §6.1 | Psicóloga, médico · [CO54 · ensayo] |
 | S24-L2 | Lo que sigue: mantenimiento | Tu lunes pasa a ser mensual, tu coach también; los módulos de regreso están cuando los necesites; tu para qué, otra vez. | Paso a mantenimiento | AYUDA-E | Quiere irse → RE-7; desesperanza → `06` §6.1 | Psicóloga · [CO55 · ensayo] [CO08 · asociación] |
 
-**Prueba S24 (en S24-R):** **rúbrica de 4 escenarios** (aprobado 4/4; G-09 esa semana si falla (2), (3) o (4)) + **tablero a 6 meses** contado con al menos 3 datos que no son kilos. Recomendación: en S24 usar **escenarios nuevos** del mismo tipo para ver si la persona transfiere lo aprendido (decisión para Carlo, ver notas).
+**Prueba S24 (en S24-R):** **rúbrica de 4 escenarios**, **iguales** a los de la "Rúbrica de fase 1" de `semana-04.md` y a los de S12 (`08` compara los tres momentos); aprobado 4/4; G-09 esa semana si falla (2), (3) o (4). Más el **tablero a 6 meses** contado con al menos 3 datos que no son kilos.
 
 ---
 
@@ -887,7 +887,7 @@ Cada lunes llega una cápsula **opcional** (Nivel 1 y un botón "Para saber más
 |---|---|---|
 | 1 | "Tu plato chico: la proteína no se encoge." | S03, `07` B.7 |
 | 2 | "Si la báscula no se mueve, revisa tus 4 piezas antes de cambiar nada." | S09-L2 |
-| 3 | "El antojo es una ola: sube, llega arriba y baja." | S06-L3 |
+| 3 | "El antojo sube y baja: deja que baje." | S06-L3 |
 | 4 | "Tu señal de Mi plan de regreso: si la ves, escribe REGRESO." | S12-L3 |
 | 5 | "Dolor u opresión en el pecho o falta de aire: 911, no el chat." | S00-C3, S02-L3 |
 | 6 | "Si tu médico cambia algo, márcalo en tu lunes: tus metas se acomodan." | S12-L2 |
@@ -915,14 +915,13 @@ La define `08`. En el ritual del mes 12 se suman: peso, cintura (RS-2), calidad 
 1. **IDs de consolidación:** el README define `Sxx-L1`–`L5`; en consolidación hay dos lecciones por semana, así que `Sxx-L1` = lunes y `Sxx-L2` = jueves. Mantenimiento usa `M-R` y cápsulas numeradas.
 2. **S13–S16 completas, con formato más corto:** 5–6 tarjetas por lección (no 7–9) porque son de repaso y el tiempo de consolidación es ~20 min/semana (currículo).
 3. **Ritual de consolidación como plantilla:** se escribió una sola vez con una tabla de lo que cambia cada semana, en lugar de 12 rituales repetidos.
-4. **S24 con escenarios nuevos:** el currículo dice "rúbrica de 4 escenarios"; se recomienda que en S24 sean escenarios nuevos del mismo tipo (ver notas).
+4. **Rúbrica de S24:** los mismos 4 escenarios de S04 y S12 (indicación del orquestador; `08` los compara).
 5. **Ánimo semanal en mantenimiento:** se propone un toque semanal opcional para que la regla de `04` RS-3 se cumpla con un ritual mensual.
 
 ## Notas para el orquestador
 
 - **Decisión para Carlo (C2 del currículo):** este archivo asume 2 lecciones por semana. Con 1 por semana, se queda `Sxx-L1` y `Sxx-L2` pasa a cápsula.
 - **Decisión para Carlo y la psicóloga:** ánimo en mantenimiento: toque semanal opcional (recomendado) o solo mensual.
-- **Decisión para Carlo:** rúbrica de S24 con los mismos escenarios de S04/S12 o con escenarios nuevos (recomiendo nuevos). Relacionado con E11 de `08`.
 - **Choque entre archivos:** `05` §2.2 (fila de mantenimiento) dice "tamizaje breve cada 3 meses (06)"; `06` §2.1 punto 5 y el currículo dicen "cada vez que cambie el tratamiento" (y semanas 4, 8 y 12). Aquí se usa la regla de `06`; si psicología quiere un calendario fijo, lo define ella.
 - **Cohorte cero:** S13-R cae en lunes festivo (15-mar-2027) y S14–S15 en Semana Santa y Pascua (22-mar a 4-abr). La semana sin recordatorios (S16, 5-abr) cae justo después: si alguien sigue de viaje, se mueve una semana.
 - **S18-L1 cita NU37** (cirugía con GLP-1) desde memoria de nombre de archivo; **no verifiqué** su nivel en el índice. Se dejó como "s/d hasta verificar" para que quien escriba la lección completa lo confirme.

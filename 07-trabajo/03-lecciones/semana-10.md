@@ -182,7 +182,7 @@ Plantillas G-04 a G-07 y G-08/G-09 de `05` §4.2–4.3. Pregunta de esta semana 
 | Duerme menos de 5 horas casi todas las noches o "no puedo dormir de la angustia" | M-S10-1, chat | §6.1 Ansiedad, nivel 1–2; médico si es insomnio fuerte | Pregunta qué pasa; psicóloga o médico según el caso |
 | Ronquidos con pausas o despierta sin aire | Chat, L1 | Médico (próxima consulta); plantilla de §5.1 | Ayuda a preparar la pregunta; si falta el aire en reposo → §3 |
 | Usa alcohol para poder dormir | Chat, L1 | Coach y médico; `07` F.4 | Pregunta con curiosidad; médico si preocupa |
-| No hizo su prueba por dolor, lesión o algo al moverse | R1.3 | Dolor de pecho, falta de aire o mareo fuerte → §3; articulación → médico | Mensaje modelo de §3 si aplica; ajusta la siguiente prueba |
+| No hizo su prueba por dolor, lesión o algo al moverse | R1.3 | Dolor de pecho, falta de aire, desmayo o mareo fuerte → §3; articulación → médico | Mensaje modelo de §3 si aplica; ajusta la siguiente prueba |
 | Dice "como menos" o "me subo la dosis" en la prueba de MED-4 | R2.2 | §5.2; nutrióloga | G-11, G-20 esa semana |
 | RS-6 y RS-7 | R1.5 | `04` §2.6 | Según `04` |
 
@@ -845,10 +845,10 @@ En un análisis de cuatro ensayos con semaglutida, en personas sin enfermedad me
 > **Versión chica:** averigua dónde y cuándo la hay cerca.
 
 - Ruta **M3** sin visto bueno: caminata en un lugar distinto o con alguien.
-- Antes de empezar: "Ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, o un mareo fuerte que no se quita al parar: para y llama al 911."
+- Antes de empezar: "Ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, un desmayo o un mareo fuerte que no se quita al parar: para y llama al 911."
 - Si quiere, la acción de "Si te da tiempo" de la semana (algo que calme y no sea comida) puede ser la misma prueba.
 
-**Rutas:** dolor de pecho, falta de aire o mareo fuerte → `06` §3. Con insulina o sulfonilureas: sudor, temblor o confusión → `06` §3. Dolor de articulación o lesión → médico. Se sintió {observada|observado} o con vergüenza → `06` §6.1 Imagen corporal (G-31).
+**Rutas:** dolor de pecho, falta de aire, desmayo o mareo fuerte → `06` §3. Con insulina o sulfonilureas: sudor, temblor o confusión → `06` §3. Dolor de articulación o lesión → médico. Se sintió {observada|observado} o con vergüenza → `06` §6.1 Imagen corporal (G-31).
 
 ---
 

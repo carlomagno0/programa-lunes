@@ -6,7 +6,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 >
 > **Fase 3 · Sostener · verbos Entender y Querer.** Propósito (currículo): avisar de la meseta antes de que llegue, para que "ya no bajo" no termine en abandono o en comer cada vez menos, y cambiar la meta de kilos por **el peso que tu cuerpo sostiene con hábitos que sí puedes vivir**.
 >
-> **Objetivos:** E: MED-4, PRO-2, PRO-5, PRO-6, TRA-3, EJE-5 (arranca "4 semanas, 4 pruebas"). C: MED-4, PRO-2, TRA-3 (se comprueban en S10-R). En S09-R se comprueba lo de S08: pensamientos de permiso, EJE-1 y EJE-2.
+> **Objetivos:** E: MED-4, PRO-2, PRO-5, PRO-6, TRA-3, EJE-5 (arranca "4 semanas, 4 pruebas"). C: MED-4, PRO-2, TRA-3 (se comprueban en S10-R). En S09-R se comprueba lo de S08: frases-pretexto, EJE-1 y EJE-2.
 >
 > **Expectativas de peso:** sin kilos, sin plazos personales y sin porcentajes. La única tarjeta con números es la **variante D4-B** de S09-L3, marcada, que solo aparece si Carlo aprueba D4-B.
 >
@@ -33,9 +33,9 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | ID | S09-R |
 | Título | Tu lunes |
 | Verbos | Hacer · Querer |
-| Objetivos | PRO-2 (cintura, segunda medición), PRO-5 (calidad de vida, mitad del núcleo), PRO-6 (tablero integral por primera vez), EJE-5 (elegir 4 pruebas). Comprueba lo de S08: pensamientos de permiso, EJE-1, EJE-2 |
+| Objetivos | PRO-2 (cintura, segunda medición), PRO-5 (calidad de vida, mitad del núcleo), PRO-6 (tablero integral por primera vez), EJE-5 (elegir 4 pruebas). Comprueba lo de S08: frases-pretexto, EJE-1, EJE-2 |
 | Duración | ~15 min (lleva mediciones) |
-| Revisa | Médico (cintura, tablero, metas de movimiento) · psicóloga (ánimo, pensamientos de permiso, tono del tablero) |
+| Revisa | Médico (cintura, tablero, metas de movimiento) · psicóloga (ánimo, frases-pretexto, tono del tablero) |
 | Estado | Pendiente de revisión profesional |
 | Pieza del programa | El **tablero integral** (`04` §2.11), la medición de cintura (RS-2) y el registro de las pruebas de actividad (`07` H.8) |
 | Cohorte cero | Lun 15-feb-2027, a la hora elegida |
@@ -117,13 +117,13 @@ Interacción (texto o audio, sin respuesta esperada). Respuesta: "Gracias. Esta 
    - ✔ La siguiente comida → "Así es. No hay que esperar al lunes."
    - El próximo lunes → "Se entiende: así lo aprendimos. Aquí se vuelve en la siguiente comida, con algo chiquito."
 2. "'Ni modo, es la posada' es un ejemplo de…"
-   - ✔ Un pensamiento de permiso → "Exacto. Lo atrapas, te preguntas si es cierto y escribes tu respuesta."
+   - ✔ Una frase-pretexto → "Exacto. Lo atrapas, te preguntas si es cierto y escribes tu respuesta."
    - Algo que hay que obedecer → "Mucha gente lo vive así. Es un pensamiento automático: se puede atrapar y contestar."
 
-**R2.2 · Prueba de dominio de S08 · pensamientos de permiso (práctica)**
-> Escribe un pensamiento de permiso **tuyo**, de estas semanas, y tu respuesta a él.
+**R2.2 · Prueba de dominio de S08 · frases-pretexto (práctica)**
+> Escribe una frase-pretexto **tuya**, de estas semanas, y tu respuesta a ella.
 
-**Criterio de aprobado:** el pensamiento es suyo (no uno de los ejemplos de la lección) y la respuesta es realista y no castiga. No aprueba: copiar un ejemplo de la lección; una respuesta que castiga ("es que soy débil", "no tengo remedio").
+**Criterio de aprobado:** la frase es suya (no uno de los ejemplos de la lección) y la respuesta es realista y no castiga. No aprueba: copiar un ejemplo de la lección; una respuesta que castiga ("es que soy débil", "no tengo remedio").
 **Si aprueba:** G-08 de `05` §4.3.
 **Si falta algo:** G-08 con lo que se repasa; tarjeta "Para saber más" de S08-L2; se vuelve a ver en S12-L4.
 **Si la respuesta trae vergüenza fuerte:** no es un tema de contenido; ruta `06` §6.1 Autoestima, nivel 1.
@@ -146,14 +146,14 @@ Interacción (texto o audio, sin respuesta esperada). Respuesta: "Gracias. Esta 
 
 ### COM-B · Si la acción de S08 no salió
 
-Aplica si no escribió su frase si-entonces o no reescribió un pensamiento de permiso, o si EJE-1/EJE-2 no se cumplieron. Mismas tres preguntas de siempre (redacción de Lunes) y misma tabla de S01-R; el coach usa G-06 o G-07.
+Aplica si no escribió su frase si-entonces o no reescribió una frase-pretexto, o si EJE-1/EJE-2 no se cumplieron. Mismas tres preguntas de siempre (redacción de Lunes) y misma tabla de S01-R; el coach usa G-06 o G-07.
 
 > **Pasa. Veamos qué se atravesó.**
 > 1. ¿Sabías cómo hacerlo, y tu cuerpo te dejó?
 > 2. ¿Tuviste el tiempo, el lugar y el apoyo que necesitabas?
 > 3. ¿Qué tanto te importaba esa semana, y te acordaste?
 
-Si la barrera fue "me sentí mal" con el ejercicio: se pregunta qué sintió; dolor de pecho, falta de aire que no se quita al parar o mareo fuerte → `06` §3 (urgencias). Dolor de articulación que empeora → médico; la fuerza baja a versión chica.
+Si la barrera fue "me sentí mal" con el ejercicio: se pregunta qué sintió; dolor de pecho, falta de aire que no se quita al parar, desmayo o mareo fuerte → `06` §3 (urgencias). Dolor de articulación que empeora → médico; la fuerza baja a versión chica.
 
 ### Paso 3 · Tu plan de la semana
 
@@ -269,7 +269,7 @@ Preguntas de esta semana (de `05` §2.2): "Si la báscula no se mueve, ¿qué te
 | "Prefiero no medirme" con malestar, o angustia al medirse | R1.6 | Mapa §10; `04` §9 S-8, nivel 1–2 | Quita la cintura por ahora; psicóloga si hay bandera F |
 | Respuesta de riesgo en el formulario de calidad de vida | R1.7 | §2.1 punto 3; §7 si hay riesgo | Lo que diga el formulario; protocolo de crisis si aplica |
 | Malestar con el tablero ("me veo igual", "no sirve de nada") | R1.8 | §6.1 Imagen corporal (1) o Desesperanza (2) | G-31 de `05`; si es desesperanza, §6.3 el mismo día |
-| Dolor de pecho, falta de aire o mareo fuerte con el ejercicio | R-COMB o chat | §3: urgencias o 911 | Mensaje modelo de §3; pasa a M3 hasta nueva valoración (`04` §4.0) |
+| Dolor de pecho, falta de aire, desmayo o mareo fuerte con el ejercicio | R-COMB o chat | §3: urgencias o 911 | Mensaje modelo de §3; pasa a M3 hasta nueva valoración (`04` §4.0) |
 | Elige actividad de intensidad alta con precauciones en su tamizaje | R3b.2 | `07` H.9; `limites.md` §2 | Propone versión suave; prepara la pregunta del visto bueno |
 | Pregunta de dosis en el check-in | Paso 5 | §5.1–5.2 | Guion de 3 pasos (G-20 de `05`) |
 
@@ -831,7 +831,7 @@ En un estudio de vida real con semaglutida, la masa magra bajó al inicio y lueg
 | Malestar al medirse o verse ("me da asco mi panza", "no quiero ver") | Interacción, chat | §6.1 Imagen corporal, nivel 1 (2 si angustia mucho o se aísla) | G-31 de `05`; quita la cintura por ahora; psicóloga si se repite |
 | Se mide muchas veces o la medida le angustia | Chat, registro | `04` §9 S-8, nivel 1–2 | Quita la medición; psicóloga o nutrióloga |
 | Dolor de articulación que empeora con la fuerza | Chat | Médico; `07` H.5 | Versión chica o adaptada; pregunta para su médico |
-| Dolor de pecho, falta de aire o mareo fuerte al hacer fuerza | Registro o chat | §3: urgencias o 911 | Mensaje modelo de §3 |
+| Dolor de pecho, falta de aire, desmayo o mareo fuerte al hacer fuerza | Registro o chat | §3: urgencias o 911 | Mensaje modelo de §3 |
 
 **Notas para el revisor**
 - Masa magra y fuerza en vida real: [NU31 · asociación] [ME77 · asociación]; composición corporal en ensayos: [NU28 · ensayo]. La frase "la cintura sigue cambiando aunque el peso se quede, sobre todo si haces fuerza" es una lectura general, **s/d** como afirmación directa; la valida el médico o se quita.
@@ -955,7 +955,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Describir el apetito con palabras concretas (hora, lugar, duración, comparación) ayuda a que la conversación con el médico sea útil; es algo que se usa en programas de acompañamiento conductual, y en Lunes se usa sin relacionarla con ninguna dosis. Un estilo de conversación que pregunta antes de informar (entrevista motivacional) mejoró el apego a medicamentos en estudios con varias enfermedades [CO27 · ensayo]. La pregunta "¿qué opciones tengo?" pone la decisión donde va: con tu médico, con tu información. Cualquier cambio de dosis lo decide tu médico (`limites.md` §1).
+Describir el apetito con palabras concretas (hora, lugar, duración, comparación) ayuda a que la conversación con el médico sea útil; es algo que se usa en programas de acompañamiento conductual, y en Lunes se usa sin relacionarla con ninguna dosis. Un estilo de conversación que pregunta antes de informar (entrevista motivacional) mejoró el apego a medicamentos en estudios con varias enfermedades [CO27 · ensayo]. La pregunta "¿qué opciones tengo?" pone la decisión donde va: con tu médico, con tu información. Cualquier cambio de dosis lo decide tu médico.
 
 **Variantes por entrada**
 - `VAR-YT`: sin cambios.
@@ -990,10 +990,10 @@ Describir el apetito con palabras concretas (hora, lugar, duración, comparació
 > **Versión chica:** averigua dónde y cuándo la hay cerca.
 
 - Ruta **M3** sin visto bueno: la prueba es una caminata en un lugar distinto (parque, mercado, con alguien).
-- Antes de una actividad nueva: "Calienta unos minutos y ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire que no se quita al parar o un mareo fuerte, para y llama al 911." (`07` H.5; `06` §3.)
+- Antes de una actividad nueva: "Calienta unos minutos y ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, un desmayo o un mareo fuerte que no se quita al parar: para y llama al 911." (`07` H.5; `06` §3.)
 - Domingo en la noche: "Mensaje automático de Lunes: Mañana es tu lunes. Tu ritual estará listo a las {hora}." Sin recordatorios de rachas.
 
-**Rutas:** dolor de pecho, falta de aire o mareo fuerte → `06` §3 (urgencias). Dolor de articulación o lesión → médico; el coach ajusta la siguiente prueba. Con insulina o sulfonilureas: sudor, temblor o confusión → `06` §3 (posible baja de azúcar). Le dio vergüenza ir o se sintió observada → `06` §6.1 Imagen corporal, nivel 1 (G-31).
+**Rutas:** dolor de pecho, falta de aire, desmayo o mareo fuerte → `06` §3 (urgencias). Dolor de articulación o lesión → médico; el coach ajusta la siguiente prueba. Con insulina o sulfonilureas: sudor, temblor o confusión → `06` §3 (posible baja de azúcar). Le dio vergüenza ir o se sintió observada → `06` §6.1 Imagen corporal, nivel 1 (G-31).
 
 **Notas para el revisor:** "4 semanas, 4 pruebas" y las tres preguntas: `07` H.8. Ir con alguien ayuda, es opcional (`07` H.8). Señales de alarma con el ejercicio: `07` H.5, `06` §3.
 
@@ -1015,7 +1015,7 @@ Retro al aprobar (G-08): "Explicaste muy bien qué es una meseta. Eso ya quedó.
 
 1. **S09-L3 · Variante D4-B:** el currículo pide "tarjeta por molécula, nunca dos juntos". Se escribieron dos tarjetas alternativas (semaglutida y tirzepatida) y una tarjeta de vida real común. Liraglutida, semaglutida en tableta y orforglipron quedan **sin tarjeta** hasta que el médico valide la fuente (en el índice no hay ensayo de esas moléculas con los mismos salvaguardas). El rango de tirzepatida corresponde a grupos de dosis; se pide al médico decidir si se muestra.
 2. **S09-L2 · "Revisión de 4":** el currículo dice "revisa proteína, fuerza, pasos y sueño". Se convirtió en una interacción que usa los datos del tablero, para que la lección enseñe a usar el tablero (pieza del programa).
-3. **S09-R · Prueba de dominio de S08:** se aplican aquí las tres de S08 (pensamientos de permiso, EJE-1, EJE-2), con los criterios por ruta M del currículo.
+3. **S09-R · Prueba de dominio de S08:** se aplican aquí las tres de S08 (frases-pretexto, EJE-1, EJE-2), con los criterios por ruta M del currículo.
 4. **S09-R · Paso 3b:** las 4 pruebas se eligen en el ritual, como pide el currículo; la calificación de cada prueba es la de `07` H.8 (1 a 5). M3 sin visto bueno: pruebas de caminata.
 5. **Nombre "tu peso de equilibrio":** el currículo y la asignación dicen "mejor peso" (S09 y S09-L3). Por la regla sistémica 4 del orquestador se usa **"tu peso de equilibrio"** en el título de la semana, de S09-L3 y en todo el texto para la persona.
 6. **Opciones de actividad (R3b.2):** el menú de `07` H.8 tiene 10 actividades; se agruparon en 7 opciones (tope de la regla 6). Senderismo quedó en "caminata… o cerro"; box y gimnasio en "Otra".

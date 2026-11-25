@@ -306,7 +306,7 @@ El ejercicio mejora la calidad de vida y la motivación propia en personas con o
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
 | "No soy de ejercicio", "no sirvo para esto" con malestar | T5 | §6.1 Autoestima, nivel 1 | Afirma lo que sí hizo (G-04) |
-| Dolor o lesión en una prueba | T5, chat | Médico; §3 si es pecho, falta de aire o mareo fuerte | Ajusta la siguiente prueba |
+| Dolor o lesión en una prueba | T5, chat | Médico; §3 si es pecho, falta de aire, desmayo o mareo fuerte | Ajusta la siguiente prueba |
 | Quiere una actividad de alta intensidad con precauciones | T6 | `07` H.9 | Versión suave; pregunta del visto bueno |
 | No puede pagar ninguna actividad | T5 | Nivel 0–1 | Propone opciones sin costo (parque, plaza, caminata en grupo); `07` H.8 |
 
@@ -432,7 +432,7 @@ La guía de la OMS pide ejercicio de fuerza de los grandes grupos musculares al 
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
-| Pecho, falta de aire o mareo fuerte | T7, registro | §3, nivel 3 o "médico hoy" | Mensaje modelo de §3; pasa a M3 hasta nueva valoración (`04` §4.0) |
+| Pecho, falta de aire, desmayo o mareo fuerte | T7, registro | §3, nivel 3 o "médico hoy" | Mensaje modelo de §3; pasa a M3 hasta nueva valoración (`04` §4.0) |
 | Dolor de articulación que sigue o empeora | T7, chat | Médico; `07` H.5 versiones adaptadas | Versión adaptada; pregunta para su médico |
 | Con insulina o sulfonilureas: sudor, temblor o confusión | Registro | §3 (posible baja de azúcar) | Mensaje de §3 |
 | Hace fuerza para "ganarse" la comida o compensar | Chat | Nutrióloga o psicóloga (`02` S07) | Pregunta con curiosidad; deriva |
@@ -542,7 +542,7 @@ Los fines de semana y las vacaciones rompen la rutina y se relacionan con cambio
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
-| Dolor de pecho, falta de aire o mareo fuerte al moverse | Chat | §3 | Mensaje modelo |
+| Dolor de pecho, falta de aire, desmayo o mareo fuerte al moverse | Chat | §3 | Mensaje modelo |
 | Calor fuerte y mareo | Chat | `07` H.9; §4 mareo | Hidratación, sombra; médico si no se quita |
 | "Siempre lo arruino en fin de semana" con malestar | T6, chat | §6.1 Autoestima, nivel 1 | G-10 de `05` (tropiezo) |
 
@@ -804,9 +804,9 @@ Registrar lo que se come se asocia con mejores resultados en programas de peso, 
 > **Versión chica:** invita a alguien a caminar 15 minutos.
 
 - Ruta **M3** sin visto bueno: caminata con alguien.
-- Antes de empezar: "Ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, o un mareo fuerte que no se quita al parar: para y llama al 911."
+- Antes de empezar: "Ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, un desmayo o un mareo fuerte que no se quita al parar: para y llama al 911."
 
-**Rutas:** iguales a las de S09 y S10 (dolor de pecho, falta de aire o mareo fuerte → `06` §3; baja de azúcar con insulina o sulfonilureas → `06` §3; articulación → médico; vergüenza → G-31).
+**Rutas:** iguales a las de S09 y S10 (dolor de pecho, falta de aire, desmayo o mareo fuerte → `06` §3; baja de azúcar con insulina o sulfonilureas → `06` §3; articulación → médico; vergüenza → G-31).
 
 ---
 

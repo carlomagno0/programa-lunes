@@ -24,8 +24,8 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 - S06-R · Tu lunes
 - S06-L1 · Dos hambres distintas
 - S06-L2 · Tu mapa de antojos
-- S06-L3 · El antojo es una ola
-- S06-L4 · Tres preguntas antes de decidir
+- S06-L3 · El antojo sube y baja
+- S06-L4 · Tu pausa de tres preguntas
 - S06-L5 · Comer por emoción no es fracasar
 - Tarjetas de temporada (no aplica esta semana)
 - Acción de fin de semana
@@ -508,12 +508,12 @@ Los hábitos se forman cuando una conducta se repite en el mismo contexto, y por
 
 ---
 
-## S06-L3 · El antojo es una ola
+## S06-L3 · El antojo sube y baja
 
 | Campo | Valor |
 |---|---|
 | ID | S06-L3 |
-| Título | El antojo es una ola |
+| Título | El antojo sube y baja |
 | Verbos | Hacer · Volver |
 | Objetivos | NUT-1 |
 | Duración | ~5 min |
@@ -523,7 +523,7 @@ Los hábitos se forman cuando una conducta se repite en el mismo contexto, y por
 | Cohorte cero | Mié 27-ene-2027 |
 
 **Nivel 1 · Una línea**
-"El antojo es como una ola: sube, llega arriba y baja; primero aprendes a nombrarlo y, solo si quieres, a veces lo dejas pasar."
+"El antojo sube, llega arriba y baja; primero aprendes a nombrarlo y, solo si quieres, a veces dejas que baje."
 
 *Variante discreta:* no hace falta.
 
@@ -532,9 +532,9 @@ Los hábitos se forman cuando una conducta se repite en el mismo contexto, y por
 **T1 · Cómo se mueve un antojo**
 > Un antojo no se queda igual todo el tiempo.
 > Llega, crece, se pone fuerte… y luego baja, aunque no hagas nada.
-> Como una ola en la playa.
+> Como el volumen de una canción que sube y luego baja solo.
 >
-> *Imagen: una línea que sube como ola, llega arriba y baja; sin números.*
+> *Imagen: una línea que sube, llega arriba y baja; sin números.*
 
 **T2 · Primero: nombrarlo**
 > El primer paso no es aguantar. Es darte cuenta.
@@ -549,9 +549,9 @@ Los hábitos se forman cuando una conducta se repite en el mismo contexto, y por
 >
 > *Imagen: una etiqueta de papel con espacio para escribir.*
 
-**T4 · Después, si quieres: dejarla pasar**
-> Cuando ya lo reconoces, a veces puedes esperar a que baje la ola.
-> Siéntela sin pelearte: dónde la notas, cómo sube, cómo empieza a bajar.
+**T4 · Después, si quieres: deja que baje**
+> Cuando ya lo reconoces, a veces puedes dejar que baje.
+> Siéntelo sin pelearte: dónde lo notas, cómo sube, cómo empieza a bajar.
 > Respira despacio. Mira alrededor. Dale unos minutos.
 >
 > *Imagen: una persona sentada en una banca, mirando el horizonte; sin rostro identificable.*
@@ -564,11 +564,11 @@ Los hábitos se forman cuando una conducta se repite en el mismo contexto, y por
 > *Imagen: una concha servida en un plato, en una mesa, con una taza de café.*
 
 **T6 · Cuando todavía cuesta**
-> Al principio, o en semanas de cambio de tu tratamiento, dejar pasar la ola puede costar más.
+> Al principio, o en semanas de cambio de tu tratamiento, dejar que baje puede costar más.
 > No te lo exijas. Nombrarlo ya es avanzar.
-> Lo que no ayuda es regañarte: eso suele hacer la siguiente ola más grande.
+> Lo que no ayuda es regañarte: eso suele hacer más fuerte el siguiente antojo.
 >
-> *Imagen: una ola chica y una ola grande, con un ícono de "sin regaño".*
+> *Imagen: una curva chica y una curva grande, con un ícono de "sin regaño".*
 
 **T7 · Interacción: tu antojo con nombre**
 > ¿Qué nombre le pones a tu antojo más común? Escríbelo.
@@ -611,17 +611,17 @@ Respuestas:
 > Ya sabes que el antojo sube y baja, y que nombrarlo te devuelve el volante.
 > Mañana: tres preguntas cortas para el momento de decidir.
 >
-> *Imagen: la ola tranquila, ya abajo.*
+> *Imagen: la curva tranquila, ya abajo.*
 
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo** (botón: "Para saber más")
-Las terapias basadas en aceptación enseñan a notar un deseo o una emoción sin obedecerla en automático y sin pelearse con ella. En un ensayo con 190 personas, un tratamiento de este tipo logró más pérdida de peso que el tratamiento estándar [CO41 · ensayo], y un metaanálisis encontró mejoras en la conducta alimentaria y el bienestar [CO42 · ensayo]. Cuánto dura una "ola" de antojo y cuántos minutos conviene esperar no está medido en las fuentes del repo (s/d); por eso Lunes no pone un tiempo fijo. Regañarse después de comer no ayuda: el estigma hacia uno mismo se asocia con sentirse peor y cuidarse menos [CO60 · asociación].
+Las terapias basadas en aceptación enseñan a notar un deseo o una emoción sin obedecerla en automático y sin pelearse con ella. En un ensayo con 190 personas, un tratamiento de este tipo logró más pérdida de peso que el tratamiento estándar [CO41 · ensayo], y un metaanálisis encontró mejoras en la conducta alimentaria y el bienestar [CO42 · ensayo]. Cuánto dura un antojo y cuántos minutos conviene esperar no está medido en las fuentes del repo (s/d); por eso Lunes no pone un tiempo fijo. Regañarse después de comer no ayuda: el estigma hacia uno mismo se asocia con sentirse peor y cuidarse menos [CO60 · asociación].
 
 **Variantes por entrada**
-- `VAR-PI`: T6: "Antes de empezar tu medicamento, tus olas pueden ser más fuertes. No te exijas dejarlas pasar. Nombrarlas ya es avanzar."
-- `VAR-YT`: T1 agrega al final: "Con tu medicamento, muchas olas son más chicas. Las que quedan suelen estar ligadas a un momento."
-- `VAR-LD`: T6: "Si dejaste tu medicamento, las olas pueden sentirse más grandes. No es una falla tuya. Nombrarlas ya es avanzar."
+- `VAR-PI`: T6: "Antes de empezar tu medicamento, tus antojos pueden ser más fuertes. No te exijas dejar que bajen. Nombrarlos ya es avanzar."
+- `VAR-YT`: T1 agrega al final: "Con tu medicamento, muchos antojos son más chicos. Los que quedan suelen estar ligados a un momento."
+- `VAR-LD`: T6: "Si dejaste tu medicamento, los antojos pueden sentirse más fuertes. No es una falla tuya. Nombrarlos ya es avanzar."
 
 **Rutas**
 
@@ -633,28 +633,28 @@ Las terapias basadas en aceptación enseñan a notar un deseo o una emoción sin
 | M-MAP-09 "Lo comí casi sin darme cuenta" en casi todas las entradas | Mapa | Nivel 0–1 | Lo retoma en S07-R; si viene con culpa intensa, nivel 1 |
 
 **Notas para el revisor**
-- Técnica: reconocer el antojo y, después, dejar pasar la ola; nunca como primer paso y sin exigirlo al inicio o en un cambio de tratamiento [H3 · opinión]. **Redacción propia:** no se usa la frase del método original ("esto es antojo, no hambre; esta situación la he repetido…") ni su nombre en inglés, ni un tiempo fijo de espera. Ver "Ajustes".
-- Aceptación: [CO41 · ensayo] [CO42 · ensayo]. Duración de la ola: s/d. Autocrítica y estigma: [CO60 · asociación].
+- Técnica H3 (reconocer el antojo y dejar pasar la ola); para la persona se llama "el antojo sube y baja" / "deja que baje" (nombre del orquestador, revisión 9b); nunca como primer paso y sin exigirlo al inicio o en un cambio de tratamiento [H3 · opinión]. **Redacción propia:** no se usa la frase del método original ("esto es antojo, no hambre; esta situación la he repetido…") ni su nombre en inglés, ni un tiempo fijo de espera. Ver "Ajustes".
+- Aceptación: [CO41 · ensayo] [CO42 · ensayo]. Duración del antojo: s/d. Autocrítica y estigma: [CO60 · asociación].
 - Nombres de antojos ("el de la tiendita", "el de la sobremesa"): ejemplos de redacción; no son citas.
 
 ---
 
-## S06-L4 · Tres preguntas antes de decidir
+## S06-L4 · Tu pausa de tres preguntas
 
 | Campo | Valor |
 |---|---|
 | ID | S06-L4 |
-| Título | Tres preguntas antes de decidir |
+| Título | Tu pausa de tres preguntas |
 | Verbos | Hacer |
 | Objetivos | NUT-1 |
 | Duración | ~5 min |
 | Revisa | Psicóloga |
 | Estado | Pendiente de revisión profesional |
-| Pieza del programa | Tarjeta fija "Mis tres preguntas" en WhatsApp: llega sola al anotar un antojo con la palabra "antojo" y queda guardada en el tablero |
+| Pieza del programa | Tarjeta fija "Tu pausa de tres preguntas" en WhatsApp: llega sola al anotar un antojo con la palabra "antojo" y queda guardada en el tablero |
 | Cohorte cero | Jue 28-ene-2027 |
 
 **Nivel 1 · Una línea**
-"Cuando llegue un antojo, tres preguntas: ¿es mi cuerpo o es el momento?, ¿esto me acerca a mi para qué?, ¿qué más me haría sentir mejor ahora?"
+"Cuando llegue un antojo, tu pausa de tres preguntas: ¿es mi cuerpo o es el momento?, ¿esto es lo que quiero para mí hoy?, ¿qué más me haría sentir mejor ahora?"
 
 *Variante discreta:* no hace falta.
 
@@ -662,7 +662,7 @@ Las terapias basadas en aceptación enseñan a notar un deseo o una emoción sin
 
 **T1 · Un atajo para el momento**
 > En el momento del antojo no hay tiempo para pensar mucho.
-> Por eso te damos tres preguntas cortas. Se hacen en lo que tardas en servirte un vaso de agua.
+> Por eso te damos tu pausa de tres preguntas cortas. Se hacen en lo que tardas en servirte un vaso de agua.
 > No son para decirte que no. Son para que decidas tú.
 >
 > *Imagen: un vaso de agua sirviéndose y una tarjeta con tres renglones.*
@@ -674,9 +674,9 @@ Las terapias basadas en aceptación enseñan a notar un deseo o una emoción sin
 >
 > *Imagen: el ícono de la panza y el del reloj, con una flecha entre los dos.*
 
-**T3 · Pregunta 2: ¿esto me acerca a mi para qué?**
-> Acuérdate de tu frase: "Lo hago para poder ___".
-> A veces la respuesta es sí: la comida de la abuela también es parte de tu para qué.
+**T3 · Pregunta 2: ¿esto es lo que quiero para mí hoy?**
+> Piensa en lo que te importa, y en tu frase "Lo hago para poder ___".
+> A veces la respuesta es sí: la comida de la abuela también es lo que quieres.
 > Otras veces es no. Las dos respuestas valen.
 >
 > *Imagen: la frase "Lo hago para poder…" escrita en un papelito pegado al refri.*
@@ -753,7 +753,7 @@ Las terapias basadas en aceptación y compromiso trabajan con lo que a la person
 | Hambre del cuerpo muy fuerte y pregunta por dosis | T2 / texto | §5.2 | G-20; plantilla "Mi apetito para mi consulta" (G-23) |
 
 **Notas para el revisor**
-- Preguntas antes de decidir: técnica de un atajo de preguntas cortas [H5 · opinión], **con preguntas propias de Lunes** que ya fija el currículo. La pregunta 2 usa el "para qué" de S01 ("Lo hago para poder ___"); la 1 usa el termómetro y las dos hambres de S06-L1. **Aviso:** la idea de "revisar si va con lo que importa" coincide con la técnica original, pero la redacción y las otras dos preguntas son propias. No se usa la espera de minutos fijos del método original. Ver "Ajustes".
+- Técnica H5 (tres preguntas antes de decidir); para la persona se llama **"Tu pausa de tres preguntas"** (nombre del orquestador, revisión 9b), con preguntas propias de Lunes. La pregunta 2 queda "¿Esto es lo que quiero para mí hoy?" (decisión del orquestador; sustituye a "¿esto me acerca a mi para qué?" del currículo, demasiado cercana a la idea original); la 1 usa el termómetro y las dos hambres de S06-L1. No se usa la espera de minutos fijos del método original. Ver "Ajustes".
 - Valores y aceptación: [CO41 · ensayo] [CO42 · ensayo]. Efecto de las tres preguntas en sí: s/d.
 - Tarjeta fija al escribir "antojo": se apoya en la entrada "a demanda" del mapa (`04` §7.1). Ver "Notas para el orquestador".
 
@@ -792,7 +792,7 @@ Las terapias basadas en aceptación y compromiso trabajan con lo que a la person
 > Pero la culpa no quita el antojo de mañana. Suele hacerlo más grande.
 > Tampoco tienes que sentir culpa por tener hambre: tu cuerpo la necesita.
 >
-> *Imagen: una ola chica y, al lado, un regaño tachado suavemente.*
+> *Imagen: una curva chica y, al lado, un regaño tachado suavemente.*
 
 **T3 · ¿Cómo te trataste hoy?**
 > Esa es tu pregunta de cada noche, y esta semana importa más.
@@ -934,14 +934,14 @@ El domingo en la noche: "Mensaje automático de Lunes: mañana es tu lunes. Vemo
 ## Ajustes al currículo (explicación)
 
 1. **Termómetro del hambre dentro de S06-L1.** El currículo pone en L1 solo las dos hambres; `07` G.1 pide además el termómetro (0 a 6). Se juntan en L1 (T4–T5) para no agregar otra lección; la práctica del termómetro queda como acción de L1 y no suma a la acción principal.
-2. **S06-L3 con redacción propia.** Se nombra el antojo con palabras de la persona ("mi antojo de las seis") y no se fija un tiempo de espera; "dejar pasar la ola" es opcional y nunca el primer paso.
-3. **S06-L4:** se mantienen las tres preguntas del currículo. La tarjeta fija se manda cuando la persona escribe "antojo", que ya es la entrada a demanda del mapa (`04` §7.1), para no crear otra palabra clave.
+2. **S06-L3 con redacción propia.** Se nombra el antojo con palabras de la persona ("mi antojo de las seis") y no se fija un tiempo de espera; "deja que baje" es opcional y nunca el primer paso. Título y textos sin el nombre de la técnica original (revisión 9b).
+3. **S06-L4:** el título pasa a "Tu pausa de tres preguntas" y la pregunta 2 a "¿Esto es lo que quiero para mí hoy?" (revisión 9b); las preguntas 1 y 3 son las del currículo. La tarjeta fija se manda cuando la persona escribe "antojo", que ya es la entrada a demanda del mapa (`04` §7.1), para no crear otra palabra clave.
 4. **S06-R:** se agrega R1.3 ("¿cómo te sentiste registrando?") para cumplir la regla de seguridad del registro detallado (mapa §10) en un momento fijo, justo después de S05.
 5. **S06-L5:** se agrega la opción "Después compenso" con su propia pantalla y la línea de urgencias por mareo o desmayo (`06` §6.1 Compensación).
 
 ## Notas para el orquestador
 
 - **AYUDA-E versión corta dice "escríbeme"** (`06` §9.2), en primera persona. Choca con la regla sistémica 3 cuando la manda el sistema. Propuesta para `06`: "Si esto te pesa mucho, escríbele a tu coach y te conectamos con nuestra psicóloga. Si piensas en hacerte daño, llama al 911. Lunes no es urgencias." Aquí se nombra el bloque sin cambiar su texto.
-- **El currículo cita H5 con preguntas "propias"**, pero la pregunta 2 ("¿esto me acerca a mi para qué?") repite la idea de la técnica original (revisar si va con lo que importa). La redacción es propia; si el revisor la siente muy cercana, una alternativa es "¿Esto es lo que quiero para mí hoy?".
+- **`02` S06-L3 y S06-L4:** conviene actualizar el currículo con los nombres "El antojo sube y baja" y "Tu pausa de tres preguntas", y la pregunta 2 "¿Esto es lo que quiero para mí hoy?" (revisión 9b).
 - **Termómetro de `07` G.1, nivel 3:** dice "toca comer por reloj" (F.5), que sigue abierto con la nutrióloga. En la lección se dejó "come a tus horas, algo con proteína".
 - **Fechas:** S06-R de la cohorte cero (25-ene-2027) coincide con el S00 de la cohorte de pago.

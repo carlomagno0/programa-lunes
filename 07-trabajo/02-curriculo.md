@@ -64,8 +64,8 @@ Estado: `borrador` · `listo para revisión de Carlo` · contenido clínico, nut
 | S05 | Construir | Tu Plato de 4 y tus números | Entender · Hacer | NUT-2, NUT-4, EJE-1, FUN-1, FUN-2 | NUT-2, NUT-4 | ~65 min |
 | S06 | Construir | Hambre del cuerpo, hambre de la emoción | Entender · Hacer · Volver | NUT-1, TRA-2 | NUT-1 | ~45 min |
 | S07 | Construir | Planear, comprar y leer etiquetas | Hacer | NUT-3, NUT-5, EJE-4, FUN-2, FUN-4 | NUT-5, EJE-4 | ~60 min |
-| S08 | Construir | La mesa mexicana: fiestas, familia y pensamientos de permiso | Querer · Volver | TRA-1 | EJE-1, EJE-2, pensamientos de permiso | ~45 min |
-| S09 | Sostener | La meseta y tu peso de equilibrio | Entender · Querer | MED-4, PRO-2, PRO-5, PRO-6, TRA-3, EJE-5 | MED-4, PRO-2, TRA-3 | ~50 min |
+| S08 | Construir | La mesa mexicana: fiestas, familia y frases-pretexto | Querer · Volver | TRA-1 | frases-pretexto | ~45 min |
+| S09 | Sostener | La meseta y tu peso de equilibrio | Entender · Querer | MED-4, PRO-2, PRO-5, PRO-6, TRA-3, EJE-5 | MED-4, PRO-2, TRA-3, EJE-1 y EJE-2 (S05–S08, en S09-R) | ~50 min |
 | S10 | Sostener | Sueño, estrés y ánimo | Entender · Hacer | PRO-3, PRO-4, TRA-2 | PRO-3, PRO-4, TRA-2 | ~45 min |
 | S11 | Sostener | Tu movimiento y tu comida, a tu manera | Hacer · Querer | EJE-1, NUT-3, NUT-7, NUT-4 (repaso), EJE-5 | NUT-3, NUT-7, EJE-1 | ~55 min |
 | S12 | Sostener | Días difíciles, cambios en el tratamiento y lo que sigue | Volver · Querer | MED-6, TRA-1, TRA-4 | MED-6, TRA-1, TRA-4, EJE-2, EJE-5, PRO-5, PRO-6, rúbrica final | ~55 min |
@@ -213,7 +213,7 @@ Pesa más **Entender**. Al cerrar la fase la persona entiende su enfermedad y su
 - **Prueba de dominio de la semana:**
   - **EJE-3 (práctica):** *"Dime tu promedio de pasos (o minutos) de esta semana y tu meta de la siguiente."* **Aprobado:** da su número real y una meta que respeta la regla de la escalera (07 §H.3–H.4).
   - **PRO-1 (práctica):** *"Mira tu peso de las últimas 4 semanas y cuéntame qué ves."* **Aprobado:** describe la dirección general sin juzgarse y no saca conclusiones de una sola pesada.
-- **Rúbrica de fase 1 (⚠, teach-back con 4 escenarios; se repite en S12):** (1) qué es la obesidad y qué hace su medicamento (MED-5); (2) una molestia esperada y qué hace (MED-2); (3) un foco rojo y qué hace (MED-3); (4) qué come un día con poca hambre (NUT-6). **Aprobado:** 4/4; un error en (2) o (3) lo corrige el coach esa semana [informe-programa-noom §5 · opinión].
+- **Rúbrica de fase 1 (⚠, teach-back con 4 escenarios):** (1) MED-5: qué le explicaría a una amiga que le dice "nomás échale ganas" sobre su enfermedad y su medicamento; (2) MED-2: tres días con estreñimiento, ¿qué hace? (incluye cuándo ir a urgencias); (3) MED-3: se le hinchan la cara y los labios y le cuesta respirar → 911 o urgencias; (4) NUT-6: qué come un día con muy poca hambre. Texto y criterios en `03-lecciones/semana-04.md`, "Rúbrica de fase 1". **Los mismos 4 escenarios, con el mismo texto y el mismo criterio, se repiten en S12 y S24.** **Aprobado:** 4/4; un error en (2), (3) o (4) lo corrige el coach esa semana [informe-programa-noom §5 · opinión].
 - **Variantes por entrada:** *lo dejé*: el movimiento se presenta como la pieza principal para sostener; *por iniciar y ya en tratamiento*: igual.
 - **Variantes por ruta de movimiento:**
   - **M1:** nivel 1 de fuerza completo y escalera de caminata.
@@ -268,12 +268,12 @@ Pesa más **Hacer**. Al cerrar la fase la persona arma su Plato de 4, planea su 
 |---|---|---|
 | S06-L1 | Dos hambres distintas | El hambre del cuerpo crece poco a poco y casi cualquier comida la calma; el antojo llega de golpe, pide algo específico y aparece en ciertos lugares, horas o emociones. [CO18 · ensayo]; la descripción de las dos hambres es s/d: revisar con psicóloga |
 | S06-L2 | Tu mapa de antojos | Cuándo, dónde, con quién y haciendo qué aparece el antojo, y desde cuándo te pasa: el café con pan de la tarde, la tiendita de camino a casa, la noche frente a la tele. [CO38 · opinión] [CO37 · opinión] |
-| S06-L3 | El antojo es una ola | Sube, llega arriba y baja; primero aprendes a nombrarlo ("esto es antojo"); después, a veces, a esperar a que baje; no tienes que ganar siempre. [CO41 · ensayo] [CO42 · ensayo] |
-| S06-L4 | Tres preguntas antes de decidir | "¿Es mi cuerpo o es el momento?", "¿Esto es lo que quiero para mí hoy?", "¿Qué más me haría sentir mejor ahora?" (preguntas propias de Lunes, con tarjeta fija en WhatsApp). [CO41 · ensayo] |
+| S06-L3 | El antojo sube y baja | Sube, llega arriba y baja; primero aprendes a nombrarlo ("esto es antojo"); después, a veces, a esperar a que baje; no tienes que ganar siempre. [CO41 · ensayo] [CO42 · ensayo] |
+| S06-L4 | Tu pausa de tres preguntas | "¿Es mi cuerpo o es el momento?", "¿Esto es lo que quiero para mí hoy?", "¿Qué más me haría sentir mejor ahora?" (preguntas propias de Lunes, con tarjeta fija en WhatsApp). [CO41 · ensayo] |
 | S06-L5 | Comer por emoción no es fracasar | Todos comemos por emoción a veces y sentir culpa por tener hambre no ayuda; si sientes que pierdes el control, comes a escondidas o mucho de golpe, eso merece ayuda de una psicóloga. *(cierra con ayuda)* [CO18 · ensayo] [CO19 · ensayo] |
 
 - **Acción principal:** contestar el **mapa de antojos 4 días** (preguntas cortas por WhatsApp, ~2 min/día).
-- **Si te da tiempo:** nombrar la ola al menos una vez.
+- **Si te da tiempo:** nombrar el antojo cuando sube, al menos una vez.
 - **Fin de semana:** incluir un día de fin de semana en el mapa.
 - **Tiempo estimado:** ~45 min (lecciones 25 + ritual 10 + mapa 8).
 - **Habilidad que deja:** reconoce sus momentos de riesgo y nombra un antojo sin obedecerlo en automático.
@@ -310,30 +310,30 @@ Pesa más **Hacer**. Al cerrar la fase la persona arma su Plato de 4, planea su 
 - **Señales → persona (ver 06):** no le alcanza para comer (inseguridad alimentaria) → coach y nutrióloga; usa el registro de ejercicio para "ganarse" la comida o para comer cada vez menos.
 - **Revisión:** nutrióloga (L1–L4), médico (L5).
 
-### S08 · La mesa mexicana: fiestas, familia y pensamientos de permiso
+### S08 · La mesa mexicana: fiestas, familia y frases-pretexto
 
 - **Fase / verbos:** Construir · Querer, Volver. **Cierre de la fase 2.**
 - **Propósito:** que la comida de celebración tenga su lugar sin culpa, que la persona atrape los pensamientos que le dan permiso de salirse de su plan, tenga respuestas para "sírvete más" y sepa volver al día siguiente de un tropiezo [CO41 · ensayo] [CO16 · ensayo].
-- **Objetivos:** E: TRA-1 (reestructurar tras un tropiezo). C: EJE-1, EJE-2 (registro de 4 semanas) y la práctica de pensamientos de permiso.
+- **Objetivos:** E: TRA-1 (reestructurar tras un tropiezo). C: la práctica de frases-pretexto. EJE-1 y EJE-2 (registro de S05–S08) se anotan en **S09-R**, porque S08 no ha terminado ese lunes.
 - **S08-R "Tu lunes":** revisión de 4 semanas de fuerza y caminata. **Tamizaje breve de ánimo y conducta alimentaria** (06 §2.1). **Llamada corta con el coach** (cierre de fase). Releer "mi para qué". Frase si-entonces: *"Si en la comida me dicen 'sírvete más', entonces digo 'ahorita no, gracias, estuvo riquísimo'"*.
 
 | ID | Título | Idea central |
 |---|---|---|
 | S08-L1 | Comida de fiesta y comida de diario | La de celebración (los tamales, la posada, la carne asada) se disfruta con gusto y sin culpa; la de todos los días es la que te sostiene; tú eliges qué sí vale la pena. [CO41 · ensayo] |
-| S08-L2 | Los pensamientos de permiso | Frases automáticas que justifican salirte del plan ("ni modo, es la posada", "nomás un taquito", "ya pagué, hay que acabárselo", "el lunes empiezo"): atrápalas, pregúntate si son ciertas y escribe tu respuesta. [CO16 · ensayo] |
+| S08-L2 | Tus frases-pretexto | Frases automáticas que justifican salirte del plan ("ni modo, es la posada", "nomás un taquito", "ya pagué, hay que acabárselo", "el lunes empiezo"): atrápalas, pregúntate si son ciertas y escribe tu respuesta. [CO16 · ensayo] |
 | S08-L3 | "Sírvete más" y "no hagas el feo": responder sin pelear | Frases para servirte poco o decir que no sin ofender; pedir apoyo a alguien de tu familia si tú quieres; el alcohol en las fiestas, mejor poco. [NU02 · opinión (consenso)] |
 | S08-L4 | ¿Contar o no contar tu tratamiento? | Es tu decisión y tu privacidad; qué ganas y qué arriesgas al contarlo, y qué responder a los comentarios de otros. *(cierra con ayuda)* [CO15 · asociación] [CO60 · asociación] |
 | S08-L5 | Ya la regué: cómo volver al día siguiente | Un tropiezo no borra lo que llevas; atrapa el todo-o-nada con las preguntas de Lunes: "¿Qué me estoy diciendo? ¿Es del todo cierto? ¿Qué me diría alguien que me quiere?", y vuelve en la siguiente comida. *(cierra con ayuda)* [CO16 · ensayo] [N35 · ensayo] (TCC con psicóloga; aquí solo psicoeducación) |
 
-- **Acción principal:** escribir **una frase si-entonces** para la siguiente reunión o fiesta y **reescribir un pensamiento de permiso propio**.
+- **Acción principal:** escribir **una frase si-entonces** para la siguiente reunión o fiesta y **reescribir una frase-pretexto propia**.
 - **Si te da tiempo:** atrapar y reescribir un segundo pensamiento.
 - **Fin de semana:** vivir la comida o reunión familiar del fin de semana con su plan, y contarlo el lunes.
 - **Tiempo estimado:** ~45 min (lecciones 25 + ritual con tamizaje y llamada 15 + escribir 5).
 - **Habilidad que deja:** disfruta la comida de fiesta sin salirse de su camino y vuelve al día siguiente de un tropiezo.
 - **Prueba de dominio:**
-  - **Pensamientos de permiso (práctica):** *"Escribe un pensamiento de permiso tuyo y tu respuesta."* **Aprobado:** el pensamiento es suyo (no uno de la lección) y la respuesta es realista y no castiga (nada de "es que no tengo fuerza de voluntad").
-  - **EJE-1 (registro):** ≥2 sesiones de fuerza por semana en 3 de las 4 semanas S05–S08.
-  - **EJE-2 (registro):** escalera de caminata en las 4 semanas. Criterio propuesto: meta de su escalón cumplida ≥5 de 7 días en ≥3 de 4 semanas (el umbral final lo fija 04).
+  - **Frases-pretexto (práctica):** *"Escribe una frase-pretexto tuya y tu respuesta."* **Aprobado:** la frase es suya (no uno de la lección) y la respuesta es realista y no castiga (nada de "es que no tengo fuerza de voluntad").
+  - **EJE-1 (registro, se anota en S09-R):** ≥2 sesiones de fuerza por semana en 3 de las 4 semanas S05–S08.
+  - **EJE-2 (registro, se anota en S09-R):** escalera de caminata en las 4 semanas S05–S08. Criterio propuesto: meta de su escalón cumplida ≥5 de 7 días en ≥3 de 4 semanas (el umbral final lo fija 04).
   - Si no se cumple EJE-1 o EJE-2: el coach aplica COM-B (mapa §8) y se ajusta el tamaño de la meta, sin reproche.
 - **Variantes por entrada:** *lo dejé*: miedo al rebote en las fiestas y qué contestar a "¿ya no te inyectas?"; *ya en tratamiento*: comentarios del tipo "eso es hacer trampa".
 - **Variantes por ruta de movimiento:**
@@ -355,7 +355,7 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
 
 - **Fase / verbos:** Sostener · Entender, Querer.
 - **Propósito:** avisar de la meseta antes de que llegue, para que "ya no bajo" no termine en abandono o en comer cada vez menos. Cambiar la meta de kilos por **el peso que tu cuerpo sostiene con hábitos que sí puedes vivir** [ME65 · opinión] [ME66 · ensayo] [N24 · asociación].
-- **Objetivos:** E: MED-4, PRO-2, PRO-5, PRO-6, TRA-3, EJE-5. C: MED-4, PRO-2, TRA-3.
+- **Objetivos:** E: MED-4, PRO-2, PRO-5, PRO-6, TRA-3, EJE-5. C: MED-4, PRO-2, TRA-3 y, en S09-R, EJE-1 y EJE-2 con el registro de S05–S08 (criterios en S08).
 - **S09-R "Tu lunes":** medir cintura y contestar calidad de vida (mitad del núcleo, ver 08); ver su tablero integral por primera vez; **elegir sus 4 pruebas de actividad**. Frase si-entonces: *"Si la báscula no se mueve, entonces reviso mi proteína, mi fuerza y mi sueño antes de cambiar nada"*.
 
 | ID | Título | Idea central |
@@ -465,7 +465,7 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
   - **EJE-5 (práctica):** **Aprobado:** hizo y calificó sus pruebas (meta: 4; mínimo 2) y eligió una actividad con frase si-entonces.
   - **PRO-5 (registro):** **Aprobado:** registró su calidad de vida en S00, S09 y S12.
   - **PRO-6 (teach-back con su tablero):** cuenta su progreso con al menos 3 datos que no son kilos.
-  - **Rúbrica final (⚠):** los 4 escenarios de S04. **Aprobado:** 4/4. Meta del programa: ≥80 % de las personas (ver 08).
+  - **Rúbrica final (⚠):** los mismos 4 escenarios de S04, con el mismo texto y el mismo criterio. **Aprobado:** 4/4. Meta del programa: ≥80 % de las personas (ver 08).
 - **Variantes por entrada:** *lo dejé*: S12-L1 y L2 ya los vio en S01; aquí profundiza en sostener sin medicamento y en que cualquier reinicio es con su médico; *por iniciar que nunca empezó*: plan de qué hacer cuando empiece; *ya en tratamiento*: igual.
 - **Señales → persona (ver 06):** suspensión no planeada por costo o abasto (coach y "platícalo con tu médico"); miedo intenso al rebote o desesperanza → psicóloga; reinicio o cambio de medicamento por su cuenta, compra sin receta → médico; resultado de riesgo en el tamizaje breve.
 - **Revisión:** médico (L1–L3), psicóloga (L3–L5).
@@ -480,7 +480,7 @@ Pesa más **Volver** y **Querer**. Al cerrar el núcleo la persona entiende la m
 |---|---|---|---|---|
 | C1 | S13–S16 | Con menos ayuda | Menos recordatorios; repetir el mapa de antojos (H2) y compararlo con S00 y S06; subir fuerza; repaso del Plato de 4 y de la despensa; lo que ya sale solo | **S16 (práctica):** una semana sin recordatorios. **Aprobado:** registro base ≥5 de 7 días y su acción principal hecha |
 | C2 | S17–S20 | Cuando la vida cambia | Viajes y vacaciones (Semana Santa, verano), cambio de trabajo u horario, enfermedad, cambio de presentación o pausa indicada por su médico; volver tras semanas difíciles | S20: plan "si algo cambia" actualizado |
-| C3 | S21–S24 | Tu sistema propio | Medición a 6 meses (ver 08); revisión del plan de comida con la nutrióloga; plan de mantenimiento; repaso de focos rojos | S24: rúbrica de 4 escenarios + tablero a 6 meses |
+| C3 | S21–S24 | Tu sistema propio | Medición a 6 meses (ver 08); revisión del plan de comida con la nutrióloga; plan de mantenimiento; repaso de focos rojos | S24: rúbrica de 4 escenarios (los mismos de S04, mismo texto y criterio) + tablero a 6 meses |
 
 **Señales → persona:** las mismas del núcleo (ver 06); además, la inactividad de 2 semanas o más activa el reenganche del coach (ver 05). Tamizaje breve cada vez que cambie el tratamiento (06 §2.1).
 
@@ -526,8 +526,8 @@ Piezas cortas (3–5 lecciones) que se activan cuando hacen falta, no por calend
 | NUT-5 Súper y etiquetas | | | | | | | | E/C | | | | | | r |
 | NUT-6 ⚠ Comer para evitar molestias | | | E | E/C | C | | | | | | | | C | |
 | NUT-7 Qué le cae bien | | | b | E | | | | | | | | E/C | | |
-| EJE-1 Fuerza 2–3/semana | | | | | E | E | | | C | | | E/C | | r |
-| EJE-2 Caminar a diario | | | E | | E | | | | C | | | | C | r |
+| EJE-1 Fuerza 2–3/semana | | | | | E | E | | | | C | | E/C | | r |
+| EJE-2 Caminar a diario | | | E | | E | | | | | C | | | C | r |
 | EJE-3 Medir pasos | b | b | E | | C | | | | | | | | | |
 | EJE-4 Registrar ejercicio y kcal | | | | | | | | E/C | | | | | | |
 | EJE-5 Deporte que le guste | | | | | | | | | | E | r | E | C | |

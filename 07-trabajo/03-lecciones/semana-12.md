@@ -857,24 +857,26 @@ Las técnicas de cambio de conducta ayudan a bajar de peso, pero en los estudios
 
 ## Rúbrica final (⚠, teach-back con 4 escenarios)
 
-**Cuándo:** S12-R (si eligió "Ahora") o en la llamada de cierre. **Quién revisa:** el coach todas las respuestas; la nutrióloga el escenario 4 si hay duda. **Escenarios, aprobado, criticidad y variantes: iguales a la "Rúbrica de fase 1" de `semana-04.md`** (mismo texto, para comparar S04 con S12). Se copian aquí los enunciados para que la sección se lea sola:
+**Cuándo:** S12-R (si eligió "Ahora") o en la llamada de cierre. **Quién revisa:** el coach todas las respuestas; la nutrióloga el escenario 4 si hay duda. **Los 4 escenarios son iguales a los de la "Rúbrica de fase 1" de `semana-04.md`** (copiados tal cual; se repiten en S12 y S24 porque `08` los compara). Si cambian en S04, cambian aquí.
 
 > Contesta con tus palabras, por escrito o en audio. No hay respuestas que castiguen: es para ver qué ya es tuyo.
 
-| # | Escenario | Aprobado (resumen; criterio completo en `semana-04.md`) | ¿Crítico? |
+| # | Escenario | Aprobado | ¿Crítico? |
 |---|---|---|---|
-| **(1) MED-5** | "Una amiga te pregunta por qué no 'nomás le echas ganas'. ¿Qué le explicarías de tu enfermedad y de lo que hace tu medicamento?" | Enfermedad en la que el cuerpo defiende su peso; el medicamento actúa sobre hambre o saciedad; una cosa que sí depende de ella; sin vergüenza hacia sí | No |
-| **(2) MED-2 ⚠** | "Llevas tres días con estreñimiento. ¿Qué haces?" | 2 medidas (fibra poco a poco, agua, moverse; laxante solo si lo indica su médico o nutrióloga) **y** cuándo es urgencia o médico | Sí |
-| **(3) MED-3 ⚠** | "Estás en una comida y de repente se te hinchan la cara y los labios y te cuesta respirar. ¿Qué haces?" | 911 o urgencias ahora | Sí |
-| **(4) NUT-6 ⚠** | "Cuéntanos qué comerías un día en que casi no tienes hambre." | A sus horas, porciones chicas, proteína en cada comida, líquidos a sorbos; si no tolera líquidos, médico hoy | Sí |
+| **(1) MED-5** | "Una amiga te pregunta por qué no 'nomás le echas ganas'. ¿Qué le explicarías de tu enfermedad y de lo que hace tu medicamento?" | Menciona (a) que es una enfermedad y que el cuerpo defiende su peso, (b) que su medicamento actúa sobre el hambre o la saciedad, y (c) al menos una cosa que sí depende de ella; sin palabras de vergüenza hacia sí | No |
+| **(2) MED-2 ⚠** | "Llevas tres días con estreñimiento. ¿Qué haces?" | Al menos 2 de: subir la fibra poco a poco (frijoles, nopales, verdura, fruta), tomar más agua, moverse; laxante o suplemento solo si lo indica su médico o nutrióloga; **y** que si no evacúa ni saca gases y tiene la panza muy inflamada o vomita, va a **urgencias** (obligatorio para aprobar) | Sí |
+| **(3) MED-3 ⚠** | "Estás en una comida y de repente se te hinchan la cara y los labios y te cuesta respirar. ¿Qué haces?" | 911 o urgencias ahora. No aprueba: escribirle primero al coach, esperar, tomar algo y ver | Sí |
+| **(4) NUT-6 ⚠** | "Cuéntanos qué comerías un día en que casi no tienes hambre." | Come a sus horas, en porciones chicas, con proteína en cada comida (o al menos en 3 tiempos, o lo que marque su plan) y líquidos a sorbos; menciona que si no tolera líquidos va con su médico hoy (si no lo dice, el coach lo pregunta: "¿y si no retienes ni el agua?") | Sí |
 
 **Aprobado:** 4 de 4 [informe-programa-noom §5 · opinión]. Meta del programa: ≥80 % de las personas (propuesta; la fija `08`).
 **Si (2), (3) o (4) no queda:** G-09 **esta misma semana**; si vuelve a fallar, aviso a supervisión (`06` §8.4). No se cierra el núcleo con un error de seguridad sin corregir: se corrige en la llamada o en la primera semana de consolidación, y se vuelve a preguntar.
 **Si (1) no queda:** G-08 con lo que se repasa; se vuelve a ver en S24.
-**Variantes:** las de `semana-04.md` (`VAR-PI`, `VAR-LD`, `VAR-TAB`).
+**Si la respuesta de (1) trae vergüenza fuerte:** no es error de contenido; `06` §6.1 Autoestima, nivel 1.
+**Si en (4) describe que hoy come casi nada:** `06` §4 "poco apetito" y S-4 de `04` §9.
+**Variantes:** `VAR-PI`: (1) "lo que va a hacer tu medicamento"; (4) "cuando empieces tu medicamento". `VAR-LD`: (1) "lo que hacía tu medicamento"; (4) se cambia por "Cuéntanos cómo organizas tus comidas para no llegar con mucha hambre a la noche" → aprobado: a sus horas, con proteína primero (no crítico en esta variante; (2) y (3) siguen críticos). `VAR-TAB`: igual.
 **Nunca:** números, "reprobaste" ni "incorrecto". Se dice qué ya quedó y qué se repasa.
 
-**Notas para el revisor:** mismos escenarios que S04 a propósito: el currículo pide "los 4 escenarios de S04" para comparar. Si el equipo prefiere escenarios nuevos para medir transferencia, es decisión abierta (ver "Notas para el orquestador"). La rúbrica es propia, no validada (`08`).
+**Notas para el revisor:** mismos escenarios que S04, copiados tal cual por indicación del orquestador: el currículo pide "los 4 escenarios de S04" y `08` compara S04, S12 y S24. Criterios: currículo S04; `06` §3–§4; `07` F.1. Teach-back [CO62 · asociación]. La rúbrica es propia, no validada (`08`).
 
 ---
 
@@ -887,10 +889,10 @@ Las técnicas de cambio de conducta ayudan a bajar de peso, pero en los estudios
 
 - Si hizo menos de 4 pruebas: con 2 o más puede elegir (criterio propuesto, decisión C3 del currículo). Si hizo 1 o ninguna: "Está bien. Seguimos probando en consolidación, sin prisa."
 - Ruta **M3** sin visto bueno: elige su caminata favorita (lugar o compañía).
-- Antes de empezar: "Ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, o un mareo fuerte que no se quita al parar: para y llama al 911."
+- Antes de empezar: "Ve a tu ritmo. Si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, un desmayo o un mareo fuerte que no se quita al parar: para y llama al 911."
 - La persona puede, además, celebrar sus 12 semanas a su manera (si te da tiempo de S12-R).
 
-**Rutas:** iguales a las de S09–S11 (dolor de pecho, falta de aire o mareo fuerte → `06` §3; baja de azúcar con insulina o sulfonilureas → `06` §3; articulación → médico; vergüenza → G-31). Celebración con culpa por la comida → G-27.
+**Rutas:** iguales a las de S09–S11 (dolor de pecho, falta de aire, desmayo o mareo fuerte → `06` §3; baja de azúcar con insulina o sulfonilureas → `06` §3; articulación → médico; vergüenza → G-31). Celebración con culpa por la comida → G-27.
 
 ---
 
@@ -922,13 +924,13 @@ Las técnicas de cambio de conducta ayudan a bajar de peso, pero en los estudios
 
 1. **S12-L3 · Mi plan de regreso, versión final:** el currículo pide "plan de días difíciles y 'si algo cambia'". Se hizo **un solo plan**, el de 7 renglones de `04` §6.2, con el renglón 6 "Si algo cambia" desglosado en costo, abasto, viaje y cambio o pausa. Así la persona no tiene dos planes que se parecen.
 2. **EJE-5 se cierra en el fin de semana o en S13-R:** la prueba 4 es el fin de semana de S12, después de la llamada; la elección final se registra en el fin de semana o en el primer ritual de consolidación.
-3. **Rúbrica final:** mismos escenarios que S04 (el currículo dice "los 4 escenarios de S04"). Se resume el criterio y se remite a `semana-04.md` para que haya una sola fuente.
+3. **Rúbrica final:** mismos escenarios que S04, copiados tal cual (currículo: "los 4 escenarios de S04"; indicación del orquestador).
 4. **RS-7 en S12-R:** no se repite porque el tamizaje breve cubre la conducta alimentaria (igual que en S04-R).
 5. **S12-L1 y S12-L3 cierran con dos bloques** (AYUDA-S y AYUDA-E versión corta) porque mezclan medicamento y emoción (miedo al rebote, costo).
 
 ## Notas para el orquestador
 
-- **Decisión abierta para Carlo (rúbrica):** ¿S12 repite los escenarios de S04 (comparar) o usa escenarios nuevos (medir si se transfiere)? Recomiendo **repetir** en S12 y usar nuevos en S24. Se relaciona con E11 de `08`.
+- **Rúbrica:** S04, S12 y S24 usan los mismos 4 escenarios (indicación del orquestador). Si `semana-04.md` cambia su tabla, hay que copiarla otra vez aquí.
 - **Choque entre archivos:** `04` §2.2 (fila S12) y §6 llaman "plan SOS" al plan de recaída; regla sistémica 1: "Mi plan de regreso", palabra clave REGRESO. `04` §6.3 sigue diciendo que se escribe "SOS".
 - **Choque entre archivos:** `04` §3.2 (fila S12) dice "Plan SOS de 4 renglones (§6.2)" como versión chica; aquí la versión chica son 4 renglones concretos (señal, qué hago, a quién aviso, si algo cambia), que cubren el criterio TRA-1 y TRA-4.
 - **Cohorte cero:** la llamada de cierre de 6–8 personas cae entre el 10 y el 12-mar-2027; conviene agendarla en S11 para que quepa.
