@@ -323,7 +323,7 @@ Respuestas:
 - **2 o 1:** "Gracias por contarlo. Te proponemos una alarma para la comida que más se te pasa."
 - **Casi nada:** "Gracias por decírnoslo. Esto merece cuidado y no lo tienes que resolver {sola|solo}. Lo vemos con la nutrióloga. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (Nivel 1–2; `06` §4.)
 - **Miedo a subir:** pantalla aparte: "Gracias por confiarlo. Mucha gente lo siente y tiene ayuda. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." + AYUDA-E. (Nivel 2; `06` §6.1 Restricción por miedo.)
-- **Mareo o debilidad:** "Gracias por avisar. Si te desmayas, estás {confundida|confundido}, se te altera la vista o tienes dolor u opresión en el pecho: urgencias o 911. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §3–§4.)
+- **Mareo o debilidad:** "Gracias por avisar. Si el mareo es fuerte, habla hoy con tu médico. Si te desmayas, estás {confundida|confundido}, se te altera la vista o tienes dolor u opresión en el pecho: urgencias o 911. Tu coach te escribe [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (`06` §3–§4.)
 
 **Quiz que no castiga**
 
@@ -355,7 +355,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`) + AYUDA-E versión corta (por el miedo a comer).
 
 **Nivel 3 · A fondo**
-Con estos medicamentos las personas comen bastante menos: en revisiones de estudios, entre 16 % y 39 % menos energía [NU08 · opinión] [NU18 · asociación], y en ensayos con semaglutida bajaron el apetito y lo que se comía en una comida libre [NU09 · ensayo] [NU10 · ensayo]. Los consensos de nutrición para GLP-1 dicen que el reto principal es comer suficiente y de calidad, con proteína en cada comida, y sugieren comer por horario con recordatorios cuando el apetito es muy bajo [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]. En una cohorte grande de personas con diabetes tipo 2 que usaban estos medicamentos, el 12.7 % tuvo alguna deficiencia de nutrientes diagnosticada a los 6 meses [NU23 · asociación]; las revisiones describen riesgo de deficiencias y de pérdida de músculo cuando se come muy poco [NU22 · asociación]. La idea de que pasar muchas horas sin comer termina en antojo fuerte viene de la práctica clínica (opinión, s/d de estudio). Cuántas horas se puede pasar sin comer y cuántas colaciones lleva cada persona lo decide la nutrióloga (pregunta abierta en `preguntas-y-decisiones.md`).
+Con estos medicamentos las personas comen bastante menos: en revisiones de estudios, entre 16 % y 39 % menos energía [NU08 · opinión] [NU18 · asociación], y en ensayos con semaglutida bajaron el apetito y lo que se comía en una comida libre [NU09 · ensayo] [NU10 · ensayo]. Los consensos de nutrición para GLP-1 dicen que el reto principal es comer suficiente y de calidad, con proteína en cada comida, y sugieren comer por horario con recordatorios cuando el apetito es muy bajo [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]. En una cohorte grande de personas con diabetes tipo 2 que usaban estos medicamentos, el 12.7 % tuvo alguna deficiencia de nutrientes diagnosticada a los 6 meses [NU23 · asociación]; las revisiones describen riesgo de deficiencias y de pérdida de músculo cuando se come muy poco [NU22 · asociación]. La idea de que pasar muchas horas sin comer termina en antojo fuerte viene de la práctica clínica (opinión, s/d de estudio). Cuántas horas se puede pasar sin comer y cuántas colaciones lleva cada persona lo decide su nutrióloga.
 
 **Variantes por entrada**
 - `VAR-PI`: T1: "Cuando empieces tu medicamento, es normal tener menos hambre…". T8: "Hoy, ¿cómo comes en un día normal?" y se agrega: "Es más fácil empezar con la proteína ya, antes de que baje el hambre."
@@ -385,6 +385,7 @@ Con estos medicamentos las personas comen bastante menos: en revisiones de estud
 | "Ya no me da hambre, ¿me bajo la dosis?" | Texto | §5.1 | Guion de 3 pasos; plantilla de consulta |
 
 **Notas para el revisor**
+- Movido del nivel 3: horas sin comer y colaciones siguen como pregunta abierta con la nutrióloga en `preguntas-y-decisiones.md` ("Comer sin hambre").
 - Se come 16–39 % menos: [NU08 · opinión] [NU18 · asociación]; ensayos de apetito e ingesta: [NU09 · ensayo] [NU10 · ensayo]. La cifra no se muestra a la persona.
 - "Lo primero que se queda corto es la proteína": `06` I1 y [NU02 · opinión (consenso)]; comer muy poco y deficiencias: [NU23 · asociación] [NU22 · asociación].
 - Músculo y pérdida de peso; proteína y ejercicio lo cuidan: [NU41 · ensayo] [EJ23 · ensayo]; `07` A1–A3.
@@ -490,7 +491,7 @@ Respuesta: "Listo. Mañana en la noche tu registro te pregunta en cuáles hubo."
 > *Imagen: el ícono de la mano con una palomita.*
 
 **Nivel 3 · A fondo**
-Los consensos de nutrición para personas con GLP-1 ponen la proteína como prioridad en cada comida y sugieren comerla primero cuando el apetito es poco, para llegar a la meta [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]. En metaanálisis de ensayos, las dietas con más proteína durante la pérdida de peso conservaron más masa libre de grasa [NU41 · ensayo], y fue la única estrategia que mostró ayudar a no recuperar peso [NU47 · ensayo]. Las metas en gramos (por kilo de peso o por comida) vienen de consensos y revisiones, no de ensayos con GLP-1, y varían entre fuentes [NU02 · opinión (consenso)] [NU21 · opinión] [NU44 · opinión]; por eso Lunes usa palmas y la cantidad de cada persona la define su nutrióloga (`07` C.2–C.3). Con enfermedad renal, la meta de proteína la pone su médico o nutrióloga (`06` E4).
+Los consensos de nutrición para personas con GLP-1 ponen la proteína como prioridad en cada comida y sugieren comerla primero cuando el apetito es poco, para llegar a la meta [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]. En metaanálisis de ensayos, las dietas con más proteína durante la pérdida de peso conservaron más masa libre de grasa [NU41 · ensayo], y fue la única estrategia que mostró ayudar a no recuperar peso [NU47 · ensayo]. Las metas en gramos (por kilo de peso o por comida) vienen de consensos y revisiones, no de ensayos con GLP-1, y varían entre fuentes [NU02 · opinión (consenso)] [NU21 · opinión] [NU44 · opinión]; por eso Lunes usa palmas y la cantidad de cada persona la define su nutrióloga. Con enfermedad renal, la meta de proteína la pone su médico o nutrióloga.
 
 **Variantes por entrada**
 - `VAR-PI`: T1: "Empezar con la proteína desde ahora es más fácil que esperar a que baje el hambre." El resto igual.
@@ -508,6 +509,7 @@ Los consensos de nutrición para personas con GLP-1 ponen la proteína como prio
 | "Casi no comí" en RB-1 2 días seguidos | Registro | S-4 de `04` §9 | Nutrióloga ≤24 h |
 
 **Notas para el revisor**
+- Movido del nivel 3: palmas y metas en gramos, `07` C.2–C.3; proteína con enfermedad renal, `06` E4.
 - Proteína primero en cada comida: [NU01 · opinión (consenso)] [NU02 · opinión (consenso)]; masa magra: [NU41 · ensayo]; mantener: [NU47 · ensayo].
 - Lista de ejemplos de proteína: decisión del orquestador (2026-11-23) y `07` B.2, B.4. Frijol = Rendidor (también trae proteína), "frijoles con queso o huevo": `07` B.2.
 - Palma como medida: `07` D.1 (estimación; validez s/d). Palmas por comida: valor a validar por nutrióloga (`07` C.3).
@@ -749,7 +751,7 @@ Respuesta: "Listo. Desde ahí vamos subiendo de a un vaso, si tú quieres." (Pun
 **Cuándo pedir ayuda:** AYUDA-S (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo**
-Un consenso de nutrición para GLP-1 recomienda más de 2 litros de líquidos al día, más con calor, ejercicio, diarrea o vómito, y usar la orina oscura como señal de que falta agua [NU02 · opinión (consenso)]. Una revisión práctica sugiere tomar a sorbos durante el día y no mucho de golpe con la comida [NU16 · opinión]. Vomitar o tener diarrea sin retener líquidos puede deshidratar y dañar los riñones; la información para prescribir autorizada en México advierte de este riesgo [NU01 · opinión (consenso)] [RG11 · regulatorio]. Con insuficiencia cardiaca o enfermedad renal, la meta de líquidos la pone el médico [NU02 · opinión (consenso)]. Las cifras son de consenso, no de ensayos, y la meta de cada persona la valida la nutrióloga (`07` F.3).
+Un consenso de nutrición para GLP-1 recomienda más de 2 litros de líquidos al día, más con calor, ejercicio, diarrea o vómito, y usar la orina oscura como señal de que falta agua [NU02 · opinión (consenso)]. Una revisión práctica sugiere tomar a sorbos durante el día y no mucho de golpe con la comida [NU16 · opinión]. Vomitar o tener diarrea sin retener líquidos puede deshidratar y dañar los riñones; la información para prescribir autorizada en México advierte de este riesgo [NU01 · opinión (consenso)] [RG11 · regulatorio]. Con insuficiencia cardiaca o enfermedad renal, la meta de líquidos la pone el médico [NU02 · opinión (consenso)]. Las cifras son de consenso, no de ensayos, y la meta de cada persona la valida su nutrióloga.
 
 **Variantes por entrada**
 - `VAR-PI`: T1: "Cuando empieces, vas a comer menos y vas a recibir menos agua de la comida…". El resto igual.
@@ -767,6 +769,7 @@ Un consenso de nutrición para GLP-1 recomienda más de 2 litros de líquidos al
 | Elige a) o c) en P2 | Quiz | Objetivo crítico NUT-6 | G-09 esta semana |
 
 **Notas para el revisor**
+- Movido del nivel 3: meta de líquidos y su traducción a vasos, `07` F.3.
 - Meta de líquidos >2 L, más con calor, ejercicio, diarrea o vómito; orina oscura: [NU02 · opinión (consenso)]; sorbos y no mucho con la comida: [NU16 · opinión]; "8 vasos" es la traducción de `07` F.3 y `04` §4.5 (valor a validar por nutrióloga).
 - Deshidratación y riñón: [NU01 · opinión (consenso)] [RG11 · regulatorio]; acción de `06` §3.
 - Con corazón o riñón, la meta la pone el médico: [NU02 · opinión (consenso)]; `04` §4.5.

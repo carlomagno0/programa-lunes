@@ -119,7 +119,7 @@ Si fue "no supe hacer un ejercicio" (capacidad): tarjeta "Para saber más" de S0
 
 **R3.1 · Tu acción de esta semana**
 > Esta semana tu acción es **conocer de cerca lo que comes**: 3 días de registro detallado, dos entre semana y uno de fin de semana.
-> Son unos 10 minutos al día. Mandas foto o 3 palabras de lo que comes, con la medida de tu mano.
+> Son unos 5 minutos al día. Mandas foto o 3 palabras de lo que comes, con la medida de tu mano.
 > No cambies nada: queremos ver tu día real.
 >
 > *Imagen: un celular con la foto de un plato y "pollo, una palma; 2 tortillas".*
@@ -292,7 +292,7 @@ Respuesta esperada (✔): caldo de pollo o pepino → tortilla de maíz → caca
 > *Imagen: los cuatro íconos del Plato de 4, todavía sin nombre.*
 
 **Nivel 3 · A fondo (botón "Para saber más")**
-La densidad calórica es cuánta energía trae cada gramo de comida: el agua y la fibra la bajan; la grasa, el azúcar y lo seco la suben (`07` B.1). En usuarios de un programa digital, comer alimentos menos densos y saber más de nutrición se asoció con bajar más de peso a 18 meses, pero es una asociación con pocas personas, no prueba causa [N07 · asociación]. En un ensayo pequeño con personas internadas, una dieta de ultraprocesados a libre demanda hizo comer unas 500 kcal más al día que una sin ultraprocesados [NU53 · ensayo]; no es lo mismo que la densidad, pero va en la misma dirección. El índice no trae un estudio sobre enseñar densidad por sí sola (s/d). Con estos medicamentos, el reto suele ser comer suficiente, por eso la proteína va primero [NU01 · opinión (consenso)].
+La densidad calórica es cuánta energía trae cada gramo de comida: el agua y la fibra la bajan; la grasa, el azúcar y lo seco la suben. En usuarios de un programa digital, comer alimentos menos densos y saber más de nutrición se asoció con bajar más de peso a 18 meses, pero es una asociación con pocas personas, no prueba causa [N07 · asociación]. En un ensayo pequeño con personas internadas, una dieta de ultraprocesados a libre demanda hizo comer unas 500 kcal más al día que una sin ultraprocesados [NU53 · ensayo]; no es lo mismo que la densidad, pero va en la misma dirección. El índice no trae un estudio sobre enseñar densidad por sí sola (s/d). Con estos medicamentos, el reto suele ser comer suficiente, por eso la proteína va primero [NU01 · opinión (consenso)].
 
 **Variantes por entrada**
 - `VAR-PI` y `VAR-YT` con poca hambre: T6 va **antes** de T2 y se marca como "lo más importante para ti". El coach recuerda que el registro de esta semana es para ver si **llegas** a tu proteína, no para recortar.
@@ -312,6 +312,7 @@ La densidad calórica es cuánta energía trae cada gramo de comida: el agua y l
 | Culpa por comer algo concentrado | Texto | §6.1 Emociones esperables, nivel 0–1 | G-10 si es un "ya la regué" |
 
 **Notas para el revisor**
+- Movido del nivel 3: definición de densidad, `07` B.1.
 - Densidad y resultados: [N07 · asociación] (matriz de Noom; solo el dato, sin su sistema de colores); ultraprocesados: [NU53 · ensayo] (n=20, internados); densidad como tal: s/d en el índice (`01` NUT-2).
 - Ejemplos "nopales con panela vs media concha" y "uvas vs pasas": `07` G.2.
 - "Concentrado nutritivo" en días de poca hambre: `07` B.7 (la nutrióloga decide cuánto, sobre todo con náusea).
@@ -685,7 +686,7 @@ Respuesta: "¡Así se registra! Esos días te recordamos en la mañana y te preg
 **Cuándo pedir ayuda:** AYUDA-E versión corta (por la angustia al registrar).
 
 **Nivel 3 · A fondo (botón "Para saber más")**
-En una revisión de estudios, registrar lo que se come se asoció de forma constante con bajar de peso [CO47 · asociación]. Pero con estos medicamentos, los expertos proponen menos "contar" y más proteína, calidad, fuerza y un plan a largo plazo [CO03 · opinión], y los datos de una app comercial no sirven para fijar cuánto registro es obligatorio [N46 · asociación]. Por eso en Lunes el registro detallado es una práctica de 3 días, con revisión de la nutrióloga, y después es opcional. Registrar con foto es una forma de monitoreo que proponen los consensos [NU01 · opinión (consenso)]. Las kcal de cada persona se muestran como rango: el programa no pone un número mínimo ni máximo; lo decide la nutrióloga (`07` C.2).
+En una revisión de estudios, registrar lo que se come se asoció de forma constante con bajar de peso [CO47 · asociación]. Pero con estos medicamentos, los expertos proponen menos "contar" y más proteína, calidad, fuerza y un plan a largo plazo [CO03 · opinión], y los datos de una app comercial no sirven para fijar cuánto registro es obligatorio [N46 · asociación]. Por eso en Lunes el registro detallado es una práctica de 3 días, con revisión de la nutrióloga, y después es opcional. Registrar con foto es una forma de monitoreo que proponen los consensos [NU01 · opinión (consenso)]. Las kcal de cada persona se muestran como rango: el programa no pone un número mínimo ni máximo; lo decide tu nutrióloga.
 
 **Variantes por entrada**
 - `VAR-PI` y `VAR-YT` con poca hambre: T7 va después de T3.
@@ -703,6 +704,7 @@ En una revisión de estudios, registrar lo que se come se asoció de forma const
 | Pide "¿cuántas kcal debo comer?" | Texto | `07` C.2 (s/d; lo decide la nutrióloga) | "Eso lo define tu nutrióloga contigo"; prepara la pregunta |
 
 **Notas para el revisor**
+- Movido del nivel 3: kcal sin mínimo ni máximo en el programa, `07` C.2.
 - Automonitoreo: [CO47 · asociación]; carga del registro con GLP-1: [CO03 · opinión]; dosis de registro: [N46 · asociación] (matriz de Noom; solo el dato); foto: [NU01 · opinión (consenso)].
 - Herramienta y mensajes M-RD-01 a M-RD-04: `04` §2.9 (en la lección se reescriben con la voz del sistema, "te recordamos"). Devolución de 3 datos y kcal en rango: `07` G.4; `04` §2.9.
 - Energía mínima: s/d en el programa; lo decide la nutrióloga (`preguntas-y-decisiones.md`, "Energía mínima").

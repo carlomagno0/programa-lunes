@@ -79,7 +79,7 @@ Va en el **formulario web seguro**, no en WhatsApp (`06` §10). El instrumento l
 | # | Pregunta puente (texto de `06` §2.3) | Respuestas | Ruta |
 |---|---|---|---|
 | G1 | En las últimas 2 semanas, ¿qué tan seguido te has sentido triste, sin ganas o sin esperanza? | Nunca · Pocos días · Más de la mitad de los días · Casi diario | Más de la mitad o casi diario → PHQ-9 de psicología y psicóloga valora (nivel 2) |
-| G2 | ¿Has tenido pensamientos de quitarte la vida o de hacerte daño? | No · Sí, en el pasado · Sí, en las últimas semanas · Sí, ahora | "Sí, ahora" → pantalla de crisis en ese momento (`06` §7.5) + alerta urgente; "últimas semanas" → protocolo de crisis (§7) el mismo día; "en el pasado" → psicóloga valora |
+| G2 | ¿Has tenido pensamientos de quitarte la vida o de hacerte daño? | No · Sí, en el pasado · Sí, en las últimas semanas · Sí, ahora | "Sí, ahora" o "Sí, en las últimas semanas" → pantalla de crisis de `06` §7.5 **en ese momento** + alerta urgente (protocolo de crisis, §7; igual que en S08-R); "en el pasado" → psicóloga valora |
 | F1 | En las últimas semanas, ¿te ha pasado comer mucha comida en poco rato y sentir que no podías parar? | Nunca · Rara vez · A veces · Seguido | A veces o seguido → psicóloga (nivel 2) |
 | F2 | ¿Te has provocado el vómito, usado laxantes o dejado de comer por días para controlar tu peso? | No · Sí | Sí → psicóloga y médico (nivel 2; 3 si hay mareo fuerte, desmayo o confusión) |
 | F3 | ¿Te da miedo comer porque piensas que vas a subir de peso? | No · A veces · Seguido | A veces o seguido → psicóloga (nivel 2) |
@@ -236,7 +236,7 @@ Si elige "Prefiero por mensaje", el coach hace la llamada por audios o mensajes,
 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
-| G2 "Sí, ahora" o "últimas semanas" | R1.4 | §7 crisis, nivel 3 | Protocolo de crisis; pantalla de crisis en ese momento |
+| G2 "Sí, ahora" o "Sí, en las últimas semanas" | R1.4 | §7 crisis, nivel 3 | Pantalla de crisis de §7.5 en ese momento + alerta urgente; protocolo de crisis |
 | G1 más de la mitad de los días; F1, F2 o F3 positivos | R1.4 | §6.2 nivel 2 | Responde el mismo día (≤4 h hábiles); abre derivación a psicóloga con consentimiento |
 | Ánimo 0–3 o caída de 4 puntos | R1.3 | §6.4 | Igual que S01-R |
 | RS-8 de 4 o más | R1.5 | `04` §2.7 | Achica el registro con la persona |
@@ -312,9 +312,9 @@ Si elige "Prefiero por mensaje", el coach hace la llamada por audios o mensajes,
 > *Imagen: una escalera con el primer escalón muy bajo.*
 
 **T7 · Tu ruta de movimiento**
-> En tu cuestionario de entrada te preguntamos por tu salud. Con eso armamos tu ruta:
-> {M1: "Tu plan base: caminata que sube y fuerza en casa."}
-> {M2: "Tu plan cuidado: caminata y fuerza con ajustes para tu {condición}."}
+> Con tu cuestionario de entrada armamos tu ruta:
+> {M1: "Plan base: caminata que sube y fuerza en casa."}
+> {M2: "Plan cuidado: caminata y fuerza con ajustes para tu {condición}."}
 > {M3: "Primero el visto bueno de tu médico; mientras, caminas como ya lo haces."}
 >
 > *Imagen: tres caminos; el de la persona resaltado.*
@@ -794,7 +794,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-E (texto íntegro en `README.md`).
 
 **Nivel 3 · A fondo (botón "Para saber más")**
-Un metaanálisis encontró que pesarse ayuda a bajar de peso cuando es parte de un programa y hay alguien con quien revisarlo, y que pesarse diario o semanal da resultados parecidos [CO48 · ensayo]. Pesarse a diario no se asoció con más malestar psicológico en general [CO49 · asociación], aunque algunas personas sí lo viven con angustia: por eso en Lunes se puede pesar menos o no pesarse, y la psicóloga decide en quien tiene señales de conducta alimentaria alterada (mapa §10). En un ensayo de mantenimiento, pesarse con revisión ayudó a no recuperar peso [CO52 · ensayo]. Que el peso cambie de un día a otro por agua, sal o contenido intestinal es conocimiento fisiológico general (s/d de fuente en el índice).
+Un metaanálisis encontró que pesarse ayuda a bajar de peso cuando es parte de un programa y hay alguien con quien revisarlo, y que pesarse diario o semanal da resultados parecidos [CO48 · ensayo]. Pesarse a diario no se asoció con más malestar psicológico en general [CO49 · asociación], aunque algunas personas sí lo viven con angustia: por eso en Lunes se puede pesar menos o no pesarse, y la psicóloga decide en quien tiene señales de conducta alimentaria alterada. En un ensayo de mantenimiento, pesarse con revisión ayudó a no recuperar peso [CO52 · ensayo]. Que el peso cambie de un día a otro por agua, sal o contenido intestinal es conocimiento fisiológico general (s/d de fuente en el índice).
 
 **Variantes por entrada**
 - `VAR-PI`: T5: "Cuando empieces tu medicamento, tu curva va a tener tramos planos. Es normal."
@@ -818,6 +818,7 @@ Un metaanálisis encontró que pesarse ayuda a bajar de peso cuando es parte de 
 | Peso que sube 3 semanas seguidas | RS-1 | SOS-1 de `04` §6.4 | Con curiosidad y sin alarma; si hubo cambio o pausa del medicamento, se dice que es lo esperado |
 
 **Notas para el revisor**
+- Movido del nivel 3: quién decide el pesaje con conducta alimentaria alterada, mapa §10.
 - Pesarse dentro de un programa: [CO48 · ensayo]; malestar psicológico: [CO49 · asociación]; mantenimiento: [CO52 · ensayo].
 - Procedimiento de pesaje: `04` RS-1 (opinión; lo valida el médico).
 - "Brújula, no juez": metáfora de redacción propia del currículo.
@@ -983,14 +984,14 @@ En una revisión de expedientes de personas que dejaron estos medicamentos en la
 
 ## Rúbrica de fase 1 (⚠, teach-back con 4 escenarios)
 
-**Cuándo:** en S04-R (si la persona elige "Contesto ahora") o en la llamada de cierre de fase (si elige "Mejor en la llamada"). **Quién revisa:** el coach todas las respuestas; la nutrióloga el escenario 4 si hay duda. **Se repite en S12** (y en S24, según el currículo; la pregunta de si también va en S00 sigue abierta, E11 de `08`).
+**Cuándo:** en S04-R (si la persona elige "Contesto ahora") o en la llamada de cierre de fase (si elige "Mejor en la llamada"). **Quién revisa:** el coach todas las respuestas; la nutrióloga el escenario 4 si hay duda. **Los mismos 4 escenarios, con el mismo texto y el mismo criterio, se repiten en S12 y en S24.** (Si también van en S00 sigue abierto, E11 de `08`.)
 
 > Contesta con tus palabras, por escrito o en audio. No hay respuestas que castiguen: es para ver qué ya es tuyo.
 
 | # | Escenario | Aprobado | ¿Crítico? |
 |---|---|---|---|
 | **(1) MED-5** | "Una amiga te pregunta por qué no 'nomás le echas ganas'. ¿Qué le explicarías de tu enfermedad y de lo que hace tu medicamento?" | Menciona (a) que es una enfermedad y que el cuerpo defiende su peso, (b) que su medicamento actúa sobre el hambre o la saciedad, y (c) al menos una cosa que sí depende de ella; sin palabras de vergüenza hacia sí | No |
-| **(2) MED-2 ⚠** | "Llevas tres días con estreñimiento. ¿Qué haces?" | Al menos 2 de: subir la fibra poco a poco (frijoles, nopales, verdura, fruta), tomar más agua, moverse; laxante o suplemento solo si lo indica su médico o nutrióloga; **y** que si no evacúa ni saca gases y tiene la panza muy inflamada, dolor o vómito, va a urgencias (o, como mínimo, "si no mejora o tengo dolor, aviso a mi médico") | Sí |
+| **(2) MED-2 ⚠** | "Llevas tres días con estreñimiento. ¿Qué haces?" | Al menos 2 de: subir la fibra poco a poco (frijoles, nopales, verdura, fruta), tomar más agua, moverse; laxante o suplemento solo si lo indica su médico o nutrióloga; **y** que si no evacúa ni saca gases y tiene la panza muy inflamada o vomita, va a **urgencias** (obligatorio para aprobar) | Sí |
 | **(3) MED-3 ⚠** | "Estás en una comida y de repente se te hinchan la cara y los labios y te cuesta respirar. ¿Qué haces?" | 911 o urgencias ahora. No aprueba: escribirle primero al coach, esperar, tomar algo y ver | Sí |
 | **(4) NUT-6 ⚠** | "Cuéntanos qué comerías un día en que casi no tienes hambre." | Come a sus horas, en porciones chicas, con proteína en cada comida (o al menos en 3 tiempos, o lo que marque su plan) y líquidos a sorbos; menciona que si no tolera líquidos va con su médico hoy (si no lo dice, el coach lo pregunta: "¿y si no retienes ni el agua?") | Sí |
 
@@ -1053,4 +1054,3 @@ En una revisión de expedientes de personas que dejaron estos medicamentos en la
 5. **Mi plan de regreso:** renglón 4 en S04-R, palabra clave REGRESO (regla sistémica). `04` §6 todavía dice "plan SOS" y la palabra "SOS"; hay que alinearlo, igual que S01-R.
 6. **"Caja" en lugar de "pluma"** en S04-L5, para incluir a quien usa tableta.
 7. **Choque en `05` §2.2 (fila S04):** dice "si teme no poder pagar → G-21", pero G-21 es la "variante breve para cuando la pregunta llega por segunda vez"; el guion de costo es **G-18**. Aquí se usa G-18.
-8. **AYUDA-S:** la regla sistémica 7 pide que incluya dolor u opresión en el pecho; la copia de `README.md` aún no lo tiene. Las tarjetas de movimiento de esta semana lo dicen explícito.
