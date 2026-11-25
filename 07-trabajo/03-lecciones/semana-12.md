@@ -518,13 +518,13 @@ Después de suspender un tratamiento para la obesidad en la vida real, lo que pa
 > *Imagen: una maleta abierta con unos tenis y un estuche.*
 
 **T6 · Interacción: termina Mi plan de regreso (acción principal)**
-> Revisa cada renglón y cambia lo que ya no te quede:
-> 1. Mi señal (2 o 3): ____
+> Revisa y ajusta cada renglón:
+> 1. Mi señal: ____
 > 2. Qué hago: ____
 > 3. A quién aviso: ____
 > 4. Mi primera acción chiquita: ____
 > 5. Lo que me digo: ____
-> 6. Si algo cambia: costo ____ · abasto ____ · viaje ____ · cambio o pausa ____
+> 6. Si algo cambia (costo, abasto, viaje, cambio o pausa): ____
 > 7. Cuándo es más que un tropiezo: ____
 >
 > *Imagen: la tarjeta completa con espacios para escribir.*
