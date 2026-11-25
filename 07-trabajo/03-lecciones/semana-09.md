@@ -480,14 +480,20 @@ Un modelo matemático ajustado a datos de ensayos explica que toda intervención
 >
 > *Imagen: cuatro casillas con íconos: mano, pesa de garrafón, tenis, luna.*
 
-**T6 · Interacción: tu revisión de 4**
+**T6 · Interacción: tu revisión de 4 (dos pantallas seguidas)**
+
+*Pantalla 1*
 > Con tu tablero a la mano, contesta:
-> 1. ¿Hubo proteína en 2 de tus comidas casi diario? (Sí · A veces · No)
+> 1. ¿Hubo proteína en tus comidas, según tu escalón? (Sí · A veces · No)
 > 2. ¿Hiciste tu fuerza 2 veces por semana? (Sí · A veces · No · Todavía no me toca)
+>
+> *Imagen: el tablero con las filas de proteína y fuerza resaltadas.*
+
+*Pantalla 2*
 > 3. ¿Estás cerca de tu meta de pasos o minutos? (Sí · A veces · No)
 > 4. ¿Has dormido bien casi todas las noches? (Sí · Más o menos · No)
 >
-> *Imagen: el tablero con las cuatro filas resaltadas.*
+> *Imagen: el tablero con las filas de pasos y sueño resaltadas.*
 
 Respuestas (el sistema arma una tarjeta con lo que la persona marcó):
 - **Todo "Sí":** "Tus cuatro piezas están en su lugar. Eso es justo lo que sostiene tu equilibrio. Sigue así, y si te preocupa, llévalo a tu consulta."
@@ -684,7 +690,7 @@ Se inserta después de T6 como **T6-B1** (una sola tarjeta, **la del medicamento
 Fuente de la variante: semaglutida, STEP 1: −14.9 % a 68 semanas [ME13 · ensayo]; tirzepatida, SURMOUNT-1: −15.0 % a −20.9 % a 72 semanas [ME15 · ensayo]; vida real: −8.4 % **hasta dejarlo** en una cohorte de 7,938 personas que lo usaron en consulta y después lo dejaron [CO11 · asociación] (regla 8 del orquestador: no se presenta como el promedio de quien sigue usándolo) (cifras de `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md`). **Ojo para el médico:** el rango de tirzepatida corresponde a los tres grupos de dosis del ensayo; la tarjeta no dice cuál es cuál para no hablar de dosis. El médico decide si se muestra el rango o solo el valor menor. Liraglutida, semaglutida en tableta y otras moléculas: sin tarjeta hasta que el médico valide la fuente (s/d aquí). Nunca en kilos, nunca con fecha personal, nunca dos moléculas en la misma pantalla.
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Cambiar una meta de kilos por un peso que se pueda sostener con conductas que la persona puede mantener es una idea de los programas de acompañamiento conductual. En un programa digital, ajustar expectativas poco realistas se asoció con mejores resultados, aunque el estudio no tuvo grupo control [N24 · asociación]. En la práctica, los resultados suelen ser menores que en los ensayos [CO11 · asociación]. Pesa más el tipo de motivación que la cantidad: lo que nace de lo que te importa sostiene mejor el control de peso [CO65 · opinión] [CO56 · asociación] [CO57 · ensayo].
+Cambiar una meta de kilos por un peso que se pueda sostener con conductas que la persona puede mantener es una idea de los programas de acompañamiento conductual. En un programa digital, ajustar expectativas poco realistas se asoció con mejores resultados, aunque el estudio no tuvo grupo control [N24 · asociación]. En la vida real, los resultados suelen ser menores que en los ensayos. Pesa más el tipo de motivación que la cantidad: lo que nace de lo que te importa sostiene mejor el control de peso [CO65 · opinión] [CO56 · asociación] [CO57 · ensayo].
 
 **Variantes por entrada**
 - `VAR-YT` · T1 se agrega: "Si ya llevas tiempo en tratamiento, quizá tu número cambió en el camino. Vale la pena mirarlo otra vez."
@@ -703,7 +709,7 @@ Cambiar una meta de kilos por un peso que se pueda sostener con conductas que la
 
 **Notas para el revisor**
 - "Tu peso de equilibrio" ("el peso que tu cuerpo sostiene con hábitos que sí puedes vivir"): nombre fijado por el orquestador (regla sistémica 4); se parece en la idea a la técnica H6 de Macklin [H6 · opinión], sin su nombre ni su texto. El Nivel 3 no lleva el ID H.
-- Expectativas realistas: [N24 · asociación]. Vida real menor: [CO11 · asociación] (cohorte que usó el medicamento en consulta y después lo dejó; regla 8).
+- Expectativas realistas: [N24 · asociación]. "En la vida real suelen ser menores" va **sin cita** en el Nivel 3 (revisor): CO11 es una cohorte de personas que usaron el medicamento en consulta y después lo dejaron (regla 8); solo se cita en la variante D4-B con su matiz.
 - "Tu salud puede mejorar sin llegar a un número": formulado sin cifra y remitido al médico; afirmaciones específicas (presión, análisis) **s/d en esta lección**, las valida el médico. No se promete evitar enfermedades (`limites.md` §4).
 - Motivación propia: [CO65 · opinión] (en el índice es N5; el currículo lo cita como `marco`), [CO56 · asociación], [CO57 · ensayo].
 - Variante D4-B: [ME13 · ensayo] [ME15 · ensayo] [CO11 · asociación]; salvaguardas de D4-B del mapa §12.
@@ -739,12 +745,12 @@ Cambiar una meta de kilos por un peso que se pueda sostener con conductas que la
 **T2 · Tu cintura**
 > La cintura dice algo que la báscula no: cómo va cambiando tu cuerpo.
 > A veces el peso se queda quieto y la cintura sigue cambiando, sobre todo si haces fuerza.
-> La medimos pocas veces: semana 0, 9, 12 y a los 6 meses.
+> La medimos pocas veces: semana 0, 9 y 12, y a los 6 y 12 meses.
 >
 > *Imagen: una cinta de costura enrollada.*
 
 **T3 · Cómo medirla (procedimiento de Lunes · borrador para el médico)**
-> De pie, descalzo, con la panza relajada y respirando normal.
+> De pie, {descalza|descalzo}, con la panza relajada y respirando normal.
 > La cinta va derecha, pegada a la piel, sin apretar.
 > Mide en {punto de medición que define el médico}, al final de sacar el aire.
 > Siempre en el mismo punto, con la misma cinta.

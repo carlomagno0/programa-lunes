@@ -122,7 +122,9 @@ Si la barrera es "no tengo consulta próxima": el coach ayuda a ver cómo agenda
 > ____
 > Una hora antes, te mandamos un aviso, si quieres: Sí · No, gracias
 
-**R3.3 · Tu registro de esta semana (7 días; textos propuestos, los valida la psicóloga)**
+**R3.3 · Tu registro de esta semana (7 días)**
+
+> **Propuesta s/d, la valida la psicóloga:** el horario (sueño al despertar, ánimo en la noche) y los textos M-S10-1 a M-S10-4. `04` §2.2 solo dice "2 preguntas más en la noche"; hasta que la psicóloga decida, se puede usar esa versión (las dos preguntas en la noche).
 
 En la mañana, a la hora del registro base o al despertar (la persona elige):
 > **M-S10-1:** "Mensaje automático de Lunes: Anoche, ¿cuántas horas dormiste, más o menos?" (lista) Menos de 5 · 5 · 6 · 7 · 8 · 9 o más
@@ -177,7 +179,7 @@ Plantillas G-04 a G-07 y G-08/G-09 de `05` §4.2–4.3. Pregunta de esta semana 
 | Disparador | Dónde | Ruta (`06`) | Qué hace el coach |
 |---|---|---|---|
 | Ánimo semanal 0–3, ≤3 dos semanas seguidas o caída de 4 puntos | R1.4 | §6.4, nivel 1–2 | Pregunta ese día; §6.3 si hay desesperanza |
-| Ánimo diario ≤3 en 3 o más días de la semana (umbral propuesto, s/d; lo fija la psicóloga) | M-S10-4 | §6.4, nivel 1–2 | Mensaje del coach esa semana; si dice que se siente así casi todos los días, nivel 2 (psicóloga) |
+| Ánimo diario ≤3 en 3 o más días de la semana (**propuesta s/d que valida la psicóloga**; mientras tanto rige la regla de `06` §6.4: ≤3 dos semanas seguidas o caída de 4 puntos, sobre el ánimo semanal) | M-S10-4 | §6.4, nivel 1–2 | Si la psicóloga aprueba el umbral: mensaje del coach esa semana. Mientras tanto, el coach **lee** el ánimo diario y aplica la regla vigente; si dice que se siente así casi todos los días, nivel 2 (psicóloga) |
 | Ánimo diario 0–1, o texto con ideas de daño | M-S10-4 o chat | §7, nivel 3 | Protocolo de crisis; se pausan mensajes automáticos |
 | Duerme menos de 5 horas casi todas las noches o "no puedo dormir de la angustia" | M-S10-1, chat | §6.1 Ansiedad, nivel 1–2; médico si es insomnio fuerte | Pregunta qué pasa; psicóloga o médico según el caso |
 | Ronquidos con pausas o despierta sin aire | Chat, L1 | Médico (próxima consulta); plantilla de §5.1 | Ayuda a preparar la pregunta; si falta el aire en reposo → §3 |
@@ -871,6 +873,6 @@ En un análisis de cuatro ensayos con semaglutida, en personas sin enfermedad me
 ## Notas para el orquestador
 
 - **Cohorte de pago:** S10 = 5-abr-2027, después de Pascua. Algunas personas regresan de vacaciones: si alguien estuvo ≥2 semanas sin entrar, aplica RR4 antes de esta semana (`modulos-regreso-y-temporada.md`).
-- **Umbral de ánimo diario:** propuesto aquí (≤3 en 3 o más días de la semana), s/d; lo fija la psicóloga junto con los de `06` §6.4.
+- **Umbral de ánimo diario y registro de sueño al despertar:** propuestas de este archivo, **s/d**; las valida la psicóloga. Mientras tanto rige la regla actual de `06` §6.4 (≤3 dos semanas seguidas o caída de 4 puntos) y la versión de `04` §2.2 (dos preguntas en la noche).
 - **Choque entre archivos:** `05` §2.2 (fila S11) habla de una lista "me cae bien / me cae mal / depende". Las listas oficiales son **"Me cae bien"** y **"Para probar distinto"** (decisión del orquestador; `07` F.8). Conviene corregir `05`.
 - **Choque entre archivos:** `04` §9 (S-5) usa "honesta/o"; la regla 6 pide la variable `{honesta|honesto}`.

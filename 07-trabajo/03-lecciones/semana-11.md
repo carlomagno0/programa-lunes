@@ -187,7 +187,7 @@ Plantillas G-04 a G-07 y G-08/G-09 de `05` §4.2–4.3. Preguntas de esta semana
 |---|---|---|---|
 | (b) de TRA-2 sin 911 ni línea de crisis | R2.2 | Objetivo crítico | G-09 esa misma semana; vuelve a preguntar |
 | La persona dice que (a) o (b) le pasa a ella | R2.2 | §6.1 (nivel 2) o §7 (nivel 3) | Ruta en ese momento; frase fija de contacto |
-| Ánimo diario ≤3 en 3 o más días, o ánimo semanal ≤3 dos semanas | R2.1, R1.4 | §6.4, nivel 1–2 | Pregunta con cuidado; psicóloga si es casi diario |
+| Ánimo semanal ≤3 dos semanas seguidas o caída de 4 puntos (regla vigente); ánimo diario ≤3 en 3 o más días solo si la psicóloga aprueba ese umbral (propuesta s/d de S10) | R2.1, R1.4 | §6.4, nivel 1–2 | Pregunta con cuidado; psicóloga si es casi diario |
 | Insomnio fuerte o ronquidos con pausas en sus datos | R2.1 | Médico; §6.1 Ansiedad si es angustia | Prepara la pregunta para la consulta |
 | Dolor, lesión o síntomas al hacer ejercicio | R3b, chat | Pecho, falta de aire, desmayo o mareo fuerte → §3 (911); articulación → médico | Mensaje modelo de §3; versión adaptada o pausa |
 | Ruta M3 quiere hacer fuerza sin visto bueno | R3b.4 | `04` §4.0; `limites.md` §2 | Prepara la pregunta del visto bueno; no arma rutina |
