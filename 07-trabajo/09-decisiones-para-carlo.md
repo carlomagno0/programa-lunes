@@ -152,6 +152,8 @@ Aquí se juntan **todas** las decisiones que los entregables dejaron abiertas. S
   - Validar el protocolo de crisis, el plan de seguridad mínimo y la línea de crisis (06).
   - Supervisar al coach (05).
   - Revisar toda lección emocional (S01, S06, S08, S10, S12).
+  - Decidir cómo se nombran en las lecciones los enfoques que respaldan la evidencia. Hoy S01-L5 y S06-L1 dicen "terapia de aceptación y compromiso" y "terapia cognitivo-conductual". Una alternativa es "un enfoque psicológico de…".
+  - Revisar el quiz de S06 que trae la opción "Fallaste" como voz de la autocrítica.
   - Validar los umbrales de ánimo y sueño. Hoy la alerta es ánimo de 3 o menos dos semanas seguidas, o una caída de 4 puntos. S10 propone además ánimo diario de 3 o menos en 3 o más días de la semana, y un registro de sueño al despertar (s/d).
 - **Abogado sanitario:**
   - Consentimientos y aviso de privacidad.
