@@ -49,7 +49,7 @@ Estado: `listo para revisión de Carlo` · `pendiente de revisión profesional (
 Noom promete "coaches reales" y en 8 días solo mandó mensajes automáticos escritos en primera persona, como si fueran de alguien (`04-benchmark-noom/…` §3.12 #2). Lunes hace lo contrario:
 
 1. **El coach se presenta con su nombre real** y firma o queda identificado en cada conversación. Nunca se usan nombres inventados ni "personajes".
-2. **Todo mensaje automático empieza con la etiqueta** "Mensaje automático de Lunes:" y **nunca** habla en primera persona como si fuera el coach ("Hola, soy tu coach…" está prohibido en un automático). **Si la persona pidió vista previa discreta** (06 §2.3 M1), la etiqueta es **"Mensaje automático:"** (sin "Lunes"); en el resto de este documento, donde dice "Mensaje automático de Lunes:", se usa esa versión para esas personas.
+2. **Todo mensaje automático empieza con la etiqueta** "Mensaje automático de Lunes:" y **nunca** habla en primera persona como si fuera el coach ("Hola, soy tu coach…" está prohibido en un automático). **Si la persona pidió vista previa discreta** (06 §2.3 CON-1), la etiqueta es **"Mensaje automático:"** (sin "Lunes"); en el resto de este documento, donde dice "Mensaje automático de Lunes:", se usa esa versión para esas personas.
 3. **Si la persona pregunta "¿eres un bot?"**, se contesta con la verdad (G-02).
 4. **Si el coach falta** (vacaciones, enfermedad), se avisa a la persona quién lo cubre, con su nombre, antes de que pase. Nadie escribe "como si fuera" otro coach.
 5. **Lo que el coach promete, lo cumple:** si dice "te escribo el jueves", escribe el jueves. Si no va a poder, avisa antes.
@@ -160,7 +160,7 @@ Abreviaturas: **R** = ritual "Tu lunes"; **PD** = prueba de dominio; ⚠ = objet
 | **S06 · Hambre del cuerpo, hambre de la emoción** | Respuesta al R + revisión del mapa de antojos | Mapa de antojos de 4 días; PD NUT-1; respuestas a la pregunta del R sobre comer sin poder parar o dejar de comer por miedo (06 §6.4) | "¿En qué momento apareció más el antojo? ¿Qué estaba pasando?" | Sospecha de atracón, comer a escondidas o compensar → **nivel 2, psicóloga** (§6 y 06 §6) | PD; patrón principal del mapa; banderas |
 | **S07 · Planear, comprar y leer etiquetas** | Respuesta al R + **revisión de la primera despensa** | Despensa semanal; etiquetas; ejercicio registrado; PD NUT-5 y EJE-4; borrador de plan de 3 días (no se califica) | "¿Qué te funcionó al planear? ¿Qué se atravesó?" | Si no le alcanza para comer → nutrióloga (versión económica) y recurso social (s/d, 07); si usa el ejercicio para "ganarse" la comida → nutrióloga/psicóloga | PD; despensa hecha sí/no; bandera de presupuesto |
 | **S08 · La mesa mexicana · cierre de fase 2** | Respuesta al R + **llamada de cierre de fase** (15–20 min) | 4 semanas de fuerza y caminata (EJE-1, EJE-2); pensamiento de permiso propio y su respuesta; tamizaje breve de la semana 8; "mi para qué" releído | "¿Cómo te fue en la reunión del fin de semana?", "¿Qué pensamiento de permiso te atrapó?" | Si EJE-1 o EJE-2 no se cumplieron → COM-B y ajustar tamaño, sin reproche (G-07); presión familiar fuerte, violencia o alcohol que preocupa → psicóloga (06 §6.1) | PD; criterio EJE cumplido sí/no; tamizaje semana 8 |
-| **S09 · La meseta y tu mejor peso** | Respuesta al R | Cintura y calidad de vida (mitad); tablero integral; PD MED-4, PRO-2, TRA-3 (su lista para la consulta: **que no pida ni sugiera dosis**) | "Si la báscula no se mueve, ¿qué te dices?", "¿Qué le quieres preguntar a tu médico?" | Si quiere comer cada vez menos para "romper" la meseta → nutrióloga; si quiere cambiar su medicamento por su cuenta → G-19/G-20 y médico | PD; lista de consulta lista sí/no |
+| **S09 · La meseta y tu peso de equilibrio** | Respuesta al R | Cintura y calidad de vida (mitad); tablero integral; PD MED-4, PRO-2, TRA-3 (su lista para la consulta: **que no pida ni sugiera dosis**) | "Si la báscula no se mueve, ¿qué te dices?", "¿Qué le quieres preguntar a tu médico?" | Si quiere comer cada vez menos para "romper" la meseta → nutrióloga; si quiere cambiar su medicamento por su cuenta → G-19/G-20 y médico | PD; lista de consulta lista sí/no |
 | **S10 · Sueño, estrés y ánimo** | Respuesta al R + revisión de 7 días de sueño y ánimo | Registro de sueño y ánimo; PD PRO-3/PRO-4 y ⚠ TRA-2 (la situación (b) es obligatoria) | "¿Ves algún patrón entre tu sueño y tu antojo?" | Ánimo ≤3/10 dos semanas seguidas o caída de 4 puntos → nivel 1–2 (06 §6.4); cualquier idea de hacerse daño → **06 §7**; ronquidos con pausas → médico | PD; ánimo promedio; derivaciones |
 | **S11 · Tu movimiento y tu comida, a tu manera** | Respuesta al R + plan de 3 días enviado a la **nutrióloga** | Plan propio de 3 días (NUT-3); lista "me cae bien / me cae mal / depende" (NUT-7); plan de fuerza de 4 semanas; actividad nueva | "¿Qué actividad te dio curiosidad?", "¿Qué comida de tu plan te emociona?" | Plan que la lleva a comer muy poco → nutrióloga; dolor o lesión con ejercicio → médico | PD; plan revisado por nutrióloga sí/no |
 | **S12 · Días difíciles y lo que sigue · cierre del núcleo** | Respuesta al R + **llamada de cierre** (~30 min, guion §2.3) + mensaje de paso a consolidación (G-33) | Tablero S00 vs S12; **rúbrica final ⚠**; PD MED-6, TRA-1, TRA-4, EJE-5, PRO-5/6; plan de días difíciles y "si algo cambia"; tamizaje breve de la semana 12 | "¿Qué ya es tuyo?", "¿Cuál es tu señal temprana de que te estás saliendo?" | Qué tan seguido quiere contacto en consolidación (base: cada 15 días); correcciones de la rúbrica; derivaciones abiertas que pasan a consolidación | Rúbrica final; tablero; plan de días difíciles; acuerdo de consolidación |
@@ -175,7 +175,7 @@ Las llamadas siguen el mismo esqueleto: **saludo y permiso → la persona cuenta
 
 #### Llamada de bienvenida (S00, 15–20 min)
 
-Duración alineada con 06 §2.1 punto 6. Va **después** del formulario de tamizaje (que empieza con el bloque M de consentimiento, canal, contacto de emergencia y ciudad, 06 §2.3) y de la revisión humana de banderas. Si hubo amarillo en F o G, la psicóloga hace además su propia llamada (06 §2.1). Lo que no cabe en la llamada (horarios finos, acuerdo de reenganche completo) se termina por mensaje (G-01, parte 2 y G-01b).
+Duración alineada con 06 §2.1 punto 6. Va **después** del formulario de tamizaje (que empieza con el bloque CON de consentimiento, canal, contacto de emergencia y ciudad, 06 §2.3) y de la revisión humana de banderas. Si hubo amarillo en F o G, la psicóloga hace además su propia llamada (06 §2.1). Lo que no cabe en la llamada (horarios finos, acuerdo de reenganche completo) se termina por mensaje (G-01, parte 2 y G-01b).
 
 | Bloque | Min | Qué se dice o se pregunta |
 |---|---|---|
@@ -193,7 +193,7 @@ Duración alineada con 06 §2.1 punto 6. Va **después** del formulario de tamiz
 | Bloque | Min | Qué se dice o se pregunta |
 |---|---|---|
 | 1. Abrir | 2 | "Hola, [Nombre]. Llevamos 4 [u 8] semanas juntos. Quería escucharte un rato. ¿Es buen momento?" |
-| 2. Mirar atrás | 5 | "Mirando estas semanas, ¿qué te llevas?" · "¿De qué te sientes orgullosa/o, aunque sea pequeño?" · Afirmar algo **concreto** que el coach vio en su registro ("Vi que pusiste proteína en el desayuno 5 de 7 días: eso es constancia") |
+| 2. Mirar atrás | 5 | "Mirando estas semanas, ¿qué te llevas?" · "¿De qué te sientes {orgullosa|orgulloso}, aunque sea pequeño?" · Afirmar algo **concreto** que el coach vio en su registro ("Vi que pusiste proteína en el desayuno 5 de 7 días: eso es constancia") |
 | 3. Lo que costó | 4 | "¿Qué fue lo más difícil?" → si una acción no salió, COM-B con las 3 preguntas del mapa §8, sin juicio |
 | 4. Seguridad (S04) | 3 | Rúbrica de fase: los 4 escenarios (si no se hizo por escrito). Si hay error en focos rojos o síntomas, se corrige ahí (G-09) |
 | 4. Seguridad (S08) | 3 | "En estas semanas, ¿ha habido momentos en que comiste sin poder parar, o en que dejaste de comer por miedo?" · "¿Cómo ha estado tu ánimo?" (el tamizaje breve de la semana 8 va por formulario, 06 §6.4; esto es conversación) |
@@ -340,7 +340,7 @@ Información sin permiso se siente como regaño. El orden es **preguntar → esc
 | "Eso que sientes es [diagnóstico]" | El coach no diagnostica | "Eso es importante que lo vea tu médico. ¿Lo preparamos para tu consulta?" |
 | "No es para tanto" / "Piensa en tu familia" | Minimiza (06 §7.3) | "Gracias por contármelo. Me importa lo que te está pasando." |
 | "Tienes que…", "Debes…" | Quita autonomía [CO56 · asociación] | "¿Qué te gustaría probar?", "Una opción es…; otra es…; ¿cuál te late?" |
-| "Ya te lo había dicho" | Regaño | "Vamos a repasarlo juntas/os, que es de lo más importante." |
+| "Ya te lo había dicho" | Regaño | "Vamos a repasarlo {juntas|juntos}, que es de lo más importante." |
 
 ### 3.6 Mensajes cortos y audio
 
@@ -379,7 +379,7 @@ Parte 1, el día que entra:
 > "Te respondo en [horario]. Lunes no es un servicio de urgencias: si tienes una emergencia médica o piensas en hacerte daño, llama al 911 o ve a urgencias. Algunos mensajes de Lunes son automáticos (recordatorios, el aviso de fuera de horario); siempre empiezan con 'Mensaje automático de Lunes' [o 'Mensaje automático', si pediste vista previa discreta] para que sepas que no soy yo.
 > ¿Qué día y hora te acomoda para una llamada de 15 a 20 minutos para conocernos?"
 
-*(El aviso de urgencias es el mensaje modelo de 06 §1.1. Si Carlo decide no tener guardia (06 D3), se agrega literal la frase de 06 §1.1: "Fuera de nuestro horario [por confirmar] nadie de Lunes lee los mensajes, ni siquiera si escribes que estás en peligro. En ese caso llama al 911 o a [línea de crisis — por confirmar]." Es la misma que ya aceptó en el consentimiento M3.)*
+*(El aviso de urgencias es el mensaje modelo de 06 §1.1. Si Carlo decide no tener guardia (06 D3), se agrega literal la frase de 06 §1.1: "Fuera de nuestro horario [por confirmar] nadie de Lunes lee los mensajes, ni siquiera si escribes que estás en peligro. En ese caso llama al 911 o a [línea de crisis — por confirmar]." Es la misma que ya aceptó en el consentimiento CON-3.)*
 
 Parte 2, después de la llamada:
 
@@ -465,7 +465,7 @@ Mensaje de cierre del ajuste:
 
 Si la persona no hizo el ritual: el ritual del lunes manda aunque vaya atrasada en lecciones (mapa §4.4 regla 4):
 
-> "[Nombre], no vi tu 'Tu lunes'. Aunque vayas atrasada/o en las lecciones, el lunes cuenta igual: con planear una sola cosa para esta semana basta. ¿Lo hacemos hoy en 5 minutos?"
+> "[Nombre], no vi tu 'Tu lunes'. Aunque vayas {atrasada|atrasado} en las lecciones, el lunes cuenta igual: con planear una sola cosa para esta semana basta. ¿Lo hacemos hoy en 5 minutos?"
 
 ### 4.3 Revisión de la prueba de dominio
 
@@ -474,7 +474,7 @@ Reglas del currículo: no se califica con números, no existe "reprobaste", se d
 **G-08 · Aprobada o no crítica para repasar**
 
 > "[Nombre], leí tu respuesta. Explicaste muy bien que tu cuerpo defiende su peso y que tu medicamento actúa sobre el hambre. Eso ya quedó.
-> Lo que vamos a repasar es la parte de 'qué sí depende de ti'. Te dejo la tarjeta 'a fondo' por si quieres verla. Lo volvemos a platicar en dos semanas."
+> Lo que vamos a repasar es la parte de 'qué sí depende de ti'. Te dejo la tarjeta 'Para saber más' por si quieres verla. Lo volvemos a platicar en dos semanas."
 
 **G-09 · Error en un objetivo crítico (⚠), sin regañar**
 
@@ -508,7 +508,7 @@ Si el tropiezo se alarga a varias semanas, el coach propone abrir **"Mi plan de 
 **G-10 · "Ya la regué"**
 
 > "[Nombre], gracias por contarme. Un fin de semana distinto no borra lo que llevas.
-> Cuando piensas en lo que pasó, ¿qué te estás diciendo a ti misma/o?"
+> Cuando piensas en lo que pasó, ¿qué te estás diciendo a ti {misma|mismo}?"
 
 Segundo mensaje, según lo que conteste:
 
@@ -538,7 +538,7 @@ Después de escuchar, con permiso:
 
 *(Base: [ME65 · opinión] [ME66 · ensayo]; lección S09-L1.)*
 
-> "Lo que sí podemos revisar juntas/os es tu proteína, tu fuerza, tus pasos y tu sueño. Lo que no conviene es comer cada vez menos ni cambiar tu medicamento por tu cuenta: eso se platica con tu médico.
+> "Lo que sí podemos revisar {juntas|juntos} es tu proteína, tu fuerza, tus pasos y tu sueño. Lo que no conviene es comer cada vez menos ni cambiar tu medicamento por tu cuenta: eso se platica con tu médico.
 > ¿Qué te gustaría revisar primero?"
 
 Variantes:
@@ -609,7 +609,7 @@ Paso 1, abrir y escuchar (no informar todavía):
 
 Paso 2, reflejar según lo que diga:
 
-- *Molestias:* "Las molestias te tienen cansada/o y entiendo que quieras parar." → G-14 y 06 §4; preparar la pregunta para su médico.
+- *Molestias:* "Las molestias te tienen {cansada|cansado} y entiendo que quieras parar." → G-14 y 06 §4; preparar la pregunta para su médico.
 - *Costo:* "Lo que más pesa es el dinero." → G-18.
 - *"No veo resultados":* "Sientes que el esfuerzo no se nota." → G-11 (meseta).
 - *Miedo o "no le veo caso":* 06 §6.3 (preguntar si es por el tratamiento o por la vida).
@@ -624,7 +624,7 @@ Paso 3, pedir permiso y dar la información con el **texto literal de 06 §5.2**
 
 Paso 4, devolverle la decisión:
 
-> "Al final es una decisión tuya con tu médico. ¿Quieres que preparemos juntas/os lo que le vas a decir? Anotamos por qué lo estás pensando y qué te preocupa."
+> "Al final es una decisión tuya con tu médico. ¿Quieres que preparemos {juntas|juntos} lo que le vas a decir? Anotamos por qué lo estás pensando y qué te preocupa."
 
 **G-18 · "Ya no me alcanza para la siguiente pluma"**
 
@@ -634,7 +634,7 @@ Paso 4, devolverle la decisión:
 
 > "Lo más importante: platícalo con tu médico **antes** de quedarte sin medicamento, para que decidan juntos qué sigue. Yo no te puedo recomendar marcas, farmacias ni dónde conseguirlo, y te pido que no lo compres en redes ni en internet: esos productos pueden no ser lo que dicen."
 
-> "Lo que sí hacemos juntas/os: preparar tu pregunta para tu médico y reforzar tus hábitos de proteína, fuerza y caminata, que te sostienen pase lo que pase. ¿Cuándo es tu siguiente consulta?"
+> "Lo que sí hacemos {juntas|juntos}: preparar tu pregunta para tu médico y reforzar tus hábitos de proteína, fuerza y caminata, que te sostienen pase lo que pase. ¿Cuándo es tu siguiente consulta?"
 
 Qué más hace el coach: abre la ruta de costo (06 §5.2) y el módulo RR2; **nunca** sugiere descuentos, programas de lealtad, otras presentaciones ni "pídele algo más barato a tu médico" (eso es recomendar medicamento). Si dice que va a comprar en redes → 06 §5.2 ("Lo compré en internet").
 
@@ -646,7 +646,7 @@ Variante, si ya se quedó sin medicamento:
 
 (Coherente con 06 §5.2; ese texto manda.)
 
-> "Tranquila/o, pasa. Lo que se hace depende de cada producto y viene en el instructivo de tu caja. Ojo: en internet circula la regla de Estados Unidos, que es distinta a la de México. Revisa tu instructivo y, si tienes duda, llama a tu médico. No hagas cambios por tu cuenta para 'reponerla'."
+> "{Tranquila|Tranquilo}, pasa. Lo que se hace depende de cada producto y viene en el instructivo de tu caja. Ojo: en internet circula la regla de Estados Unidos, que es distinta a la de México. Revisa tu instructivo y, si tienes duda, llama a tu médico. No hagas cambios por tu cuenta para 'reponerla'."
 
 Con estilo motivacional, después:
 
@@ -686,7 +686,7 @@ Plantilla "Mi pregunta para mi consulta": **06 §5.1** (qué me pasa, desde cuá
 
 **G-22 · Ofrecer preparar la consulta**
 
-> "[Nombre], ¿cuándo es tu siguiente consulta? Si quieres, la preparamos juntas/os en 10 minutos para que salgas con tus dudas resueltas."
+> "[Nombre], ¿cuándo es tu siguiente consulta? Si quieres, la preparamos {juntas|juntos} en 10 minutos para que salgas con tus dudas resueltas."
 
 **G-23 · Describir el apetito**
 
@@ -757,7 +757,7 @@ Variantes:
 
 Después de escuchar:
 
-> "Algunas personas se lo cuentan solo a alguien de confianza para tener apoyo en la mesa. Otras prefieren no contarlo y dicen 'estoy cuidando mi salud con mi médico'. Las dos están bien. ¿Con cuál te sientes más tranquila/o?"
+> "Algunas personas se lo cuentan solo a alguien de confianza para tener apoyo en la mesa. Otras prefieren no contarlo y dicen 'estoy cuidando mi salud con mi médico'. Las dos están bien. ¿Con cuál te sientes más {tranquila|tranquilo}?"
 
 Variantes para comentarios de otros (S08-L4):
 - *"Eso es hacer trampa":* "Una respuesta posible: 'Es un tratamiento que me indicó mi médico para una enfermedad, como cualquier otro'. ¿Cómo lo dirías tú?"
@@ -778,7 +778,7 @@ Variantes para comentarios de otros (S08-L4):
 
 > "Tu cuerpo está cambiando y no siempre la cabeza va al mismo ritmo. Es algo que le pasa a mucha gente. ¿Qué es lo que más te cuesta de verte?"
 
-> "Una pregunta: si alguien que quieres mucho te dijera eso de sí misma/o, ¿qué le dirías?"
+> "Una pregunta: si alguien que quieres mucho te dijera eso de sí {misma|mismo}, ¿qué le dirías?"
 
 > "Eso que le dirías a esa persona, ¿te lo puedes decir a ti esta semana, aunque sea una vez?"
 
@@ -794,7 +794,7 @@ Cierre con ayuda (siempre en este tema):
 
 **G-32 · Antes de la llamada de S12**
 
-> "[Nombre], esta semana cerramos tus 12 semanas. Me gustaría que platicáramos [30 minutos] para ver juntas/os todo lo que hiciste y lo que sigue. ¿Qué día te acomoda?"
+> "[Nombre], esta semana cerramos tus 12 semanas. Me gustaría que platicáramos [30 minutos] para ver {juntas|juntos} todo lo que hiciste y lo que sigue. ¿Qué día te acomoda?"
 
 **G-33 · Después de la llamada de S12 (paso a consolidación)**
 
@@ -940,7 +940,7 @@ Urgencia: **"mismo día"** = derivación abierta hoy, profesional en ≤24 h (06
 | **No le alcanza para comer** (inseguridad alimentaria) | Nutrióloga (versión económica) + recurso social | Pronto | "Gracias por contármelo. Vamos a ajustar tu plan a lo que sí tienes a la mano; le pido a [nutrióloga] la versión económica. [Recurso social — s/d, no hay directorio en el repo]." | [NU01 · opinión (consenso)]; 07 |
 | **Imagen corporal que pesa, se repite o la aísla** | Psicóloga | Nivel 1 → 2 (06 §6.1) | G-31, cierre con ayuda | 06 §6.1 |
 | **Estrés alto, insomnio fuerte, alcohol para dormir** | Psicóloga o su médico | Programada (pronto si afecta mucho) | "Lo que cuentas de tu sueño me parece importante. ¿Te parece si lo platicas con [psicóloga] o lo anotamos para tu médico?" | Currículo S10; 06 §2.3 bloque H |
-| **Ronquidos fuertes o pausas al respirar dormida/o** | Su médico | Programada | "Eso es algo que tu médico tiene que saber. ¿Lo anotamos en tu lista para la consulta?" | Currículo S10-L1; 06 H1 |
+| **Ronquidos fuertes o pausas al respirar {dormida|dormido}** | Su médico | Programada | "Eso es algo que tu médico tiene que saber. ¿Lo anotamos en tu lista para la consulta?" | Currículo S10-L1; 06 H1 |
 | **Dolor de articulaciones que empeora con el ejercicio** | Su médico | Programada; pausar el ejercicio que duele | "Vamos a pausar ese ejercicio. Platícalo con tu médico para que te diga qué sí puedes hacer." | Currículo S04, S11; 06 bloque E |
 | **Quiere subir el esfuerzo y su ruta de movimiento es M3** (visto bueno médico pendiente) | Su médico | Programada | "Me encanta que quieras más. Antes de subir, necesitamos el visto bueno de tu médico, por lo que salió en tu cuestionario. ¿Se lo preguntas en tu consulta?" | 06 §2.3 bloque E |
 | **Presión familiar fuerte sin violencia, o alcohol que preocupa** | Psicóloga | Pronto | "Suena a que esto te está pesando mucho. Me gustaría que lo platicaras con [psicóloga aliada]. ¿Te conecto?" | Currículo S08 |
@@ -1032,7 +1032,7 @@ Plantilla de presentación:
 10. **La cámara es opcional.** Se puede participar solo con audio o solo escuchando.
 11. **Solo se muestra el nombre de pila o un alias**, nunca el apellido ni el número de teléfono.
 12. **La plataforma de videollamada es de un tercero.** Se dice en el consentimiento del grupo cuál es y qué datos maneja. *Pendiente de abogado sanitario.*
-13. **Aviso honesto, que se lee al inicio de cada sesión:** "Les pedimos que lo que se dice aquí se quede aquí, pero Lunes no puede garantizar lo que otras personas hagan con lo que oyen. Comparte solo lo que te sientas cómoda/o compartiendo."
+13. **Aviso honesto, que se lee al inicio de cada sesión:** "Les pedimos que lo que se dice aquí se quede aquí, pero Lunes no puede garantizar lo que otras personas hagan con lo que oyen. Comparte solo lo que te sientas {cómoda|cómodo} compartiendo."
 14. **Quién entra:** quien tenga una alerta de nivel 2 o 3 abierta (06 §6.2), o ruta Rojo o Amarillo en los bloques F o G del tamizaje (06 §2.3), entra al grupo **solo si la psicóloga lo valora** y da el visto bueno.
 
 **Privacidad:** en un grupo normal de WhatsApp todas las personas ven el número de teléfono de las demás. Antes de abrir un grupo, Carlo y el abogado sanitario deciden si eso es aceptable o si se usa otra herramienta. *Pendiente de abogado; s/d.*
@@ -1074,7 +1074,7 @@ Solo **plantillas fijas aprobadas** (06 D11, opción a), todas con la etiqueta "
 | Mensaje automático | Ejemplo | Regla |
 |---|---|---|
 | Recordatorio de lección | "Mensaje automático de Lunes: tu lección de hoy ya está lista. Son 5 minutos." | Se apaga a los 3 días sin entrar (§5.1) y cuando hay alerta abierta (06 §1.6) |
-| Recordatorio del ritual | "Mensaje automático de Lunes: hoy es tu 'Tu lunes'. Tu coach lo lee [hoy / mañana temprano]." (según la hora a la que lo haga, §1.7) | Solo si la persona lo eligió |
+| Recordatorio del ritual | "Mensaje automático de Lunes: hoy es tu 'Tu lunes'. Tu coach lo lee [hoy / en cuanto abra su horario, el ___]. Si es urgente o piensas en hacerte daño: 911 o [línea de crisis — por confirmar]." (según la hora a la que lo haga, §1.7) | Solo si la persona lo eligió |
 | Fuera de horario | Texto de 06 §7.5 | Siempre |
 | Crisis o foco rojo detectado | Textos de 06 §7.5 y §3 | Siempre crea una tarea para una persona; **nunca cierra la alerta** |
 | Preguntas del mapa de antojos (S00, S06) | M-MAP-01 de 04: "Mensaje automático de Lunes: ¿Tuviste algún antojo desde la última pregunta?" Botones: Sí · No · No me acuerdo | Respuestas sensibles ramifican (06 §6.1, 04) |
@@ -1115,8 +1115,8 @@ Metas: **propuesta del diseño (opinión), s/d** salvo donde se indica la fuente
 | IC-10 | Reenganche según la escalera | % de personas con ≥3 días sin entrar que recibieron R-1 a tiempo · n.º de mensajes después de R-4 o de un "no" | ≥90 % · **0** | Opinión; `limites.md` §4 |
 | IC-11 | Regreso tras ausencia | % de personas que vuelven tras ≥7 días sin entrar (lo comparte con 04) | Línea base en cohorte cero | s/d |
 | IC-12 | Documentación completa | % de fichas semanales llenas | ≥95 % | Opinión |
-| IC-13 | "Me sentí acompañada/o" | Pregunta 0–10 en S04, S08, S12 | Mediana ≥8 | Opinión |
-| IC-14 | "Mi coach me hizo sentir juzgada/o" | Sí/no en S04, S08, S12 | 0 "sí" sin revisar en supervisión | Opinión |
+| IC-13 | "Me sentí {acompañada|acompañado}" | Pregunta 0–10 en S04, S08, S12 | Mediana ≥8 | Opinión |
+| IC-14 | "Mi coach me hizo sentir {juzgada|juzgado}" | Sí/no en S04, S08, S12 | 0 "sí" sin revisar en supervisión | Opinión |
 | IC-15 | Carga real del coach | Minutos por persona por semana (§2.4) | Dato para recalibrar §1.6 | s/d |
 | IC-16 | Transparencia | N.º de mensajes automáticos sin etiqueta o en primera persona | **0** | `04-benchmark-noom/…` §3.12 #2 |
 
@@ -1162,10 +1162,10 @@ Rúbrica propia y sencilla. *Existen instrumentos validados para medir fidelidad
 2. **Estados de derivación:** el encargo de este archivo pedía abierta/aceptada/cerrada; se usan los 6 estados de 06 §8.3 (abierta, enviada, recibida, aceptada, cerrada, rechazada/no localizable) para no contradecir.
 3. **Reenganche y alertas:** este archivo depende de 06 §1.6 (se pausan automáticos y reenganche con alerta abierta) y de 06 §6.4 (el reenganche lo hace una persona). Si 06 cambia esas reglas, hay que revisar §5.
 4. **Guiones de dosis:** G-17 a G-21 abren con estilo motivacional y **reutilizan el texto de 06 §5.2 sin cambiarlo**. Si 06 cambia ese texto, G-19 (que lo copia literal) se actualiza.
-5. **Mensaje de bienvenida:** G-01 incluye el aviso de urgencias de 06 §1.1. Si Carlo elige no tener guardia (06 D3), hay que agregar la frase de 06 §1.1 y del consentimiento M3.
+5. **Mensaje de bienvenida:** G-01 incluye el aviso de urgencias de 06 §1.1. Si Carlo elige no tener guardia (06 D3), hay que agregar la frase de 06 §1.1 y del consentimiento CON-3.
 6. **Umbrales de ánimo** (≤3/10 dos semanas, caída de 4 puntos) y **tiempos** (≤24 h hábiles, ≤4 h, ≤15 min) se toman de 06 §6.2, §6.4 y §8.1.
 7. **Derivaciones no urgentes:** las urgencias "programada / pronto / mismo día" de §6.1 son propuesta de este archivo; deben coincidir con lo que fije la psicóloga y el médico responsable en 06.
-8. **Crisis fuera de horario, guardia y plan de seguridad:** este archivo no repite 06 §7; remite a él. La llamada de bienvenida (§2.3 bloque 4) y G-01 explican la respuesta automática distinta para crisis (06 §7.5) y las dos variantes con o sin guardia (06 D3). El consentimiento M3 y el contacto de emergencia M2 se recaban antes de la llamada (bloque M al inicio del formulario, 06 §2.3).
+8. **Crisis fuera de horario, guardia y plan de seguridad:** este archivo no repite 06 §7; remite a él. La llamada de bienvenida (§2.3 bloque 4) y G-01 explican la respuesta automática distinta para crisis (06 §7.5) y las dos variantes con o sin guardia (06 D3). El consentimiento CON-3 y el contacto de emergencia CON-2 se recaban antes de la llamada (bloque CON al inicio del formulario, 06 §2.3).
 9. **Coherencia con `04-motor-de-habitos.md`:** 04 §5.4–5.5 ya adoptó esta escalera (R-1 a R-4, se detiene a los 30 días, "ALTO", tarjeta del día 3 etiquetada). Ambos cuentan días naturales y envían solo en días hábiles.
 
 ### Fuentes
