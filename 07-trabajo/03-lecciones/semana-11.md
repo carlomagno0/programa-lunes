@@ -337,7 +337,7 @@ El ejercicio mejora la calidad de vida y la motivación propia en personas con o
 
 **T1 · Por qué seguir**
 > Mientras bajas de peso, la fuerza cuida tu músculo y tus huesos.
-> Y si un día tu tratamiento cambia, es de lo que más te ayuda a sostener lo que lograste.
+> Y si un día tu tratamiento cambia, te ayuda a sostener lo que lograste.
 > Por eso vale la pena que siga.
 >
 > *Imagen: una mochila con libros junto a una silla firme.*
@@ -426,7 +426,7 @@ La guía de la OMS pide ejercicio de fuerza de los grandes grupos musculares al 
 - **M1:** como está.
 - **M2:** T2 se agrega: "Tu regla es la misma, pero subes solo dentro de los niveles 1 y 2, con las versiones adaptadas." T5 se agrega: "Con presión alta, riñón o problemas de la vista: no aguantes la respiración; saca el aire al hacer el esfuerzo."
 - **M3** sin visto bueno · T1 se mantiene; T2 a T7 se reemplazan por: "**Tu fuerza empieza con el visto bueno de tu médico.** Tu plan ya está escrito para ese día. Mientras, camina como ya lo haces. ¿Ya tienes fecha para tu cita?"
-- `VAR-LD` (depende de D5) · T1: "Sin medicamento, la fuerza es de las piezas que más te ayudan a sostener."
+- `VAR-LD` (depende de D5) · T1: "Sin medicamento, la fuerza es una de las piezas que te ayudan a sostener."
 
 **Rutas**
 

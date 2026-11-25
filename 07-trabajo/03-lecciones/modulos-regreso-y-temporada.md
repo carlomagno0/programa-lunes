@@ -326,7 +326,7 @@ Respuestas:
 **Cuándo pedir ayuda:** AYUDA-S y AYUDA-E versión corta (por el estrés del dinero).
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-En la práctica, el costo es la razón más común para dejar el tratamiento, seguido de las molestias y la falta de medicamento [CO10 · asociación]; pagar más de la propia bolsa se asocia con dejarlo más [CO08 · asociación]. Al suspender, el hambre regresa y el peso tiende a volver [ME36 · ensayo]; por eso conviene que cualquier pausa se planee con el médico. Lo que mejor ayudó a sostener después fue el ejercicio [EJ02 · ensayo].
+En la práctica, el costo es la razón más común para dejar el tratamiento, seguido de las molestias y la falta de medicamento [CO10 · asociación]; pagar más de la propia bolsa se asocia con dejarlo más [CO08 · asociación]. Al suspender, el hambre regresa y el peso tiende a volver [ME36 · ensayo]; por eso conviene que cualquier pausa se planee con el médico. En un estudio, quienes siguieron haciendo ejercicio después de dejar el medicamento sostuvieron más su peso. [EJ02 · ensayo]
 
 **Variantes por entrada:** `VAR-LD` (ya lo dejó por costo o abasto): T2 se cambia por "Si quieres retomar tu tratamiento, la ruta es tu médico, con receta. Lunes no lo consigue ni lo recomienda. Contigo seguimos con tus hábitos." `VAR-TAB`: "tu siguiente caja de tabletas".
 
@@ -339,7 +339,7 @@ En la práctica, el costo es la razón más común para dejar el tratamiento, se
 | Estrés fuerte por dinero o desesperanza | T5, chat | §6.1, nivel 1–2 | Frase fija; psicóloga si se repite |
 | No le alcanza para comer | Chat | Coach y nutrióloga (inseguridad alimentaria) | Versión económica de la despensa; recurso social (s/d) |
 
-**Notas para el revisor:** razones de abandono [CO10 · asociación]; costo de bolsillo [CO08 · asociación]; rebote [ME36 · ensayo]; ejercicio [EJ02 · ensayo]. Guion de costo de `06` §5.2 y mensaje de RS-6a de `04` §2.6. Prohibición de sugerir dónde conseguir: `limites.md` §1 y asignación del orquestador.
+**Notas para el revisor:** razones de abandono [CO10 · asociación]; costo de bolsillo [CO08 · asociación]; rebote [ME36 · ensayo]. Limitación de [EJ02 · ensayo]: un solo ensayo, con liraglutida, y la etapa sin tratamiento no fue aleatorizada (revisión de S12, consolidación y módulos). Guion de costo de `06` §5.2 y mensaje de RS-6a de `04` §2.6. Prohibición de sugerir dónde conseguir: `limites.md` §1 y asignación del orquestador.
 
 ### RR2-L2 · Tu pregunta para tu médico
 

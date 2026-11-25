@@ -2,7 +2,7 @@
 
 Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión profesional` (médico: S12-R rúbrica, S12-L1, L2, L3; psicóloga con cédula: S12-R tamizaje breve y ánimo, L3, L4, L5) · Fecha: 2026-11-25
 
-> **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato, convenciones y reglas sistémicas en `README.md`. Rutas en `../06-seguridad-clinica.md`; Mi plan de regreso en `../04-motor-de-habitos.md` §6 (ahí todavía se llama "plan SOS"); guiones del coach en `../05-acompanamiento-humano.md` (llamada de cierre §2.3; G-17, G-18, G-32, G-33).
+> **Pendiente de revisión profesional (médico / nutrióloga con cédula / psicóloga con cédula).** Todo es PROPUESTA. Formato, convenciones y reglas sistémicas en `README.md`. Rutas en `../06-seguridad-clinica.md`; Mi plan de regreso en `../04-motor-de-habitos.md` §6; guiones del coach en `../05-acompanamiento-humano.md` (llamada de cierre §2.3; G-17, G-18, G-32, G-33).
 >
 > **Fase 3 · Sostener · verbos Volver y Querer. Cierre del núcleo.** Propósito (currículo): que la persona sepa qué pasa si se deja el medicamento, tenga su plan para cuando su médico cambie o pause el tratamiento, su plan para días difíciles (costo y abasto incluidos) y sepa cómo sigue el programa.
 >
@@ -246,12 +246,12 @@ Plantillas G-04 a G-08 de `05` §4.2–4.3. Esta semana el check-in es corto por
 > *Imagen: los tres frascos de consultorio de S01-L1: "presión", "diabetes", "obesidad".*
 
 **T5 · Lo que sí ayuda**
-> Lo que construiste estas 12 semanas es lo que más ayuda si tu tratamiento cambia:
+> Lo que construiste estas 12 semanas te ayuda si tu tratamiento cambia:
 > - Proteína en tus comidas.
 > - Tu fuerza y tu caminata.
 > - Tu lunes y tu registro.
 > - Tu coach.
-> En los estudios, lo que mejor ayudó a sostener fue el ejercicio.
+> En un estudio, quienes siguieron haciendo ejercicio después de dejar el medicamento sostuvieron más su peso.
 >
 > *Imagen: cuatro casillas con íconos: mano, garrafón, tenis, calendario.*
 
@@ -297,7 +297,7 @@ Esta pregunta **no tiene respuesta esperada**. Respuestas:
 **Cierre**
 
 **T8 · Cierre**
-> Ya sabes qué pasa al dejarlo, y por qué no es tu culpa. Lo que construiste es lo que más te sostiene.
+> Ya sabes qué pasa al dejarlo, y por qué no es tu culpa. Lo que construiste te sostiene.
 > Mañana: tu plan si tu médico cambia o pausa tu tratamiento.
 >
 > *Imagen: las cuatro casillas de T5 con palomita.*
@@ -329,7 +329,7 @@ En ensayos en los que las personas pasaron del medicamento a un placebo, el peso
 **Notas para el revisor**
 - Rebote al suspender: [CO04 · ensayo] (STEP 4), [CO06 · ensayo] (SURMOUNT-4), [CO05 · ensayo] (extensión de STEP 1, retirada no aleatorizada), [ME36 · ensayo], [ME38 · ensayo] (metaanálisis; ME38 con datos reconstruidos). **No** se dan fracciones, kilos ni meses a la persona; "gran parte" y "en los meses siguientes" resumen sin cifra. El médico valida si se puede decir "la mayoría".
 - Sin "reeducación": [ME40 · opinión] (ciencia básica, N5); `03-evidencia/investigacion-pubmed-glp1-2026-11-20.md` conclusión del apartado de rebote.
-- Ejercicio y mantenimiento: [EJ02 · ensayo] (casi todo con liraglutida; seguimiento no aleatorizado).
+- Ejercicio y mantenimiento (T5 y Nivel 3): [EJ02 · ensayo]. Texto de T5 fijado por el revisor: "En un estudio, quienes siguieron haciendo ejercicio después de dejar el medicamento sostuvieron más su peso." Limitación de [EJ02 · ensayo]: un solo ensayo, con liraglutida, y la etapa sin tratamiento no fue aleatorizada (revisión de S12, consolidación y módulos).
 - Comparación con la presión alta: analogía de enfermedad crónica; la valida el médico.
 - Pausa indicada = apego: `limites.md` §1; `04` §6.1.
 
@@ -593,7 +593,7 @@ Lo que más se relaciona con mantener el peso son conductas como cuidar lo que s
 - Plan de recaída: [CO58 · asociación] [CO59 · asociación]; TCC ayuda a bajar y mantener [CO16 · ensayo], pero una TCC contra el rebote no lo evitó a 3 años [CO17 · ensayo]: por eso "no promete". Marlatt: s/d.
 - Costo, molestias y abasto como razones de abandono: [CO10 · asociación]; costo de bolsillo: [CO08 · asociación]. Productos falsos: [RG01 · regulatorio]. "No lo compres en redes ni sin receta": `06` §5.3 ("Dónde comprar").
 - Viaje: solo "según tu instructivo" (`06` §5.3); el tiempo fuera del refrigerador y la temperatura dependen de cada producto y **no se dicen aquí**.
-- Plantilla de 7 renglones, cierre fijo y palabra clave: `04` §6.2 (allí "plan SOS"; regla sistémica 1: "Mi plan de regreso" y **REGRESO**). Los niveles SOS-0 a SOS-3 de `04` §6.5 son internos; la persona no los ve.
+- Plantilla de 7 renglones, cierre fijo y palabra clave: `04` §6.2; nombre "Mi plan de regreso" y palabra clave **REGRESO** (regla sistémica 1). Los niveles SOS-0 a SOS-3 de `04` §6.5 son internos; la persona no los ve.
 
 ---
 
@@ -931,7 +931,5 @@ Las técnicas de cambio de conducta ayudan a bajar de peso, pero en los estudios
 ## Notas para el orquestador
 
 - **Rúbrica:** S04, S12 y S24 usan los mismos 4 escenarios (indicación del orquestador). Si `semana-04.md` cambia su tabla, hay que copiarla otra vez aquí.
-- **Choque entre archivos:** `04` §2.2 (fila S12) y §6 llaman "plan SOS" al plan de recaída; regla sistémica 1: "Mi plan de regreso", palabra clave REGRESO. `04` §6.3 sigue diciendo que se escribe "SOS".
-- **Choque entre archivos:** `04` §3.2 (fila S12) dice "Plan SOS de 4 renglones (§6.2)" como versión chica; aquí la versión chica son 4 renglones concretos (señal, qué hago, a quién aviso, si algo cambia), que cubren el criterio TRA-1 y TRA-4.
 - **Cohorte cero:** la llamada de cierre de 6–8 personas cae entre el 10 y el 12-mar-2027; conviene agendarla en S11 para que quepa.
 - **Lunes 15-mar-2027 es día festivo** (natalicio de Benito Juárez, se recorre al tercer lunes de marzo): S13-R de la cohorte cero cae en festivo. Propuesta: el ritual se libera igual y el mensaje del coach llega el martes.

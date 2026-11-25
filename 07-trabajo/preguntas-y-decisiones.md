@@ -4,6 +4,7 @@ Registro vivo entre Fable y Carlo. La entrada más nueva va arriba.
 
 | Fecha | Tipo (decisión / pregunta / error en fuente) | Tema | Detalle | Estado |
 |---|---|---|---|---|
+| 2026-11-25 | decisión | Cierre de la primera versión completa | Los 9 entregables están escritos, revisados por el agente revisor y alineados entre sí. Todo queda como propuesta: las decisiones pendientes están en `09-decisiones-para-carlo.md` y todo el contenido clínico, nutricional y psicológico espera revisión de una persona con cédula. | listo para Carlo |
 | 2026-11-24 | error en fuente | Dosis en la evaluación | `03-evidencia/noom/informe-programa-noom.md` §7 pide registrar la "dosis prescrita" en cada medición. Choca con `limites.md` §1 y con `06-seguridad-clinica.md` §10. En `08-evaluacion.md` solo se registra "cambió por indicación de su médico: sí/no" y la etapa del tratamiento. | resuelta en el diseño |
 | 2026-11-24 | error en fuente | Archivos del informe Noom | Los anexos del informe enlazan `registro-revision.md`, que no existe, y `matriz-evidencia.tsv`, cuyo nombre real es `matriz-evidencia-papers-noom.tsv`. | informativa |
 | 2026-11-24 | pregunta | Tamaño del piloto | El informe diseña el piloto con 30 personas; las cohortes propuestas suman 22–24, y la cohorte de pago (25-ene) arranca cuando la cohorte cero va en S06. Ver la compuerta de enero en `08-evaluacion.md` (E13). | abierta (Carlo) |

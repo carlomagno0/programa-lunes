@@ -826,7 +826,7 @@ En un estudio de vida real con semaglutida, la masa magra bajó al inicio y lueg
 **Variantes por entrada**
 - `VAR-YT`: sin cambios.
 - `VAR-PI` (aún no empieza) · T2: "Tu medida de hoy sirve para compararla cuando ya estés en tratamiento."
-- `VAR-LD` (depende de D5) · T4 se agrega: "Sin medicamento, la fuerza es de las piezas que más te ayudan a sostener."
+- `VAR-LD` (depende de D5) · T4 se agrega: "Sin medicamento, la fuerza es una de las piezas que te ayudan a sostener."
 - Ruta **M3** sin visto bueno · T4 se cambia: "**Tu fuerza vendrá después.** Cuando tu médico te dé el visto bueno, empiezas tu rutina. Por ahora, tu caminata y tu energía también cuentan."
 - Si la psicóloga indicó **no medir** (bandera F): T2 y T3 no aparecen; T1 dice "tu tablero tiene muchas cosas además del peso".
 

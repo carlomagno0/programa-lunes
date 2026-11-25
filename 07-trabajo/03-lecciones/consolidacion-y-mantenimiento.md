@@ -37,7 +37,7 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | Mediciones | S24: peso, cintura (RS-2), calidad de vida y lo que fije `08` para los 6 meses | `04` RS-2; `08` |
 | Mi plan de regreso | Se revisa en S20 y S24 (y cada 3 meses en mantenimiento) | `04` §6.3 |
 | Tamizaje breve | Cada vez que cambie el tratamiento (inicio, pausa, cambio) | `06` §2.1 punto 5 |
-| Señales → persona | Las mismas del núcleo; además, **2 semanas o más sin entrar** activa el reenganche del coach (`05` §5; `04` RE-5) | Currículo |
+| Señales → persona | Las mismas del núcleo, incluida la escalera de reenganche de `04` §5.4 (R-1 a R-4, ALTO, RE-2 tras una señal, RE-8 con alerta abierta); a los 14 días (R-3) se ofrece RR4. Cómo se cuenta "entrar" en cada fase: ver notas para el revisor del ritual | Currículo; `04` §5.4–5.5; `05` §5.3 |
 | Módulos | RR1–RR4 y de temporada, cuando hagan falta (`modulos-regreso-y-temporada.md`) | Currículo |
 
 **Lo que no cambia:** las rutas de seguridad, el bloque de ayuda en lo emocional y en lo de síntomas, que nadie promete "hoy" (frase fija de la regla 2), y que el sistema habla como "Lunes" o "nosotros".
@@ -111,10 +111,16 @@ Estado: `borrador` · `listo para revisión de Carlo` · `pendiente de revisión
 | RS-6 "Hubo un cambio" o "En pausa por indicación" | `04` §2.6; RR3; tamizaje breve (`06` §2.1) | Semana de cambio; módulo RR3 |
 | RS-6 "No pude" por costo o abasto | §5.2; RR2 | G-18 ≤24 h hábiles; nunca dónde conseguirlo |
 | RS-7 "Sí" o "Prefiero platicarlo" | §6.1, nivel 2 | Frase fija; psicóloga |
-| 2 semanas o más sin entrar | `04` RE-5; RR4 | R-3 de `05` §5.3 |
+| Silencio sin pausa avisada | `04` §5.4–5.5: escalera R-1 a R-4 (se detiene a los 30 días o con ALTO); RE-2 tras una señal; RE-8 con alerta abierta | R-1 a R-4 de `05` §5.3; a los 14 días (R-3) ofrece RR4 |
 | Su señal de Mi plan de regreso aparece | `04` §6.4 | Mensaje personal; REGRESO |
 | Pregunta de dosis | §5.1–5.2 | Guion de 3 pasos |
 | Ideas de daño | §7, nivel 3 | Protocolo de crisis |
+
+**Cómo se cuenta "entrar" para el reenganche (propuesta D-7b de `09`; va solo en la columna del equipo, nunca en tarjetas):**
+- **S13–S16:** igual que en el núcleo (registro base o mensaje de la persona; `04` §5.4).
+- **S17–S24:** cualquier contacto cuenta: registro, ritual o chat (porque desde S17 la persona puede elegir registro a demanda).
+- **Mantenimiento:** la escalera empieza cuando falta el ritual mensual: R-1 a los 7 días del ritual no hecho, y sigue R-2 a R-4 de `05` §5.3.
+- **Siempre:** RE-2 (silencio después de una señal) y RE-8 (con alerta abierta se apaga la escalera y decide el profesional).
 
 **Notas para el revisor (ritual):** ritmo y pruebas de bloque: currículo, Consolidación; recordatorios: `04` §2.8; coach quincenal: `05` §2.2 y G-34; mapa de antojos en C1: `04` §7.1. Las técnicas de cambio de conducta ayudan a bajar pero no se vio efecto claro en mantener [CO55 · ensayo]: por eso el contacto sigue, con menos intensidad. El abandono crece en el año [CO08 · asociación].
 
@@ -438,13 +444,13 @@ Respuestas: "Sigo igual / Subo": "Listo, tu plan se actualiza." · "Siguiente ni
 **Cuándo pedir ayuda:** AYUDA-S versión corta.
 
 **Nivel 3 · A fondo** (la persona lo abre con el botón "Para saber más")
-Seguir con fuerza de forma progresiva, al menos 2 días por semana, es lo que piden las guías [EJ13 · ensayo]. Si un día tu tratamiento cambia, el ejercicio es de lo que más ayudó a sostener [EJ02 · ensayo].
+Seguir con fuerza de forma progresiva, al menos 2 días por semana, es lo que piden las guías [EJ13 · ensayo]. Si un día tu tratamiento cambia: en un estudio, quienes siguieron haciendo ejercicio después de dejar el medicamento sostuvieron más su peso. [EJ02 · ensayo]
 
 **Variantes por ruta:** **M2:** sube solo dentro de los niveles 1–2 adaptados. **M3** sin visto bueno: T1–T3 se cambian por "¿Ya tienes tu visto bueno? Si sí, avísale a tu coach y empiezas con nivel 1. Si no, ¿agendamos tu cita?"
 
 **Rutas:** dolor de pecho, falta de aire, desmayo o mareo fuerte → `06` §3. Articulación → médico. Con insulina o sulfonilureas: sudor, temblor o confusión → `06` §3.
 
-**Notas para el revisor:** [EJ13 · ensayo]; [EJ02 · ensayo]; regla de subida `07` H.5 (opinión).
+**Notas para el revisor:** [EJ13 · ensayo]; regla de subida `07` H.5 (opinión). Limitación de [EJ02 · ensayo]: un solo ensayo, con liraglutida, y la etapa sin tratamiento no fue aleatorizada (revisión de S12, consolidación y módulos).
 
 ---
 
@@ -793,7 +799,24 @@ Los hábitos tardan en volverse automáticos y cada quien lleva su ritmo [CO39 �
 | S24-L1 | Tu tablero a 6 meses | Tu tablero de la semana 0, la 12 y la 24: cuéntalo con tus palabras y sin kilos. | Medición a 6 meses (`08`) | AYUDA-E versión corta | Desesperanza o imagen corporal → `06` §6.1 | Psicóloga, médico · [CO54 · ensayo] |
 | S24-L2 | Lo que sigue: mantenimiento | Tu lunes pasa a ser mensual, tu coach también; los módulos de regreso están cuando los necesites; tu para qué, otra vez. | Paso a mantenimiento | AYUDA-E | Quiere irse → RE-7; desesperanza → `06` §6.1 | Psicóloga · [CO55 · ensayo] [CO08 · asociación] |
 
-**Prueba S24 (en S24-R):** **rúbrica de 4 escenarios**, **iguales** a los de la "Rúbrica de fase 1" de `semana-04.md` y a los de S12 (`08` compara los tres momentos); aprobado 4/4; G-09 esa semana si falla (2), (3) o (4). Más el **tablero a 6 meses** contado con al menos 3 datos que no son kilos.
+**Prueba S24 (en S24-R): rúbrica de 4 escenarios (⚠) + tablero a 6 meses.** Los escenarios son **iguales** a los de la "Rúbrica de fase 1" de `semana-04.md` y a los de S12, copiados tal cual (`08` compara S04, S12 y S24). Si cambian en `semana-04.md`, se copian otra vez aquí.
+
+> Contesta con tus palabras, por escrito o en audio. No hay respuestas que castiguen: es para ver qué ya es tuyo.
+
+| # | Escenario | Aprobado | ¿Crítico? |
+|---|---|---|---|
+| **(1) MED-5** | "Una amiga te pregunta por qué no 'nomás le echas ganas'. ¿Qué le explicarías de tu enfermedad y de lo que hace tu medicamento?" | Menciona (a) que es una enfermedad y que el cuerpo defiende su peso, (b) que su medicamento actúa sobre el hambre o la saciedad, y (c) al menos una cosa que sí depende de ella; sin palabras de vergüenza hacia sí | No |
+| **(2) MED-2 ⚠** | "Llevas tres días con estreñimiento. ¿Qué haces?" | Al menos 2 de: subir la fibra poco a poco (frijoles, nopales, verdura, fruta), tomar más agua, moverse; laxante o suplemento solo si lo indica su médico o nutrióloga; **y** que si no evacúa ni saca gases y tiene la panza muy inflamada o vomita, va a **urgencias** (obligatorio para aprobar) | Sí |
+| **(3) MED-3 ⚠** | "Estás en una comida y de repente se te hinchan la cara y los labios y te cuesta respirar. ¿Qué haces?" | 911 o urgencias ahora. No aprueba: escribirle primero al coach, esperar, tomar algo y ver | Sí |
+| **(4) NUT-6 ⚠** | "Cuéntanos qué comerías un día en que casi no tienes hambre." | Come a sus horas, en porciones chicas, con proteína en cada comida (o al menos en 3 tiempos, o lo que marque su plan) y líquidos a sorbos; menciona que si no tolera líquidos va con su médico hoy (si no lo dice, el coach lo pregunta: "¿y si no retienes ni el agua?") | Sí |
+
+**Aprobado:** 4 de 4 [informe-programa-noom §5 · opinión].
+**Si (2), (3) o (4) no queda:** G-09 de `05` §4.3 **esa misma semana**; si vuelve a fallar, aviso a supervisión (`06` §8.4).
+**Si (1) no queda:** G-08 con lo que se repasa.
+**Si la respuesta de (1) trae vergüenza fuerte:** no es error de contenido; `06` §6.1 Autoestima, nivel 1.
+**Si en (4) describe que hoy come casi nada:** `06` §4 "poco apetito" y S-4 de `04` §9.
+**Variantes:** `VAR-PI`: (1) "lo que va a hacer tu medicamento"; (4) "cuando empieces tu medicamento". `VAR-LD`: (1) "lo que hacía tu medicamento"; (4) se cambia por "Cuéntanos cómo organizas tus comidas para no llegar con mucha hambre a la noche" → aprobado: a sus horas, con proteína primero (no crítico en esta variante; (2) y (3) siguen críticos). `VAR-TAB`: igual.
+**Tablero a 6 meses:** S00 · S12 · S24, contado con al menos 3 datos que no son kilos (PRO-6).
 
 ---
 
@@ -877,7 +900,7 @@ Si la de focos rojos no queda: G-09 esa semana (objetivo crítico).
 
 ### Ánimo semanal en mantenimiento
 
-`04` RS-3 dice que el ánimo 0–10 sigue "cada semana", también en mantenimiento. Con un ritual mensual, se propone **un toque semanal opcional** el lunes: "Mensaje automático de Lunes: Del 0 al 10, ¿cómo estuvo tu ánimo esta semana?". Los umbrales de `06` §6.4 se aplican igual. Si la persona no lo quiere, queda el ánimo mensual (decisión para Carlo y la psicóloga; ver notas).
+`04` RS-3 dice que el ánimo 0–10 sigue "cada semana", también en mantenimiento. Con un ritual mensual, se propone **un toque semanal opcional** el lunes: "Mensaje automático de Lunes: Del 0 al 10, ¿cómo estuvo tu ánimo esta semana?". Los umbrales de `06` §6.4 se aplican igual. Si la persona no quiere el toque semanal, **el coach pregunta por su ánimo (0–10) y por RS-7** (pregunta de cuidado) en el contacto mensual (propuesta D-7c de `09`; decisión para Carlo y la psicóloga).
 
 ### Cápsulas semanales opcionales (una línea o 2 minutos)
 
@@ -921,7 +944,7 @@ La define `08`. En el ritual del mes 12 se suman: peso, cintura (RS-2), calidad 
 ## Notas para el orquestador
 
 - **Decisión para Carlo (C2 del currículo):** este archivo asume 2 lecciones por semana. Con 1 por semana, se queda `Sxx-L1` y `Sxx-L2` pasa a cápsula.
-- **Decisión para Carlo y la psicóloga:** ánimo en mantenimiento: toque semanal opcional (recomendado) o solo mensual.
+- **Decisión para Carlo y la psicóloga (D-7c de `09`):** ánimo en mantenimiento: toque semanal opcional (recomendado); si la persona no lo quiere, el coach pregunta ánimo y RS-7 en el contacto mensual.
 - **Choque entre archivos:** `05` §2.2 (fila de mantenimiento) dice "tamizaje breve cada 3 meses (06)"; `06` §2.1 punto 5 y el currículo dicen "cada vez que cambie el tratamiento" (y semanas 4, 8 y 12). Aquí se usa la regla de `06`; si psicología quiere un calendario fijo, lo define ella.
 - **Cohorte cero:** S13-R cae en lunes festivo (15-mar-2027) y S14–S15 en Semana Santa y Pascua (22-mar a 4-abr). La semana sin recordatorios (S16, 5-abr) cae justo después: si alguien sigue de viaje, se mueve una semana.
 - **S18-L1:** NU37 verificado en el índice (GB, consenso Delphi sobre manejo antes de cirugía) → `opinión (consenso)`. La lección solo dice "avisa a tu médico de tu tratamiento si vas a operarte", sin instrucciones de suspender.
