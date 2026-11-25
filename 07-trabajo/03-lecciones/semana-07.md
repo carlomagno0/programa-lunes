@@ -778,9 +778,8 @@ Con estos medicamentos, los consensos de nutrición recomiendan porciones chicas
 > *Imagen: un resumen sencillo con minutos y días de fuerza, sin colores de semáforo.*
 
 **T7 · Para el ejercicio y avisa si…**
-> **Dolor u opresión en el pecho, o falta de aire que no se quita al parar: 911 o urgencias.**
-> Si te desmayas, o el mareo fuerte no se quita al parar: **para y llama al 911 o ve a urgencias.**
-> Si usas insulina o pastillas para el azúcar y sudas frío o tiemblas, sigue el plan de tu médico.
+> **Para y llama al 911 o ve a urgencias** si sientes dolor u opresión en el pecho, falta de aire en reposo o con poco esfuerzo, desmayo o mareo fuerte que no se quita.
+> Con insulina o pastillas para el azúcar, sudor frío o temblor: el plan de tu médico.
 >
 > *Imagen: un ícono de pecho con "911" y una banca para sentarse.*
 
